@@ -1,0 +1,197 @@
+import { makeSubject, type TopicSeed } from './factory';
+
+const sources = ['chkl-junior-one-curriculum'];
+
+const topic = (
+  id: string,
+  title: string,
+  summary: string,
+  points: string[],
+  terms: TopicSeed['terms'] = [],
+  example?: string,
+  activity: TopicSeed['activity'] = 'create',
+): TopicSeed => ({ id, title, summary, points, terms, example, activity });
+
+export const juniorCreativeSubjects = [
+  makeSubject({
+    id: 'j1-rbt',
+    name: 'RBT 设计与工艺',
+    shortName: 'RBT',
+    englishName: 'Reka Bentuk dan Teknologi',
+    stage: 'junior-one',
+    language: 'ms',
+    answerLanguage: 'Jawab dan dokumentasikan dalam Bahasa Melayu',
+    accent: '#4b7d8d',
+    description: 'Reka bentuk berasaskan masalah daripada pengurusan projek hingga pembinaan dan fertigasi.',
+    officialScope: ['Pengenalan RBT', 'Pengurusan projek', 'Proses reka bentuk', 'Lakaran piktorial', 'Aplikasi teknologi', 'Elemen reka bentuk', 'Pengiraan kos', 'Fesyen', 'Lakaran', 'Pembinaan objek asas', 'Sistem fertigasi'],
+    sourceIds: sources,
+    modules: [
+      {
+        id: 'j1-rbt-design',
+        title: 'Daripada masalah kepada idea',
+        description: 'Gunakan proses reka bentuk untuk menghasilkan penyelesaian yang boleh diuji.',
+        topics: [
+          topic('j1-rbt-intro', 'Pengenalan reka bentuk dan teknologi', 'Reka bentuk menyelesaikan keperluan manusia dengan mengimbangkan fungsi, pengguna, bahan, keselamatan, kos dan alam sekitar.', ['Bezakan keperluan dengan kehendak.', 'Tulis pernyataan masalah yang berfokus pada pengguna.'], [['fungsi', 'tugas yang perlu dilakukan oleh produk'], ['kriteria', 'syarat yang digunakan untuk menilai reka bentuk']], '“Murid memerlukan bekas alat tulis yang tidak mudah terbalik” ialah masalah yang boleh direka bentuk.', 'story'),
+          topic('j1-rbt-project', 'Pengurusan projek dan kos', 'Projek perlu dipecahkan kepada tugas, masa, sumber, risiko dan kos supaya kemajuan dapat dipantau.', ['Bina jadual kerja yang realistik.', 'Kira kos bahan, upah dan kos sampingan.'], [['jadual kerja', 'susunan tugas mengikut tempoh masa'], ['kos pengeluaran', 'jumlah kos menghasilkan produk']], 'Kos seunit = jumlah kos pengeluaran ÷ bilangan unit yang dihasilkan.', 'puzzle'),
+          topic('j1-rbt-process', 'Proses reka bentuk berulang', 'Penyelidikan, idea, lakaran, prototaip, ujian dan penambahbaikan membentuk kitaran, bukan garis lurus sekali sahaja.', ['Jana lebih daripada satu idea.', 'Uji prototaip terhadap kriteria.', 'Rekod sebab perubahan reka bentuk.'], [['prototaip', 'model awal untuk diuji'], ['iterasi', 'kitaran menguji dan menambah baik']], 'Jika pemegang prototaip patah, ubah bahan atau bentuk sambungan lalu uji semula.', 'create'),
+          topic('j1-rbt-sketch', 'Lakaran piktorial dan elemen reka bentuk', 'Lakaran menyampaikan bentuk, ukuran, bahan dan cara penggunaan; garisan, rupa, warna, ruang dan tekstur membantu komunikasi.', ['Gunakan lakaran oblik atau isometrik dengan konsisten.', 'Tambah label dan ukuran penting.'], [['lakaran isometrik', 'lakaran 3D menggunakan paksi bersudut sama'], ['elemen reka bentuk', 'unsur visual yang membentuk sesuatu produk']], 'Lakaran yang cantik tetapi tanpa ukuran tidak cukup untuk membina prototaip tepat.', 'create'),
+        ],
+      },
+      {
+        id: 'j1-rbt-making',
+        title: 'Aplikasi dan pembinaan',
+        description: 'Pilih bahan, sistem dan teknik mengikut fungsi serta keselamatan.',
+        topics: [
+          topic('j1-rbt-object-fashion', 'Objek asas dan projek fesyen', 'Corak, sambungan, kemasan dan ergonomik menentukan sama ada produk selamat, tahan dan sesuai digunakan.', ['Pilih bahan berdasarkan sifat dan fungsi.', 'Ukur dua kali sebelum memotong.', 'Nilai keselesaan dan kemasan.'], [['ergonomik', 'kesesuaian produk dengan tubuh dan penggunaan manusia'], ['kemasan', 'rawatan akhir pada permukaan produk']], 'Beg kecil memerlukan pola dengan elaun jahitan supaya ukuran akhir tepat.', 'create'),
+          topic('j1-rbt-fertigation', 'Sistem fertigasi', 'Fertigasi menghantar air dan nutrien melalui sistem pengairan terkawal; reka bentuk perlu mengambil kira aliran, jadual dan penyelenggaraan.', ['Kenal pasti tangki, pam, paip, penitis dan medium.', 'Rancang aliran dan periksa kebocoran atau sumbatan.'], [['fertigasi', 'pemberian baja melalui sistem pengairan'], ['penitis', 'komponen yang menyalurkan larutan kepada tanaman']], 'Kadar aliran yang tidak sekata boleh menyebabkan sesetengah tanaman menerima larutan berlebihan atau tidak mencukupi.', 'create'),
+        ],
+      },
+    ],
+  }),
+  makeSubject({
+    id: 'j1-computing',
+    name: '电脑 Computer Studies',
+    shortName: 'AI',
+    englishName: 'Computer Studies',
+    stage: 'junior-one',
+    language: 'zh-en',
+    answerLanguage: '华文理解概念，保留 English computing terms',
+    accent: '#376cc4',
+    description: '上半年认识人工智慧，下半年以 Scratch 学习程序设计与动画。',
+    officialScope: ['AI 简介', '影像识别', '语音识别', 'AI 与工作趋势', 'Scratch 入门', 'Basic Programming', 'Animation', 'Variables and Operators'],
+    sourceIds: sources,
+    modules: [
+      {
+        id: 'j1-computing-ai',
+        title: '人工智慧 Artificial Intelligence',
+        description: '理解 AI 如何从数据寻找模式，以及它的能力、限制和责任。',
+        topics: [
+          topic('j1-ai-intro', 'AI 不是魔法', '人工智慧系统通过数据、规则和模型执行识别、预测或生成任务，但结果会受训练资料和目标影响。', ['区分传统程序规则与 machine learning 模型。', '用输入、处理、输出描述 AI 系统。'], [['模型', '从资料中学到关系的计算结构', 'model'], ['训练资料', '模型学习时使用的例子', 'training data']], '垃圾邮件过滤器根据大量已标记邮件学习模式，但仍可能误判新类型邮件。', 'story'),
+          topic('j1-ai-image', '影像识别如何看图', '电脑把影像表示成像素数值，并由模型学习边缘、形状和复杂特征来分类或定位物体。', ['理解 pixel、feature 和 label 的角色。', '解释光线、角度和资料偏差如何影响准确度。'], [['像素', '数码影像的基本色彩单位', 'pixel'], ['标签', '训练例子对应的正确类别', 'label']], '只用白天照片训练的模型，夜间识别表现可能较差。', 'puzzle'),
+          topic('j1-ai-speech', '语音识别从声音到文字', '系统先把声音转换成数字讯号，再从声学模式和语言上下文推测最可能的文字。', ['区分 speech recognition 与 language understanding。', '分析口音、噪音和同音词带来的挑战。'], [['波形', '声音随时间变化的数值表示', 'waveform'], ['语音识别', '把口语讯号转换为文字', 'speech recognition']], '“四十”和“事实”在噪音中可能混淆，语言上下文可帮助判断。', 'listen'),
+          topic('j1-ai-work', 'AI、工作与负责任使用', 'AI 会改变任务组合，人的判断、沟通、创意和责任仍然重要；使用时要保护隐私并检查结果。', ['区分自动化一项任务与取代整个职业。', '检查来源、偏差、隐私和影响。'], [['自动化', '由系统执行原本需要人工的任务', 'automation'], ['偏差', '系统结果对某些群体持续不公平', 'bias']], '用 AI 草拟答案后仍需核对事实、理解内容并说明资料来源。', 'reflect'),
+        ],
+      },
+      {
+        id: 'j1-computing-scratch',
+        title: 'Scratch 程式设计',
+        description: '用事件、顺序、循环、条件和变量创作互动故事。',
+        topics: [
+          topic('j1-scratch-interface', '认识 Scratch 与舞台', '角色 sprite 按积木脚本行动，舞台 stage 提供背景和坐标空间。', ['找到角色、舞台、积木区和脚本区。', '用 x、y 坐标定位角色。'], [['角色', '执行脚本的对象', 'sprite'], ['舞台', '故事或游戏发生的区域', 'stage']], '舞台中心坐标是 (0,0)，向右 x 增加，向上 y 增加。', 'puzzle'),
+          topic('j1-scratch-sequence', '顺序、事件与广播', '程序按顺序执行；事件启动脚本，广播让不同角色协调。', ['把步骤排成正确 sequence。', '选择绿旗、按键或广播事件。'], [['事件', '触发脚本开始的动作', 'event'], ['广播', '传送讯息以启动其他脚本', 'broadcast']], '角色说完台词后广播“下一幕”，背景角色收到讯息再出现。', 'sort'),
+          topic('j1-scratch-loop', '循环和条件', '循环处理重复，条件根据真假选择行动，两者结合能建立游戏规则。', ['选择 repeat、forever 或 repeat until。', '用 if 或 if-else 表示分支。'], [['循环', '重复执行一组指令', 'loop'], ['条件', '结果为真或假的判断', 'condition']], '若角色碰到边缘就反弹，可放在 forever 循环中持续检查。', 'puzzle'),
+          topic('j1-scratch-animation', '动画：造型、时间与移动', '流畅动画通过连续造型、适当等待和位置变化制造运动错觉。', ['使用 next costume 与 wait 控制节奏。', '用 glide 或小步移动改变位置。'], [['造型', '角色的一种外观', 'costume'], ['影格', '动画中的单个画面', 'frame']], '两个走路造型每 0.15 秒切换一次，比每 1 秒切换更流畅。', 'create'),
+          topic('j1-scratch-variable', '变量与运算符', '变量保存会变化的资料，运算符进行计算、比较和逻辑组合。', ['建立 score、time 等有意义的变量。', '用 arithmetic、comparison 和 Boolean operators 更新规则。'], [['变量', '储存可改变资料的名称', 'variable'], ['布林值', '只有 true 或 false 的值', 'Boolean']], '碰到星星时把 score 改变 1；若 score = 10，广播“胜利”。', 'create'),
+        ],
+      },
+    ],
+  }),
+  makeSubject({
+    id: 'j1-music',
+    name: '音乐',
+    shortName: '乐',
+    englishName: 'Music',
+    stage: 'junior-one',
+    language: 'zh',
+    answerLanguage: '华文说明，保留乐理符号与歌曲原文',
+    accent: '#ca4e8d',
+    description: '以演唱、聆听和节奏游戏学习声音性质、谱表、音符、休止符与拍号。',
+    officialScope: ['声音性质', '谱表与谱号', '音名', '休止符', '音符名称与拍数', '拍号', '小节线与终止线', '音乐术语', '演唱与欣赏'],
+    sourceIds: sources,
+    modules: [
+      {
+        id: 'j1-music-literacy',
+        title: '读懂音乐的符号',
+        description: '把听到的节奏、音高和结构转化为可读的乐谱。',
+        topics: [
+          topic('j1-music-sound', '声音的四种性质', '音高、长短、强弱和音色让声音彼此不同，也是音乐表现的基本材料。', ['用频率理解音高，用振幅理解强弱。', '从乐器结构和发声方式比较音色。'], [['音高', '声音高低的感觉'], ['音色', '让不同声源可被分辨的声音品质']], '同一个音高由长笛和小提琴演奏，音色仍然不同。', 'listen'),
+          topic('j1-music-staff', '谱表、谱号与音名', '五线谱以线和间表示相对音高，谱号决定各位置代表的音名。', ['从高音谱号定位中央 C 附近音名。', '按级进方向快速读谱。'], [['谱号', '确定谱表音高位置的符号'], ['音名', 'C、D、E、F、G、A、B 的固定名称']], '高音谱号第二线是 G，因此又称 G 谱号。', 'match'),
+          topic('j1-music-rhythm', '音符、休止符与拍数', '音符表示发声时值，休止符表示静默时值；两者都属于节奏。', ['在四分音符为一拍时计算常见时值。', '让每小节总拍数符合拍号。'], [['时值', '音或休止持续的时间'], ['休止符', '表示音乐中静默时值的符号']], '4/4 拍中，一个二分音符加两个四分音符正好四拍。', 'puzzle'),
+          topic('j1-music-meter', '拍号、小节线与终止线', '拍号组织强弱规律，小节线分隔拍子，终止线标记乐段或作品结束。', ['解释拍号上下数字的意义。', '按强弱规律感受二拍、三拍和四拍。'], [['拍号', '说明每小节拍数和基本拍单位'], ['小节', '两条小节线之间的音乐单位']], '3/4 拍每小节三拍，常见强—弱—弱的感觉。', 'listen'),
+          topic('j1-music-performance', '演唱、欣赏与音乐术语', '演唱需要音准、节奏、呼吸和表达；欣赏则从人声形式、乐器、结构和情绪建立证据。', ['辨认独唱、齐唱与合唱。', '用 tempo、dynamics 和 timbre 描述音乐。'], [['速度', '音乐进行的快慢', 'tempo'], ['力度', '音乐强弱及其变化', 'dynamics']], '“渐强 crescendo”表示声音逐渐增强，不等于速度加快。', 'listen'),
+        ],
+      },
+    ],
+  }),
+  makeSubject({
+    id: 'j1-art',
+    name: '美术',
+    shortName: '艺',
+    englishName: 'Visual Art',
+    stage: 'junior-one',
+    language: 'zh',
+    answerLanguage: '华文说明，作品以视觉表达',
+    accent: '#d76848',
+    description: '以观察、透视、素描、水彩和名画转化发展视觉表达。',
+    officialScope: ['静物几何形体素描', '几何形体配搭名画创作', '一点透视风景画', '一点透视人文名画创作'],
+    sourceIds: sources,
+    modules: [
+      {
+        id: 'j1-art-foundation',
+        title: '从观察到创作',
+        description: '先看清结构、光线和空间，再作有目的的变化。',
+        topics: [
+          topic('j1-art-form', '几何形体与明暗', '复杂静物可先简化为球体、立方体、圆柱体和圆锥体，再观察光源形成的明暗关系。', ['先确定比例和轮廓轴线。', '区分亮面、灰面、暗面、反光与投影。'], [['明暗', '物体因受光程度不同产生的深浅'], ['投影', '物体遮挡光线在表面形成的影子']], '圆柱体的明暗通常沿曲面渐变，不应画成几条硬色带。', 'create'),
+          topic('j1-art-composition', '构图与名画转化', '转化名画不是照抄，而是保留可辨认的构图、色彩或主题，再加入新的形体和意义。', ['确定主次、平衡和视觉动线。', '说明保留与改变了哪些元素。'], [['构图', '安排画面元素以形成整体关系'], ['视觉动线', '观者目光在画面中的移动路径']], '可以保留名画的三角构图，把人物替换成静物几何体。', 'create'),
+          topic('j1-art-perspective', '一点透视的空间', '一点透视中，与观看方向平行的深度线会汇聚到地平线上的同一消失点。', ['先画地平线和消失点。', '让深度边缘向消失点收束。'], [['地平线', '与观察者眼睛高度对应的线'], ['消失点', '平行深度线在画面上看似汇聚的位置']], '走廊两侧和地砖边线朝同一消失点靠拢。', 'create'),
+          topic('j1-art-watercolour', '水彩的水分与层次', '水彩利用透明色层、纸面留白和水分控制形成光感，通常从浅到深叠加。', ['测试湿画法与干画法的边缘差异。', '保留高光并等待前一层干燥。'], [['罩染', '在干燥色层上叠加透明颜色'], ['留白', '保留纸面作为最亮部分']], '天空湿画可形成柔和过渡，建筑边缘则常用较干的笔保持清晰。', 'create'),
+        ],
+      },
+    ],
+  }),
+  makeSubject({
+    id: 'j1-pe',
+    name: '体育与健康',
+    shortName: '体',
+    englishName: 'Physical Education and Health',
+    stage: 'junior-one',
+    language: 'zh',
+    answerLanguage: '华文说明，动作以安全示范为准',
+    accent: '#2f9a7b',
+    description: '认识球类、田径、民俗体育、运动安全、营养与核心训练。',
+    officialScope: ['球类动作与规则', '田径动作与规则', '民俗体育', '运动伤害预防处理', '体育知识', '营养与健康', '核心训练'],
+    sourceIds: sources,
+    modules: [
+      {
+        id: 'j1-pe-health',
+        title: '安全、技能与健康',
+        description: '理解动作原理，在现实活动中由教师或合格成人监督练习。',
+        topics: [
+          topic('j1-pe-ball', '球类的共同基础', '篮球、排球、足球、羽球和乒乓球虽规则不同，都需要准备姿势、重心移动、空间意识和团队沟通。', ['保持膝盖微屈和可移动姿势。', '传球或击球前观察空间与队友。'], [['准备姿势', '让身体能快速反应的平衡姿势'], ['空间意识', '感知自己、他人和边界的位置']], '传球后继续移动寻找空位，比站在原地更能支持团队。', 'reflect'),
+          topic('j1-pe-athletics', '田径：跑、跳、投', '田径动作通过加速、节奏、起跳角度和安全落地有效传递力量。', ['跑步时保持稳定节奏和放松上身。', '跳跃练习优先学习安全落地。'], [['节奏', '动作时间和重复规律'], ['缓冲', '屈曲关节以吸收落地冲击']], '落地时膝髋适度弯曲并保持膝盖朝脚尖方向，有助吸收冲击。', 'reflect'),
+          topic('j1-pe-traditional', '民俗体育与协调', '跳绳、毽子、板鞋和高跷结合节奏、平衡、合作与文化经验。', ['先从低风险基础动作建立协调。', '按器材和场地规则练习。'], [['协调', '身体不同部分配合完成动作的能力'], ['平衡', '控制身体重心在支撑范围内']], '双人板鞋需要共同口令和一致步幅，团队节奏比个人速度重要。', 'reflect'),
+          topic('j1-pe-injury', '运动伤害预防与处理', '热身、技术、渐进负荷、装备和休息可降低风险；受伤时先停止活动并寻求成人或医疗协助。', ['辨认需要立即停止活动的警讯。', '不自行诊断严重疼痛、头部撞击或呼吸困难。'], [['热身', '逐步提高身体活动准备的过程'], ['渐进负荷', '逐步增加训练量与难度']], '若头部受撞后头晕或恶心，应立即停止运动并告诉老师或家长。', 'reflect'),
+          topic('j1-pe-nutrition-core', '营养、恢复与核心训练', '均衡饮食、补水、睡眠和适量训练共同支持成长与表现；核心稳定帮助控制动作而非追求极端次数。', ['认识主食、蛋白质、蔬果和水分的角色。', '以正确姿势做短时间核心练习。'], [['恢复', '身体在活动后修复和适应的过程'], ['核心稳定', '躯干肌群共同控制脊柱与骨盆']], '训练前后都应补水；极端节食不适合成长中的学生。', 'reflect'),
+        ],
+      },
+    ],
+  }),
+  makeSubject({
+    id: 'j1-guidance',
+    name: '辅导与学习力',
+    shortName: '辅',
+    englishName: 'Guidance and Learning Skills',
+    stage: 'junior-one',
+    language: 'zh',
+    answerLanguage: '华文为主，可用最舒服的语言表达感受',
+    accent: '#8d67ad',
+    description: '帮助新生认识自己、建立关系、管理时间与情绪，并以安全方式面对成长。',
+    officialScope: ['自我探索', '个人与团体', '老师与家庭关系', '高效学习', '时间管理', '情绪管理', '两性关系认识'],
+    sourceIds: sources,
+    modules: [
+      {
+        id: 'j1-guidance-transition',
+        title: '进入中学的学习与生活',
+        description: '以可练习的策略面对变化，并知道何时寻求可信成人协助。',
+        topics: [
+          topic('j1-guidance-self', '认识自己的优势与需要', '优势不是固定标签；通过具体经历观察自己在哪些条件下更投入、坚持和进步。', ['用事实描述优势而非只说“我很聪明”。', '把困难拆成技能、策略和支持需要。'], [['优势', '能帮助完成任务或建立关系的能力'], ['成长目标', '可通过行动逐步改善的具体方向']], '“我会把复杂任务画成图”比“我数学好”更能指出可重复使用的策略。', 'reflect'),
+          topic('j1-guidance-study', '高效学习不是读得久', '有效学习需要主动回忆、间隔复习、练习反馈和充足睡眠，而不是反复重读。', ['合上课本尝试说出重点。', '把复习分散到不同日子。', '分析错因并再做一道相似题。'], [['主动回忆', '不看答案尝试提取所学'], ['间隔复习', '在逐渐拉长的时间间隔重复学习']], '今天学、明天短复习、三天后再测，比考试前一次读三小时更稳固。', 'puzzle'),
+          topic('j1-guidance-time', '时间管理：先保护重要的事', '计划要包括固定时间、优先任务、缓冲和休息；过满的计划通常无法执行。', ['区分重要与紧急。', '把大任务切成 15–25 分钟的小步。', '每天结束时调整下一天。'], [['优先次序', '任务按重要性和时限的排列'], ['缓冲时间', '为延误和突发情况预留的时间']], '“复习科学”可拆成“10 分钟回忆细胞结构＋10 分钟做 3 题”。', 'create'),
+          topic('j1-guidance-emotion', '情绪是讯号，不是命令', '先辨认身体讯号和情绪名称，再选择安全行动；强烈情绪时可以暂停并寻求支持。', ['用“我感到…因为…我需要…”表达。', '练习呼吸、离开冲突、写下想法或找可信成人。'], [['情绪调节', '以安全方式理解和管理情绪反应'], ['可信成人', '愿意保护、倾听并采取适当行动的成年人']], '若持续难过、害怕、无法睡觉或有伤害自己的想法，应立即告诉家长、老师或辅导员。', 'reflect'),
+          topic('j1-guidance-relationships', '尊重、界限与健康关系', '健康关系建立在尊重、同意、诚实和安全界限上；任何人都可以拒绝让自己不舒服的接触或要求。', ['辨认尊重与控制行为的差异。', '用清楚语言表达界限。', '遇到秘密威胁或不安全情形立即告诉可信成人。'], [['界限', '保护个人身体、时间与感受的规则'], ['同意', '在没有压力下清楚、主动且可随时撤回的同意']], '“如果你是朋友就必须答应”是施压，不是尊重同意。', 'reflect'),
+        ],
+      },
+    ],
+  }),
+];
+

@@ -1,0 +1,255 @@
+import { makeSubject, type TopicSeed } from './factory';
+
+const sources = ['chkl-junior-one-curriculum', 'chkl-dual-track'];
+
+const topic = (
+  id: string,
+  title: string,
+  summary: string,
+  points: string[],
+  terms: TopicSeed['terms'] = [],
+  example?: string,
+  activity: TopicSeed['activity'] = 'puzzle',
+): TopicSeed => ({ id, title, summary, points, terms, example, activity });
+
+export const juniorCoreSubjects = [
+  makeSubject({
+    id: 'j1-chinese',
+    name: '华文',
+    shortName: '华',
+    englishName: 'Chinese Language',
+    stage: 'junior-one',
+    language: 'zh',
+    answerLanguage: '华文作答',
+    accent: '#d94841',
+    description: '依循初一上下册能力范围，发展阅读、语法、文学感受与写作表达。',
+    officialScope: ['十四个课本单元', '名句', '成语', '歇后语', '语音与语调', '句子类型', '词的感情色彩'],
+    sourceIds: sources,
+    modules: [
+      {
+        id: 'j1-zh-language',
+        title: '语言的结构与色彩',
+        description: '从声音、词语到句子理解华文如何准确表达。',
+        topics: [
+          topic('j1-zh-pronunciation', '语音、语调与意义', '语音要准确，语调则帮助表达陈述、疑问、惊讶和态度。', ['辨认声调和易混淆读音。', '朗读时根据标点和语意调整停顿与语调。'], [['语调', '说话时声音高低强弱的变化'], ['停顿', '朗读中按语意作短暂停止']], '同一句“你来了”用升调可表示询问，用降调多为陈述。', 'listen'),
+          topic('j1-zh-sentence-types', '句子类型与表达目的', '陈述、疑问、祈使和感叹句各自承担不同的沟通任务。', ['先判断说话者的目的。', '用相应语气词和标点完成句子。'], [['祈使句', '表示请求、命令或劝告的句子'], ['感叹句', '表达强烈感情的句子']], '“请把窗户关上。”是语气礼貌的祈使句。', 'sort'),
+          topic('j1-zh-word-colour', '词的感情色彩', '近义词可能分别带有褒义、贬义或中性色彩，选择时要配合语境。', ['分析说话者对对象的态度。', '避免把贬义词误用在赞扬语境。'], [['褒义', '带赞扬或肯定色彩'], ['贬义', '带批评或否定色彩']], '“果断”多为褒义，“武断”常含贬义。', 'match'),
+        ],
+      },
+      {
+        id: 'j1-zh-literacy',
+        title: '阅读、积累与写作',
+        description: '把语言积累转化为阅读推理和有细节的表达。',
+        topics: [
+          topic('j1-zh-idioms', '成语与歇后语', '成语凝练表达固定意义；歇后语用前后两部分形成比喻或双关。', ['理解典故和完整含义。', '根据对象、语气和句法位置使用。'], [['成语', '长期沿用、结构固定的短语'], ['歇后语', '由引子和解释构成的熟语']], '“八仙过海——各显神通”比喻各自拿出本领。', 'story'),
+          topic('j1-zh-reading', '从文本证据到主题', '主题不是一句口号，而是人物、事件、冲突和结局共同指向的中心意义。', ['梳理人物在关键事件前后的变化。', '用至少两处文本证据支持主题判断。'], [['主题', '作品通过内容表达的核心意义'], ['人物变化', '人物认识、态度或行动的转变']], '若人物从怕失败到愿意尝试，主题可能与勇气和成长有关。', 'story'),
+          topic('j1-zh-writing', '写出有画面的记叙文', '记叙文通过具体事件、动作、语言、心理和环境细节让读者看见变化。', ['用时间或因果顺序安排事件。', '在转折处放大动作和感受细节。', '结尾回应开头或题目。'], [['记叙', '叙述人物和事件的表达方式'], ['描写', '具体呈现人物或环境的表达方式']], '“我很紧张”可展开为手心冒汗、反复检查号码牌等可见细节。', 'create'),
+        ],
+      },
+    ],
+  }),
+  makeSubject({
+    id: 'j1-bm',
+    name: 'Bahasa Melayu 国文',
+    shortName: 'BM',
+    englishName: 'Bahasa Melayu',
+    stage: 'junior-one',
+    language: 'ms',
+    answerLanguage: 'Jawab dalam Bahasa Melayu',
+    accent: '#15856f',
+    description: 'Menggabungkan sukatan Dong Zong dan KSSM Tingkatan 1 untuk UEC dan UASA.',
+    officialScope: ['Karangan', 'Rumusan', 'Petikan buku teks', 'Petikan bebas', 'Sistem Bahasa'],
+    sourceIds: sources,
+    modules: [
+      {
+        id: 'j1-bm-comprehension',
+        title: 'Pemahaman dan Sistem Bahasa',
+        description: 'Baca secara aktif dan gunakan tatabahasa mengikut konteks.',
+        topics: [
+          topic('j1-bm-petikan', 'Membaca petikan secara berlapis', 'Bacaan pertama memahami gambaran keseluruhan, bacaan kedua menanda bukti, dan bacaan ketiga menyemak jawapan.', ['Kenal pasti idea utama setiap perenggan.', 'Bezakan fakta tersurat dengan inferens tersirat.'], [['tersurat', 'maklumat yang dinyatakan secara langsung'], ['tersirat', 'maklumat yang disimpulkan daripada petunjuk']], 'Tindakan watak yang berulang boleh menunjukkan sikap walaupun sifat itu tidak dinyatakan.', 'story'),
+          topic('j1-bm-sistem', 'Sistem Bahasa dalam ayat', 'Tatabahasa perlu dianalisis melalui fungsi kata, susunan ayat dan makna keseluruhan.', ['Kenal pasti golongan kata dan fungsinya.', 'Semak imbuhan, kata sendi dan penjodoh bilangan dalam konteks.'], [['golongan kata', 'kategori kata mengikut fungsi'], ['kata sendi', 'kata yang menghubungkan frasa nama dengan unsur lain']], '“di sekolah” menggunakan kata sendi “di”; “ditulis” menggunakan imbuhan pasif “di-”.', 'match'),
+          topic('j1-bm-kefahaman-subjektif', 'Jawapan subjektif yang tepat', 'Jawapan subjektif perlu lengkap, relevan dan menggunakan bukti tanpa menyalin seluruh petikan.', ['Ikut jumlah isi yang diminta.', 'Tulis jawapan dalam ayat lengkap dan gramatis.'], [['relevan', 'berkaitan secara langsung dengan soalan'], ['gramatis', 'mematuhi sistem tatabahasa']], 'Soalan dua markah yang meminta dua sebab memerlukan dua isi yang berbeza.', 'puzzle'),
+        ],
+      },
+      {
+        id: 'j1-bm-writing',
+        title: 'Penulisan',
+        description: 'Bina isi, huraian dan bahasa yang teratur.',
+        topics: [
+          topic('j1-bm-rumusan', 'Rumusan tanpa mengubah maksud', 'Rumusan memilih isi penting, menggabungkan idea berkaitan dan menulis semula secara padat.', ['Tentukan fokus rumusan sebelum memilih isi.', 'Gunakan kata sendiri tanpa menambah pendapat baharu.'], [['fokus', 'aspek khusus yang perlu dirumuskan'], ['isi utama', 'maklumat terpenting yang menjawab fokus']], 'Dua contoh yang menyokong idea sama boleh digabungkan menjadi satu isi umum.', 'sort'),
+          topic('j1-bm-karangan', 'Karangan yang berkembang', 'Setiap isi karangan perlu dihuraikan dengan sebab, cara, contoh atau kesan.', ['Rancang pendahuluan, tiga isi dan penutup.', 'Gunakan penanda wacana untuk menghubungkan idea.'], [['penanda wacana', 'kata atau frasa yang menghubungkan idea'], ['huraian', 'penerangan lanjut bagi sesuatu isi']], 'Isi “membaca menambah ilmu” boleh dihuraikan dengan contoh membaca berita sains dan kesannya.', 'create'),
+        ],
+      },
+    ],
+  }),
+  makeSubject({
+    id: 'j1-english',
+    name: 'English',
+    shortName: 'EN',
+    englishName: 'English Language',
+    stage: 'junior-one',
+    language: 'en',
+    answerLanguage: 'Answer in English',
+    accent: '#7b55c7',
+    description: 'CEFR A2-aligned reading, grammar, vocabulary, composition, listening and speaking practice.',
+    officialScope: ['Comprehension', 'Grammar', 'Vocabulary', 'Reading response', 'Composition and summary', 'Spelling and dictation', 'Speaking and listening'],
+    sourceIds: sources,
+    modules: [
+      {
+        id: 'j1-en-communication',
+        title: 'Meaning and communication',
+        description: 'Use English to understand, explain and interact.',
+        topics: [
+          topic('j1-en-reading', 'Reading for structure and evidence', 'A reader tracks the main idea, paragraph roles, references and supporting evidence.', ['Summarise each paragraph in a short phrase.', 'Trace pronouns and linking words to understand connections.'], [['reference', 'a word that points to another idea or noun'], ['main idea', 'the central point developed by a text']], 'In “Mira picked up the violin. It felt heavy,” “It” refers to the violin.', 'story'),
+          topic('j1-en-vocabulary', 'Vocabulary networks', 'Words are easier to remember when connected through meaning, form, collocation and context.', ['Learn common word partners rather than isolated definitions.', 'Use prefixes, suffixes and roots to infer new meanings.'], [['collocation', 'words that commonly occur together'], ['word family', 'related forms such as decide, decision and decisive']], 'We say “make a decision,” not “do a decision.”', 'match'),
+          topic('j1-en-speaking', 'Speaking with a clear message', 'A presentation needs one main message, a logical sequence and examples that listeners can follow.', ['Plan an opening, two or three key points and a close.', 'Use signposting phrases and purposeful pauses.'], [['signposting', 'phrases that guide listeners through a talk'], ['pace', 'the speed at which a speaker talks']], '“First, I will explain the problem. Next, I will show our solution.”', 'create'),
+          topic('j1-en-listening', 'Listening for gist and detail', 'Effective listeners first identify the situation and purpose, then listen again for precise details.', ['Predict likely vocabulary from the context.', 'Use short notes rather than trying to write every word.'], [['gist', 'the general meaning'], ['detail', 'a specific piece of information']], 'In an announcement, listen for who, where, when and what action is required.', 'listen'),
+        ],
+      },
+      {
+        id: 'j1-en-writing',
+        title: 'Grammar and writing',
+        description: 'Build accurate sentences and connected paragraphs.',
+        topics: [
+          topic('j1-en-sentence-control', 'Sentence control', 'Writers combine clauses carefully to show time, cause, contrast and condition without creating fragments or run-ons.', ['Identify the independent clause in every sentence.', 'Choose conjunctions that express the intended relationship.'], [['clause', 'a group of words containing a subject and verb'], ['conjunction', 'a word that connects clauses or ideas']], '“Although it rained, the match continued” shows contrast.', 'sort'),
+          topic('j1-en-composition', 'Composition: scene, change, reflection', 'A narrative becomes meaningful when a character faces a change and the details build toward it.', ['Open close to the important event.', 'Use specific actions and dialogue to reveal character.'], [['narrative', 'writing that tells a connected story'], ['reflection', 'what the experience means to the writer or character']], 'Instead of “I was scared,” show a hand tightening around the microphone.', 'create'),
+          topic('j1-en-summary', 'Summary writing', 'A summary preserves the original meaning while removing examples, repetition and minor detail.', ['Identify the writer’s central claim and key supporting points.', 'Paraphrase accurately and keep a neutral tone.'], [['paraphrase', 'express the same meaning in different words'], ['neutral tone', 'language without personal judgement']], 'Three examples of pollution can be condensed into the broader idea “human activity damages waterways.”', 'puzzle'),
+        ],
+      },
+    ],
+  }),
+  makeSubject({
+    id: 'j1-math-zh',
+    name: '数学',
+    shortName: '数',
+    englishName: 'Mathematics (Chinese track)',
+    stage: 'junior-one',
+    language: 'zh-en',
+    answerLanguage: '统考以华文作答，附 English terms',
+    accent: '#0b57d0',
+    description: '以华文建立数、代数、方程与几何概念，同时保留关键英文术语。',
+    officialScope: ['小学算术延伸', '自然数性质', '代数式', '一元一次方程式', '几何基本概念'],
+    sourceIds: sources,
+    modules: [
+      {
+        id: 'j1-math-number-algebra',
+        title: '从数到代数',
+        description: '发现数的结构，并用符号表达一般关系。',
+        topics: [
+          topic('j1-math-natural', '自然数的性质', '质数、因数、倍数和整除性帮助我们看见自然数的内部结构。', ['用 prime factorisation 分解合数。', '以质因数判断 HCF 与 LCM。'], [['质数', '只有 1 和本身两个正因数', 'prime number'], ['质因数分解', '把数写成质数乘积', 'prime factorisation']], '84 = 2² × 3 × 7，因此它能被 2、3、4、6、7 等整除。', 'puzzle'),
+          topic('j1-math-expression', '代数式表达规律', '字母代表可变化或未知的数，代数式把数量关系压缩成可运算的形式。', ['区分 term、coefficient 和 constant。', '只有同类项 like terms 才能合并。'], [['项', '由加减号分开的部分', 'term'], ['系数', '乘在字母前的数', 'coefficient']], '3x + 2x - 4 = 5x - 4；3x 与 2x 是同类项。', 'match'),
+          topic('j1-math-linear-equation', '把未知数变得看得见', '解一元一次方程式的核心是保持等式两边平衡，而不是机械地“移项变号”。', ['等式两边同时进行相同运算，平衡不变。', '每一步都让含 x 的项更集中。', '把答案代回原式验证。'], [['方程式', '含未知数的等式', 'equation'], ['等式性质', '两边同加减乘除相同非零数仍相等', 'properties of equality']], '2x + 5 = 17；两边减 5 得 2x = 12，再两边除 2 得 x = 6。', 'balance'),
+        ],
+      },
+      {
+        id: 'j1-math-geometry',
+        title: '几何语言与推理',
+        description: '用定义、图形关系和测量建立严谨空间思维。',
+        topics: [
+          topic('j1-math-geometry-basics', '点、线、角与多边形', '几何定义让我们能准确描述图形，图示则帮助建立关系但不能代替证明。', ['分辨线段、射线和直线。', '利用 angle relationships 求未知角。', '按边和角的性质分类三角形。'], [['对顶角', '两直线相交时相对的角且相等', 'vertically opposite angles'], ['平行线', '同平面内永不相交的直线', 'parallel lines']], '若两直线相交，一个角是 68°，它的对顶角也是 68°。', 'puzzle'),
+        ],
+      },
+    ],
+  }),
+  makeSubject({
+    id: 'j1-mathematics-en',
+    name: 'Mathematics',
+    shortName: 'M',
+    englishName: 'Mathematics (Government track)',
+    stage: 'junior-one',
+    language: 'en',
+    answerLanguage: 'Answer in English for the government track',
+    accent: '#2877c8',
+    description: 'English-medium mathematics vocabulary and UASA-style reasoning alongside the Chinese track.',
+    officialScope: ['Number concepts', 'Algebraic reasoning', 'Geometry and measurement'],
+    sourceIds: sources,
+    modules: [
+      {
+        id: 'j1-math-en-core',
+        title: 'Mathematical language',
+        description: 'Explain methods and interpret questions accurately in English.',
+        topics: [
+          topic('j1-math-en-integers', 'Integers and order', 'Integers extend the number line below zero; direction and distance help explain operations.', ['Compare integers by position on a number line.', 'Interpret subtraction as a change or difference.'], [['integer', 'a whole number, positive, negative or zero'], ['absolute value', 'distance from zero on a number line']], '−3 is greater than −7 because it lies farther to the right.', 'puzzle'),
+          topic('j1-math-en-algebra', 'Translating words into algebra', 'Algebraic expressions represent repeated relationships without choosing a particular value first.', ['Define the variable before writing an expression.', 'Preserve the order in phrases such as “five less than x”.'], [['variable', 'a symbol representing a number'], ['expression', 'numbers and symbols joined by operations']], '“Five less than twice a number n” is 2n − 5.', 'match'),
+          topic('j1-math-en-geometry', 'Reasoning with angles', 'Angle facts are used in connected steps, and every conclusion should name the fact that supports it.', ['Mark known facts directly on the diagram.', 'State the angle rule used at each step.'], [['supplementary angles', 'angles with a total of 180°'], ['complementary angles', 'angles with a total of 90°']], 'Angles on a straight line sum to 180°.', 'puzzle'),
+        ],
+      },
+    ],
+  }),
+  makeSubject({
+    id: 'j1-science-zh',
+    name: '科学',
+    shortName: '科',
+    englishName: 'Science (Chinese track)',
+    stage: 'junior-one',
+    language: 'zh-en',
+    answerLanguage: '统考以华文作答，附 scientific terms',
+    accent: '#ef8c22',
+    description: '以探究为主线学习生物、地球、物质、力、声、水和宇宙。',
+    officialScope: ['科学与实验室', '细胞与生物体', '岩石与土壤', '信息获取和处理', '生殖与发育', '多样性与演化', '水与溶解', '植物一生', '物质性质', '测量', '声音和耳', '运动、力、压强与平衡', '太阳系与地月运动', '恒星星系与宇宙', '水的密度和压强'],
+    sourceIds: sources,
+    modules: [
+      {
+        id: 'j1-science-life',
+        title: '生命系统',
+        description: '从细胞到生物体，理解结构、功能、繁殖与多样性。',
+        topics: [
+          topic('j1-science-cell', '细胞是生命的基本单位', '细胞通过不同结构完成生命活动；多细胞生物中，细胞组成组织、器官和系统。', ['比较 animal cell 与 plant cell 的共同和特有结构。', '用“结构适应功能”解释细胞差异。'], [['细胞膜', '控制物质进出细胞', 'cell membrane'], ['细胞核', '含遗传信息并控制活动', 'nucleus']], '叶肉细胞有大量叶绿体以进行光合作用；根毛细胞形状延长以增加吸水表面积。', 'match'),
+          topic('j1-science-senses', '人如何获取和处理信息', '感受器接收刺激，神经传递信号，中枢神经系统处理后产生反应。', ['区分 stimulus、receptor 和 response。', '说明感觉器官结构与功能的关系。'], [['刺激', '环境中可被感知的变化', 'stimulus'], ['感受器', '检测特定刺激的细胞或结构', 'receptor']], '强光刺激视网膜感光细胞，神经信号传到脑，瞳孔反射性缩小。', 'story'),
+          topic('j1-science-reproduction', '生殖、发育与生命周期', '生殖延续物种，受精形成合子，之后经过细胞分裂和分化发育。', ['区分有性与无性生殖。', '按顺序说明人类生殖和胚胎发育主要阶段。'], [['受精', '精子与卵细胞融合', 'fertilisation'], ['分化', '细胞形成不同结构和功能', 'differentiation']], '植物开花、传粉、受精、结果和种子萌发构成一个相连的生命周期。', 'sort'),
+          topic('j1-science-diversity', '多样性、分类与演化', '分类依据共同特征整理生物；遗传变异和环境选择长期累积可推动演化。', ['用可观察特征建立分类键。', '区分个体适应与族群跨世代演化。'], [['分类键', '按特征逐步辨认生物的工具', 'classification key'], ['自然选择', '较适应环境的个体留下更多后代', 'natural selection']], '抗药性不是单只细菌主动改变，而是抗药个体在选择压力下比例增加。', 'puzzle'),
+        ],
+      },
+      {
+        id: 'j1-science-matter-earth',
+        title: '物质、地球与水',
+        description: '把微观性质、测量与地球系统联系起来。',
+        topics: [
+          topic('j1-science-matter', '物质及其性质', '物质具有质量并占据空间，可通过密度、溶解性、导电性等性质识别和选择用途。', ['区分 physical property 与 chemical property。', '以证据比较不同材料。'], [['密度', '单位体积的质量', 'density'], ['溶解性', '物质在溶剂中溶解的能力', 'solubility']], '同体积铁和木块质量不同，说明它们密度不同。', 'puzzle'),
+          topic('j1-science-measurement', '测量与不确定度', '科学测量必须选择合适仪器、单位和读数方式，并承认测量有不确定度。', ['按量程和精度选择仪器。', '读刻度时视线垂直，减少 parallax error。'], [['精度', '测量分辨细小差异的能力', 'precision'], ['视差', '视线角度造成的读数误差', 'parallax error']], '量筒读数应读取液面弯月面最低点，并使眼睛与液面同高。', 'puzzle'),
+          topic('j1-science-rocks-water', '岩石、土壤与水', '岩石循环、风化和土壤形成互相连接；水的溶解与密度影响自然和生活现象。', ['比较火成岩、沉积岩和变质岩的形成。', '解释温度、搅拌与颗粒大小对溶解速率的影响。'], [['风化', '岩石在原地破碎或改变', 'weathering'], ['饱和溶液', '在特定条件下不能再溶解更多溶质', 'saturated solution']], '升温通常加快固体溶解，但“溶解更快”不一定等于“最终溶解更多”。', 'story'),
+        ],
+      },
+      {
+        id: 'j1-science-physics',
+        title: '声、力、压强与宇宙',
+        description: '用模型和证据解释看不见的作用。',
+        topics: [
+          topic('j1-science-sound', '声音与耳', '声音由振动产生，以波传递能量；频率影响音调，振幅影响响度。', ['声音需要介质传播。', '说明外耳、中耳和内耳如何协同。'], [['频率', '每秒振动次数', 'frequency'], ['振幅', '振动偏离平衡位置的最大距离', 'amplitude']], '拉紧的弦振动更快，发出的音调通常更高。', 'listen'),
+          topic('j1-science-force-pressure', '运动、力、压强与稳度', '力改变运动，压强取决于力和作用面积，稳度与重心及支撑面有关。', ['用 force diagram 表示方向。', '以 P = F/A 比较压强。', '降低重心或扩大支撑面可提高稳度。'], [['压强', '单位面积上受到的力', 'pressure'], ['重心', '物体重量可视为集中的位置', 'centre of gravity']], '雪鞋增大接触面积，在相同重量下减小对雪面的压强。', 'balance'),
+          topic('j1-science-space', '地月运动、太阳系与宇宙', '自转、公转和相对位置解释昼夜、季节和月相；恒星组成星系，宇宙尺度远超太阳系。', ['区分 rotation 与 revolution。', '用光照模型解释月相。', '按太阳系、星系、宇宙建立尺度层次。'], [['公转', '天体绕另一物体运行', 'revolution'], ['星系', '由大量恒星、气体和尘埃组成的系统', 'galaxy']], '地球自转约 24 小时；绕太阳公转约 365.25 天。', 'puzzle'),
+        ],
+      },
+    ],
+  }),
+  makeSubject({
+    id: 'j1-science-en',
+    name: 'Science',
+    shortName: 'Sci',
+    englishName: 'Science (Government track)',
+    stage: 'junior-one',
+    language: 'en',
+    answerLanguage: 'Answer in English for the government track',
+    accent: '#df7a1a',
+    description: 'English-medium investigation, biology, matter, Earth, optics, response and reproduction.',
+    officialScope: ['Scientific investigation', 'Cell as basic unit of life', 'Matter', 'Earth', 'Light and optics', 'Coordination and response', 'Reproduction'],
+    sourceIds: sources,
+    modules: [
+      {
+        id: 'j1-science-en-core',
+        title: 'Scientific explanations in English',
+        description: 'Build precise vocabulary and evidence-based answers for the government track.',
+        topics: [
+          topic('j1-science-en-investigation', 'Scientific investigation', 'A valid investigation links a testable question, variables, repeatable method, data and a conclusion limited by evidence.', ['Identify manipulated, responding and constant variables.', 'Distinguish observation, inference and conclusion.'], [['hypothesis', 'a testable prediction with a reason'], ['variable', 'a factor that can change']], 'Repeat trials and calculate a mean to reduce the influence of random variation.', 'sort'),
+          topic('j1-science-en-cell', 'Cell as the basic unit of life', 'Cell structures work together, and specialised cells have adaptations that support their functions.', ['Compare plant and animal cells.', 'Connect organelles with their roles.'], [['organelle', 'a specialised structure inside a cell'], ['tissue', 'a group of similar cells working together']], 'Mitochondria release usable energy through respiration; active cells often contain more mitochondria.', 'match'),
+          topic('j1-science-en-matter', 'Matter and particle ideas', 'The particle model explains states, diffusion and changes of state through arrangement, motion and energy.', ['Describe particles in solids, liquids and gases.', 'Explain changes of state without saying particles themselves expand.'], [['diffusion', 'net movement from high to low concentration'], ['particle model', 'a model describing matter as tiny moving particles']], 'Heating increases particle kinetic energy, so particles move faster and may overcome attractions.', 'puzzle'),
+          topic('j1-science-en-earth', 'Earth systems', 'The geosphere, hydrosphere, atmosphere and biosphere interact through cycles and energy flows.', ['Describe basic Earth layers and surface processes.', 'Trace matter through a simple cycle.'], [['geosphere', 'the solid parts of Earth'], ['water cycle', 'continuous movement of water through Earth systems']], 'Evaporation moves liquid water into the atmosphere; condensation forms droplets.', 'story'),
+          topic('j1-science-en-light', 'Light and optics', 'Light travels in straight lines, reflects predictably and refracts when its speed changes between media.', ['Draw incident and reflected rays accurately.', 'Use the normal when measuring angles.'], [['reflection', 'bouncing of light from a surface'], ['refraction', 'change in direction as light enters another medium']], 'The angle of incidence equals the angle of reflection, both measured from the normal.', 'puzzle'),
+          topic('j1-science-en-response', 'Coordination and response', 'Receptors detect stimuli, the nervous system processes information, and effectors produce responses.', ['Order the stimulus–receptor–coordinator–effector pathway.', 'Compare voluntary actions and reflexes.'], [['effector', 'a muscle or gland producing a response'], ['reflex', 'a rapid automatic response']], 'Touching a hot surface triggers a spinal reflex before conscious pain processing is complete.', 'sort'),
+          topic('j1-science-en-reproduction', 'Reproduction and development', 'Reproduction transfers genetic information; fertilisation combines gametes and development follows organised cell division.', ['Compare sexual and asexual reproduction.', 'Use correct scientific terms for human and plant reproduction.'], [['gamete', 'a reproductive cell with half the usual chromosome number'], ['fertilisation', 'fusion of male and female gametes']], 'Pollination transfers pollen; fertilisation occurs later when nuclei fuse.', 'match'),
+        ],
+      },
+    ],
+  }),
+];
+
