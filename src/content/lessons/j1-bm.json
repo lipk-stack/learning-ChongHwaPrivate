@@ -1,0 +1,899 @@
+{
+  "subjectId": "j1-bm",
+  "guides": [
+    {
+      "lessonId": "j1-bm-petikan",
+      "addedOn": "2026-12-12",
+      "hook": "Setiap hari anda membaca mesej kumpulan kelas, papan tanda dan berita. Dalam pelajaran ini anda akan belajar membaca petikan secara berlapis supaya dapat mencari idea utama serta membezakan maklumat tersurat dengan maklumat tersirat.",
+      "sections": [
+        {
+          "heading": "Apakah bacaan berlapis?",
+          "body": [
+            "Bacaan berlapis bermaksud kita membaca petikan yang sama lebih daripada sekali, tetapi setiap kali dengan tujuan yang berbeza. Murid yang membaca sekali sahaja dengan tergesa-gesa selalunya terlepas petunjuk penting.",
+            "Cara ini sesuai untuk bahagian Petikan dan Kefahaman. Petikan biasanya pendek, jadi masa untuk membaca tiga kali memang ada jika anda membaca dengan fokus."
+          ],
+          "table": {
+            "caption": "Tiga lapis bacaan",
+            "headers": ["Bacaan", "Tujuan", "Apa yang dilakukan"],
+            "rows": [
+              ["Pertama", "Memahami gambaran keseluruhan", "Baca dari awal hingga akhir tanpa berhenti. Tanya diri: petikan ini tentang apa?"],
+              ["Kedua", "Menanda bukti", "Baca soalan dahulu, kemudian garis kata kunci dan ayat yang menjawab soalan."],
+              ["Ketiga", "Menyemak jawapan", "Bandingkan jawapan dengan petikan. Pastikan jawapan tepat dan tidak menambah maklumat yang tiada."]
+            ]
+          },
+          "note": "Baca soalan sebelum bacaan kedua supaya anda tahu bukti apa yang perlu dicari."
+        },
+        {
+          "heading": "Idea utama dan idea sampingan",
+          "body": [
+            "Setiap perenggan mempunyai satu idea utama, iaitu perkara pokok yang hendak disampaikan oleh penulis. Ayat yang membawa idea utama dipanggil ayat topik.",
+            "Ayat topik selalunya ialah ayat pertama perenggan, tetapi kadang-kadang terletak di hujung perenggan sebagai kesimpulan. Ayat-ayat lain ialah idea sampingan, iaitu huraian, contoh atau bukti yang menyokong idea utama.",
+            "Contohnya, dalam perenggan 'Membaca memberi banyak faedah. Kita dapat menambah ilmu, memperluas kosa kata dan melatih daya fikir.', ayat pertama ialah idea utama. Tiga faedah dalam ayat kedua hanyalah contoh yang menyokongnya."
+          ],
+          "bullets": [
+            "Idea utama bersifat umum dan merangkumi seluruh perenggan.",
+            "Idea sampingan bersifat khusus, seperti contoh, sebab atau angka.",
+            "Uji jawapan anda: jika ayat itu dibuang, adakah perenggan masih ada fokus? Jika tidak, ayat itu idea utama."
+          ]
+        },
+        {
+          "heading": "Maklumat tersurat",
+          "body": [
+            "Maklumat tersurat ialah maklumat yang dinyatakan secara langsung dalam petikan. Anda boleh menunjuk ayat itu dengan jari. Contohnya, 'Aiman tiba di sekolah sebelum pukul tujuh' ialah maklumat tersurat kerana ayat itu memang tertulis dalam petikan.",
+            "Soalan yang bermula dengan Apakah, Siapakah, Bilakah, Di manakah atau Nyatakan selalunya meminta maklumat tersurat. Jawapannya diambil terus daripada petikan, tetapi tetap ditulis dalam ayat lengkap."
+          ]
+        },
+        {
+          "heading": "Maklumat tersirat dan inferens",
+          "body": [
+            "Maklumat tersirat tidak ditulis secara terus. Kita perlu membuat inferens, iaitu kesimpulan yang dibuat berdasarkan petunjuk dalam petikan.",
+            "Petunjuk yang paling biasa ialah tindakan watak, terutamanya tindakan yang berulang, kata-kata watak dan cara watak lain bertindak balas terhadapnya. Penulis jarang menulis 'Aiman seorang yang rajin', tetapi menunjukkannya melalui perbuatan Aiman."
+          ],
+          "table": {
+            "caption": "Daripada petunjuk kepada inferens",
+            "headers": ["Petunjuk dalam petikan", "Inferens (sifat tersirat)"],
+            "rows": [
+              ["Aiman menyapu bilik darjah walaupun bukan gilirannya bertugas.", "rajin dan bertanggungjawab"],
+              ["Mei Ling selalu berkongsi bekalnya dengan rakan yang tidak membawa makanan.", "pemurah dan prihatin"],
+              ["Raju menyemak kerja rumahnya tiga kali sebelum menghantarnya.", "teliti"],
+              ["Siti menolong seorang warga emas melintas jalan di hadapan sekolah.", "baik hati dan suka menolong"]
+            ]
+          },
+          "note": "Inferens mesti berdasarkan bukti dalam petikan. Jangan meneka sesuatu yang tiada petunjuknya."
+        },
+        {
+          "heading": "Langkah menjawab soalan kefahaman",
+          "body": [
+            "Gunakan langkah yang sama untuk setiap soalan supaya jawapan anda teratur dan tidak tersasar."
+          ],
+          "bullets": [
+            "Kenal pasti jenis soalan: tersurat, tersirat atau pendapat.",
+            "Cari perenggan yang berkaitan dan garis bukti.",
+            "Untuk soalan tersirat, tulis sifat atau kesimpulan, bukan menyalin ayat petikan bulat-bulat.",
+            "Tulis jawapan dalam ayat lengkap.",
+            "Semak semula dengan petikan pada bacaan ketiga."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Mencari sifat tersirat",
+          "problem": "Baca petikan: 'Setiap pagi, Aiman tiba di sekolah sebelum pukul tujuh. Dia menyapu bilik darjah dan menyusun kerusi walaupun hari itu bukan gilirannya bertugas.' Apakah sifat Aiman yang tersirat?",
+          "steps": [
+            "Petikan tidak menulis perkataan 'rajin' atau 'bertanggungjawab'. Jadi, soalan ini meminta inferens.",
+            "Petunjuk pertama: Aiman datang awal setiap pagi, iaitu tindakan yang berulang.",
+            "Petunjuk kedua: dia membersihkan kelas walaupun bukan tugasnya."
+          ],
+          "answer": "Aiman seorang yang rajin dan bertanggungjawab."
+        },
+        {
+          "title": "Membezakan tersurat dengan tersirat",
+          "problem": "Berdasarkan petikan yang sama, yang manakah maklumat tersurat: (a) Aiman tiba di sekolah sebelum pukul tujuh, atau (b) Aiman disayangi oleh gurunya?",
+          "steps": [
+            "Cari setiap pilihan dalam petikan.",
+            "Pilihan (a) tertulis dengan jelas dalam ayat pertama.",
+            "Pilihan (b) tidak disebut langsung, dan tiada petunjuk tentang gurunya."
+          ],
+          "answer": "Maklumat tersurat ialah 'Aiman tiba di sekolah sebelum pukul tujuh.'"
+        },
+        {
+          "title": "Mengenal pasti idea utama",
+          "problem": "Baca perenggan: 'Membaca memberi banyak faedah. Kita dapat menambah ilmu, memperluas kosa kata dan melatih daya fikir.' Apakah idea utama perenggan ini?",
+          "steps": [
+            "Ayat pertama bersifat umum: membaca ada faedahnya.",
+            "Ayat kedua menyenaraikan tiga contoh faedah, iaitu idea sampingan.",
+            "Ketiga-tiga contoh menyokong ayat pertama, jadi ayat pertama ialah ayat topik."
+          ],
+          "answer": "Idea utama perenggan ini ialah 'Membaca memberi banyak faedah.'"
+        }
+      ],
+      "terms": [
+        ["tersurat", "maklumat yang dinyatakan secara langsung dalam petikan", "字面信息"],
+        ["tersirat", "maklumat yang disimpulkan daripada petunjuk, tidak ditulis secara terus", "隐含意思"],
+        ["inferens", "kesimpulan yang dibuat berdasarkan bukti dalam petikan", "推断"],
+        ["idea utama", "perkara pokok yang hendak disampaikan dalam sesuatu perenggan", "主旨"],
+        ["ayat topik", "ayat yang membawa idea utama perenggan", "主题句"],
+        ["idea sampingan", "huraian, contoh atau bukti yang menyokong idea utama", "次要内容"]
+      ],
+      "mistakes": [
+        "Memilih contoh sebagai idea utama. Ingat, idea utama bersifat umum, manakala contoh bersifat khusus.",
+        "Menjawab soalan tersirat dengan menyalin ayat petikan. Tukarkan bukti itu kepada sifat atau kesimpulan.",
+        "Membuat inferens tanpa bukti, seperti meneka perasaan watak yang tidak ditunjukkan dalam petikan.",
+        "Membaca sekali sahaja dengan tergesa-gesa lalu terlepas perkataan penting seperti 'walaupun' atau 'setiap'."
+      ],
+      "summary": [
+        "Baca petikan tiga kali: faham, tanda bukti, semak jawapan.",
+        "Idea utama biasanya dalam ayat topik, selalunya ayat pertama perenggan.",
+        "Maklumat tersurat dinyatakan secara langsung dalam petikan.",
+        "Maklumat tersirat disimpulkan daripada petunjuk seperti tindakan watak yang berulang.",
+        "Setiap inferens mesti disokong oleh bukti dalam petikan."
+      ]
+    },
+    {
+      "lessonId": "j1-bm-sistem",
+      "addedOn": "2026-12-12",
+      "hook": "Ayat yang betul tatabahasanya membuatkan maksud anda jelas, sama ada dalam karangan atau mesej kepada guru. Dalam pelajaran ini anda akan belajar mengenal golongan kata, memilih kata sendi nama yang tepat dan membina ayat pasif.",
+      "sections": [
+        {
+          "heading": "Empat golongan kata",
+          "body": [
+            "Golongan kata ialah kategori kata mengikut fungsinya dalam ayat. Bahasa Melayu mempunyai empat golongan kata utama: kata nama, kata kerja, kata adjektif dan kata tugas.",
+            "Untuk mengenal golongan sesuatu kata, lihat tugasnya dalam ayat. Dalam ayat 'Bunga itu sangat cantik', 'bunga' ialah kata nama, 'itu' ialah kata penunjuk, 'sangat' ialah kata penguat dan 'cantik' ialah kata adjektif kerana ia menerangkan sifat bunga."
+          ],
+          "table": {
+            "caption": "Golongan kata dan fungsinya",
+            "headers": ["Golongan kata", "Fungsi", "Contoh"],
+            "rows": [
+              ["Kata nama", "Menamakan orang, haiwan, benda, tempat atau perkara", "murid, kucing, buku, Kuala Lumpur, kejujuran"],
+              ["Kata kerja", "Menyatakan perbuatan atau keadaan", "berlari, menulis, tidur, membaca"],
+              ["Kata adjektif", "Menerangkan sifat atau keadaan kata nama", "cantik, tinggi, rajin, merah"],
+              ["Kata tugas", "Membantu ayat dari segi tatabahasa", "di, daripada, dan, sangat, itu, tidak"]
+            ]
+          }
+        },
+        {
+          "heading": "Kata sendi nama yang selalu tertukar",
+          "body": [
+            "Kata sendi nama hadir di hadapan frasa nama, seperti 'di sekolah' dan 'kepada ibu'. Beberapa pasangan kata sendi nama sering tertukar kerana bunyinya hampir sama, tetapi penggunaannya berbeza.",
+            "Kata sendi 'di' dan 'ke' ditulis terpisah daripada kata yang mengikutinya: di sekolah, ke kantin. Jangan keliru dengan awalan di- yang ditulis rapat pada kata kerja, seperti ditulis dan dibaca."
+          ],
+          "table": {
+            "caption": "Pasangan kata sendi nama",
+            "headers": ["Kata sendi", "Digunakan untuk", "Contoh"],
+            "rows": [
+              ["di", "tempat", "Kami belajar di perpustakaan."],
+              ["pada", "masa, orang atau haiwan", "Ujian diadakan pada hari Isnin. Buku itu ada pada Ali."],
+              ["ke", "arah atau tempat yang dituju", "Ayah pergi ke Ipoh."],
+              ["kepada", "orang, haiwan atau perkara abstrak", "Adik memberi kad kepada guru."],
+              ["dari", "tempat, masa atau arah asal", "Dia datang dari Melaka."],
+              ["daripada", "orang (sumber), asal bahan, perbandingan", "Adik menerima hadiah daripada ibunya. Kerusi diperbuat daripada kayu. Ali lebih tinggi daripada Ahmad."]
+            ]
+          },
+          "note": "Jika sumbernya manusia, gunakan 'daripada', bukan 'dari'."
+        },
+        {
+          "heading": "Ayat aktif dan ayat pasif",
+          "body": [
+            "Dalam ayat aktif, pelaku berada di hadapan: 'Puan Lim menulis surat itu.' Dalam ayat pasif, perkara yang dikenai perbuatan diletakkan di hadapan: 'Surat itu ditulis oleh Puan Lim.'",
+            "Bagi pelaku orang ketiga atau nama orang, ayat pasif dibina dengan awalan di- pada kata kerja, diikuti oleh 'oleh' dan pelaku. Kata kerja 'menulis' menjadi 'ditulis', 'membaca' menjadi 'dibaca' dan 'menyapu' menjadi 'disapu'.",
+            "Bagi pelaku orang pertama dan kedua (saya, kami, kamu, anda), awalan di- tidak digunakan. Ayat pasifnya ialah 'Surat itu saya tulis', bukan 'Surat itu ditulis oleh saya'."
+          ]
+        },
+        {
+          "heading": "Susunan ayat: subjek dan predikat",
+          "body": [
+            "Setiap ayat mempunyai subjek, iaitu perkara yang diceritakan, dan predikat, iaitu bahagian yang menerangkan subjek. Dalam 'Murid-murid itu bermain bola', subjeknya 'murid-murid itu' dan predikatnya 'bermain bola'.",
+            "Ayat susunan biasa meletakkan subjek dahulu. Ayat susunan songsang meletakkan predikat dahulu untuk memberi penegasan, seperti 'Cantik sungguh bunga itu'. Kedua-duanya betul, tetapi maksudnya mesti tetap sama."
+          ],
+          "bullets": [
+            "Semak golongan kata: adakah perkataan itu sesuai dengan tugasnya?",
+            "Semak kata sendi nama: tempat, masa, orang atau perbandingan?",
+            "Semak imbuhan: aktif menggunakan meN-, pasif menggunakan di-.",
+            "Semak ejaan: di sekolah (terpisah) tetapi ditulis (rapat)."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Memilih kata sendi nama",
+          "problem": "Pilih kata sendi nama yang betul: Adik menerima hadiah ___ ibunya. (dari / daripada)",
+          "steps": [
+            "Kenal pasti kata selepas tempat kosong: 'ibunya', iaitu manusia.",
+            "Hadiah itu datang daripada seseorang, jadi ibu ialah sumber.",
+            "Sumber manusia menggunakan 'daripada'; 'dari' hanya untuk tempat, masa atau arah."
+          ],
+          "answer": "daripada: 'Adik menerima hadiah daripada ibunya.'"
+        },
+        {
+          "title": "Mengenal golongan kata",
+          "problem": "Dalam ayat 'Bunga itu sangat cantik', perkataan 'cantik' tergolong dalam golongan kata apa?",
+          "steps": [
+            "Tanya: apakah tugas 'cantik' dalam ayat ini?",
+            "'Cantik' menerangkan sifat kata nama 'bunga'.",
+            "Kata yang menerangkan sifat ialah kata adjektif. 'Sangat' pula kata penguat yang menguatkan adjektif itu."
+          ],
+          "answer": "'Cantik' ialah kata adjektif."
+        },
+        {
+          "title": "Membina ayat pasif",
+          "problem": "Lengkapkan ayat pasif: Surat itu ___ oleh Puan Lim semalam. (menulis / ditulis / tulis)",
+          "steps": [
+            "Subjek ayat ialah 'surat itu', iaitu benda yang dikenai perbuatan. Jadi ayat ini ayat pasif.",
+            "Pelakunya Puan Lim, iaitu orang ketiga, dan ada perkataan 'oleh'.",
+            "Gunakan awalan di- pada kata dasar 'tulis'."
+          ],
+          "answer": "ditulis: 'Surat itu ditulis oleh Puan Lim semalam.'"
+        },
+        {
+          "title": "Ejaan di dan di-",
+          "problem": "Betulkan ayat ini: 'Buku itu di baca oleh Kumar diperpustakaan.'",
+          "steps": [
+            "'di baca' ialah kata kerja pasif, jadi di- mesti dirapatkan: dibaca.",
+            "'diperpustakaan' menunjukkan tempat, jadi 'di' ialah kata sendi nama dan mesti dipisahkan: di perpustakaan."
+          ],
+          "answer": "'Buku itu dibaca oleh Kumar di perpustakaan.'"
+        }
+      ],
+      "terms": [
+        ["golongan kata", "kategori kata mengikut fungsinya dalam ayat", "词类"],
+        ["kata adjektif", "kata yang menerangkan sifat atau keadaan kata nama", "形容词"],
+        ["kata sendi nama", "kata yang hadir di hadapan frasa nama untuk menghubungkannya dengan unsur lain", "介词"],
+        ["ayat pasif", "ayat yang meletakkan perkara yang dikenai perbuatan di hadapan", "被动句"],
+        ["subjek", "bahagian ayat yang diceritakan", "主语"],
+        ["predikat", "bahagian ayat yang menerangkan subjek", "谓语"]
+      ],
+      "mistakes": [
+        "Menggunakan 'dari' untuk manusia, seperti 'surat dari ayah'. Yang betul ialah 'surat daripada ayah'.",
+        "Menulis kata sendi 'di' rapat dengan tempat, seperti 'disekolah'. Yang betul ialah 'di sekolah'.",
+        "Menulis awalan di- terpisah, seperti 'di tulis'. Yang betul ialah 'ditulis'.",
+        "Menulis 'ditulis oleh saya'. Bagi orang pertama, tulis 'saya tulis' tanpa di-.",
+        "Menggunakan 'di' untuk masa, seperti 'di hari Isnin'. Yang betul ialah 'pada hari Isnin'."
+      ],
+      "summary": [
+        "Empat golongan kata utama: kata nama, kata kerja, kata adjektif dan kata tugas.",
+        "Kata adjektif menerangkan sifat, seperti 'cantik' dalam 'Bunga itu sangat cantik'.",
+        "'Daripada' untuk orang, sumber, asal bahan dan perbandingan; 'dari' untuk tempat, masa dan arah.",
+        "Ayat pasif orang ketiga menggunakan di- + kata kerja + oleh + pelaku.",
+        "Kata sendi 'di' ditulis terpisah; awalan di- ditulis rapat."
+      ]
+    },
+    {
+      "lessonId": "j1-bm-kefahaman-subjektif",
+      "addedOn": "2026-12-12",
+      "hook": "Soalan subjektif meminta anda menulis jawapan sendiri, bukan memilih A, B, C atau D. Dalam pelajaran ini anda akan belajar menulis jawapan yang lengkap, relevan dan gramatis supaya setiap markah dapat dikutip.",
+      "sections": [
+        {
+          "heading": "Apakah soalan subjektif?",
+          "body": [
+            "Soalan subjektif memerlukan anda menulis jawapan dalam ayat sendiri. Pemeriksa mencari isi yang tepat dan ayat yang betul.",
+            "Petunjuk paling penting ialah markah. Biasanya, satu isi bernilai satu markah. Jika soalan bernilai dua markah dan meminta dua kebaikan, anda perlu memberi dua isi yang berbeza, bukan satu isi yang diulang dengan perkataan lain."
+          ],
+          "note": "Kira markah, kira isi. Soalan 2 markah = 2 isi yang berbeza."
+        },
+        {
+          "heading": "Ciri jawapan yang baik",
+          "body": [
+            "Jawapan yang baik menjawab soalan secara langsung pada awal ayat. Jangan mulakan dengan cerita panjang sebelum sampai kepada isi."
+          ],
+          "bullets": [
+            "Lengkap: mengandungi semua isi yang diminta.",
+            "Relevan: berkaitan secara langsung dengan soalan.",
+            "Gramatis: ditulis dalam ayat lengkap yang betul tatabahasanya.",
+            "Padat: tidak menyalin seluruh perenggan petikan.",
+            "Bersandarkan bukti: isi diambil atau disimpulkan daripada petikan, kecuali soalan pendapat."
+          ]
+        },
+        {
+          "heading": "Cara memulakan jawapan mengikut jenis soalan",
+          "body": [
+            "Gunakan sebahagian perkataan dalam soalan untuk memulakan jawapan. Cara ini memastikan jawapan anda dalam ayat lengkap dan terus kepada isi."
+          ],
+          "table": {
+            "caption": "Pola permulaan jawapan",
+            "headers": ["Jenis soalan", "Pola jawapan", "Contoh permulaan"],
+            "rows": [
+              ["Nyatakan dua ...", "Isi 1 dan isi 2 dalam satu ayat", "Bersukan dapat ... dan ..."],
+              ["Mengapakah ...?", "... kerana ...", "Encik Lee berasa gembira kerana ..."],
+              ["Bagaimanakah ...?", "... dengan cara ...", "Penduduk kampung menjaga sungai dengan cara ..."],
+              ["Apakah maksud rangkai kata ...?", "Maksud ... ialah ...", "Maksud 'bekerja keras' ialah ..."],
+              ["Pada pendapat anda, ...?", "Pada pendapat saya, ... kerana ...", "Pada pendapat saya, kita perlu ... kerana ..."]
+            ]
+          }
+        },
+        {
+          "heading": "Menggunakan bukti tanpa menyalin",
+          "body": [
+            "Ambil isi daripada petikan, tetapi tulis hanya bahagian yang menjawab soalan. Jika ayat petikan panjang dan mengandungi contoh, ambil intinya sahaja.",
+            "Contohnya, jika petikan menulis 'Ramai remaja yang aktif bersukan mempunyai badan yang cergas dan jarang jatuh sakit', isinya ialah 'bersukan dapat menyihatkan badan'. Anda tidak perlu menyalin seluruh ayat itu."
+          ]
+        },
+        {
+          "heading": "Soalan pendapat",
+          "body": [
+            "Soalan yang bermula dengan 'Pada pendapat anda' menguji pemikiran anda. Jawapannya tidak semestinya ada dalam petikan, tetapi mesti munasabah dan berkaitan dengan tema petikan.",
+            "Gunakan pola 'Pada pendapat saya, ... kerana ...'. Bahagian selepas 'kerana' ialah sebab yang menyokong pendapat anda. Pendapat tanpa sebab biasanya tidak mendapat markah penuh."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Soalan dua markah",
+          "problem": "Nyatakan dua kebaikan bersukan. (2 markah)",
+          "steps": [
+            "Soalan bernilai 2 markah, jadi perlukan 2 isi yang berbeza.",
+            "Isi 1: menyihatkan badan (kebaikan untuk diri).",
+            "Isi 2: mengeratkan hubungan dengan rakan (kebaikan sosial).",
+            "Gabungkan dalam satu ayat lengkap dengan kata hubung 'dan'."
+          ],
+          "answer": "Bersukan dapat menyihatkan badan dan mengeratkan hubungan dengan rakan."
+        },
+        {
+          "title": "Soalan pendapat",
+          "problem": "Pada pendapat anda, mengapakah kita perlu menghormati orang tua?",
+          "steps": [
+            "Mulakan dengan 'Pada pendapat saya'.",
+            "Nyatakan pendirian: kita perlu menghormati orang tua.",
+            "Beri sebab yang munasabah selepas 'kerana': mereka banyak berjasa dan berpengalaman."
+          ],
+          "answer": "Pada pendapat saya, kita perlu menghormati orang tua kerana mereka banyak berjasa dan berpengalaman."
+        },
+        {
+          "title": "Memilih jawapan yang paling baik",
+          "problem": "Soalan: Mengapakah Mei Ling berasa gembira? Jawapan A: 'Gembira.' Jawapan B: 'Mei Ling berasa gembira kerana dia terpilih mewakili sekolah dalam pertandingan pidato.' Yang manakah lebih baik?",
+          "steps": [
+            "Jawapan A hanya satu perkataan dan tidak memberi sebab.",
+            "Jawapan B ditulis dalam ayat lengkap, menggunakan pola '... kerana ...' dan menjawab soalan secara langsung."
+          ],
+          "answer": "Jawapan B lebih baik kerana ditulis dalam ayat lengkap dan menjawab soalan secara langsung."
+        }
+      ],
+      "terms": [
+        ["relevan", "berkaitan secara langsung dengan soalan", "相关的"],
+        ["gramatis", "mematuhi sistem tatabahasa", "合乎语法的"],
+        ["isi", "maklumat penting yang menjawab soalan dan memberi markah", "要点"],
+        ["ayat lengkap", "ayat yang mempunyai subjek dan predikat", "完整句子"],
+        ["munasabah", "masuk akal dan boleh diterima", "合理的"]
+      ],
+      "mistakes": [
+        "Memberi satu isi sahaja untuk soalan dua markah, atau mengulang isi yang sama dengan perkataan berbeza.",
+        "Menjawab dengan satu atau dua perkataan sahaja. Tulis dalam ayat lengkap.",
+        "Menyalin seluruh perenggan petikan dengan harapan jawapan ada di dalamnya.",
+        "Memberi pendapat tanpa sebab. Sentiasa sambung dengan 'kerana ...'.",
+        "Menambah maklumat yang tiada dalam petikan bagi soalan yang bukan soalan pendapat."
+      ],
+      "summary": [
+        "Kira markah untuk menentukan jumlah isi.",
+        "Jawab secara langsung dalam ayat lengkap dan gramatis.",
+        "Gunakan perkataan dalam soalan untuk memulakan jawapan.",
+        "Ambil inti bukti daripada petikan tanpa menyalin seluruh ayat.",
+        "Soalan pendapat: 'Pada pendapat saya, ... kerana ...'."
+      ]
+    },
+    {
+      "lessonId": "j1-bm-peribahasa",
+      "addedOn": "2026-12-12",
+      "hook": "Apabila nenek berkata kawan anda 'ringan tulang', dia sedang memuji, bukan bercakap tentang tulang! Dalam pelajaran ini anda akan belajar maksud peribahasa dan simpulan bahasa yang biasa serta cara memilih peribahasa yang sesuai dengan sesuatu situasi.",
+      "sections": [
+        {
+          "heading": "Apakah peribahasa?",
+          "body": [
+            "Peribahasa ialah susunan kata yang indah dan membawa maksud tersirat. Orang Melayu dahulu menggunakan peribahasa untuk menasihati, memuji atau menegur secara halus dan sopan.",
+            "Maksud peribahasa tidak boleh ditafsir secara harfiah, iaitu mengikut makna perkataan satu per satu. Kita perlu menghafal maksud sebenarnya dan memahami situasi yang sesuai."
+          ],
+          "table": {
+            "caption": "Jenis peribahasa yang biasa",
+            "headers": ["Jenis", "Ciri", "Contoh", "Maksud"],
+            "rows": [
+              ["Simpulan bahasa", "Ungkapan pendek, biasanya dua atau tiga perkataan", "ringan tulang", "rajin bekerja"],
+              ["Perumpamaan", "Membuat perbandingan dengan kata bagai, seperti, umpama atau macam", "bagai aur dengan tebing", "hidup saling membantu"],
+              ["Bidalan dan pepatah", "Ungkapan yang membawa nasihat atau pengajaran", "Sedikit-sedikit, lama-lama jadi bukit.", "usaha atau simpanan yang kecil lama-kelamaan menjadi banyak"]
+            ]
+          }
+        },
+        {
+          "heading": "Simpulan bahasa yang biasa",
+          "body": [
+            "Simpulan bahasa ialah ungkapan pendek yang membawa maksud khas. Banyak simpulan bahasa menggunakan anggota badan atau haiwan, jadi mudah dikenali tetapi mudah juga disalah tafsir."
+          ],
+          "table": {
+            "caption": "Simpulan bahasa dan maksudnya",
+            "headers": ["Simpulan bahasa", "Maksud"],
+            "rows": [
+              ["ringan tulang", "rajin bekerja"],
+              ["berat tulang", "malas bekerja"],
+              ["kaki bangku", "tidak pandai bermain bola sepak"],
+              ["kera sumbang", "orang yang suka menyendiri dan tidak mahu bergaul"],
+              ["buah tangan", "hadiah atau oleh-oleh yang dibawa ketika berkunjung"],
+              ["panjang tangan", "suka mencuri"],
+              ["cakar ayam", "tulisan tangan yang buruk dan sukar dibaca"],
+              ["lipas kudung", "orang yang sangat cepat membuat kerja"]
+            ]
+          },
+          "note": "'Ringan tulang' dan 'berat tulang' ialah pasangan berlawanan. Hafal kedua-duanya bersama."
+        },
+        {
+          "heading": "Perumpamaan",
+          "body": [
+            "Perumpamaan membandingkan sesuatu keadaan dengan keadaan lain menggunakan kata bagai, seperti, umpama atau macam. Kata perbandingan ini ialah petunjuk utama untuk mengenal perumpamaan.",
+            "Aur ialah sejenis buluh yang tumbuh di tebing sungai. Akarnya menguatkan tebing supaya tidak runtuh, dan tebing pula menjadi tempat aur tumbuh. Itulah sebabnya 'bagai aur dengan tebing' bermaksud hidup saling membantu."
+          ],
+          "bullets": [
+            "bagai aur dengan tebing: hidup saling membantu",
+            "seperti katak di bawah tempurung: berpengetahuan sempit kerana tidak mahu meneroka dunia luar",
+            "bagai menatang minyak yang penuh: menjaga dengan penuh kasih sayang dan berhati-hati",
+            "bagai isi dengan kuku: hubungan yang sangat rapat",
+            "seperti cendawan tumbuh selepas hujan: sangat banyak dan cepat bertambah"
+          ]
+        },
+        {
+          "heading": "Bidalan dan pepatah",
+          "body": [
+            "Bidalan dan pepatah membawa nasihat atau pengajaran untuk kehidupan. Peribahasa jenis ini sesuai digunakan dalam karangan untuk menguatkan huraian atau penutup."
+          ],
+          "bullets": [
+            "Sedikit-sedikit, lama-lama jadi bukit: usaha atau simpanan kecil lama-kelamaan menjadi banyak",
+            "Melentur buluh biarlah dari rebungnya: mendidik anak hendaklah sejak kecil",
+            "Bersatu teguh, bercerai roboh: perpaduan membawa kekuatan",
+            "Hendak seribu daya, tak hendak seribu dalih: orang yang mahu akan berusaha, orang yang tidak mahu akan memberi alasan"
+          ]
+        },
+        {
+          "heading": "Cara memilih peribahasa yang sesuai",
+          "body": [
+            "Soalan peribahasa selalunya memberi satu situasi pendek dan meminta peribahasa yang paling sesuai. Jangan memilih berdasarkan perkataan yang sama bunyinya, tetapi berdasarkan maksud.",
+            "Langkahnya: baca situasi, ringkaskan intinya dalam satu frasa (contohnya 'menyimpan sedikit demi sedikit hingga menjadi banyak'), kemudian padankan dengan maksud peribahasa yang anda hafal."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Maksud simpulan bahasa",
+          "problem": "Simpulan bahasa 'ringan tulang' bermaksud",
+          "steps": [
+            "Jangan tafsir secara harfiah; ia tidak berkaitan dengan berat tulang sebenar.",
+            "Orang yang 'ringan tulang' mudah bergerak untuk membuat kerja."
+          ],
+          "answer": "rajin bekerja"
+        },
+        {
+          "title": "Padankan situasi dengan peribahasa",
+          "problem": "Zara menyimpan sedikit wang setiap hari. Selepas setahun, dia dapat membeli sebuah basikal. Peribahasa yang paling sesuai ialah",
+          "steps": [
+            "Inti situasi: simpanan kecil setiap hari menjadi jumlah yang besar.",
+            "Cari peribahasa yang bermaksud 'sedikit menjadi banyak'.",
+            "'Bagai aur dengan tebing' tentang saling membantu, jadi tidak sesuai."
+          ],
+          "answer": "Sedikit-sedikit, lama-lama jadi bukit."
+        },
+        {
+          "title": "Mengenal simpulan bahasa tentang sikap",
+          "problem": "Simpulan bahasa 'kera sumbang' merujuk kepada siapa?",
+          "steps": [
+            "Bayangkan seekor kera yang terpisah daripada kumpulannya.",
+            "Maksudnya digunakan untuk manusia yang menjauhkan diri daripada orang lain."
+          ],
+          "answer": "Orang yang suka menyendiri dan tidak mahu bergaul."
+        },
+        {
+          "title": "Menggunakan perumpamaan dalam ayat",
+          "problem": "Bina ayat yang menggunakan perumpamaan 'bagai aur dengan tebing'.",
+          "steps": [
+            "Maksudnya hidup saling membantu.",
+            "Fikirkan situasi dua pihak yang saling menolong, seperti dua jiran.",
+            "Pastikan ayat menunjukkan pertolongan daripada kedua-dua pihak."
+          ],
+          "answer": "Keluarga Encik Rahman dan keluarga Puan Wong hidup bagai aur dengan tebing kerana mereka sentiasa membantu antara satu sama lain."
+        }
+      ],
+      "terms": [
+        ["peribahasa", "susunan kata yang indah dan membawa maksud tersirat", "谚语"],
+        ["simpulan bahasa", "ungkapan pendek yang membawa maksud khas", "惯用语"],
+        ["perumpamaan", "peribahasa yang membuat perbandingan dengan kata bagai, seperti atau umpama", "比喻"],
+        ["maksud tersirat", "makna sebenar yang tidak dinyatakan secara langsung oleh perkataan", "言外之意"],
+        ["harfiah", "mengikut makna perkataan satu per satu", "字面的"]
+      ],
+      "mistakes": [
+        "Mentafsir secara harfiah, contohnya menganggap 'kaki bangku' bermaksud kaki kerusi.",
+        "Menukar perkataan dalam peribahasa. Tulis 'bagai aur dengan tebing', bukan 'bagai buluh dengan tebing'.",
+        "Memilih peribahasa kerana ada perkataan yang sama dengan situasi, bukan kerana maksudnya sesuai.",
+        "Menghafal peribahasa tanpa maksud dan contoh situasi, lalu tidak dapat menggunakannya dalam karangan."
+      ],
+      "summary": [
+        "Peribahasa membawa maksud tersirat; jangan tafsir secara harfiah.",
+        "Simpulan bahasa pendek: ringan tulang (rajin), kaki bangku (tidak pandai bermain bola sepak), kera sumbang (suka menyendiri).",
+        "Perumpamaan menggunakan bagai, seperti, umpama atau macam.",
+        "Bidalan dan pepatah membawa nasihat, seperti 'Sedikit-sedikit, lama-lama jadi bukit'.",
+        "Pilih peribahasa berdasarkan maksud yang sepadan dengan situasi."
+      ]
+    },
+    {
+      "lessonId": "j1-bm-imbuhan-penjodoh",
+      "addedOn": "2026-12-12",
+      "hook": "Daripada satu kata 'tulis' kita boleh mendapat menulis, ditulis, tulisan dan penulis. Dalam pelajaran ini anda akan belajar menggunakan imbuhan dengan betul serta memilih penjodoh bilangan yang tepat, seperti seekor kucing dan sehelai kain.",
+      "sections": [
+        {
+          "heading": "Kata dasar dan jenis imbuhan",
+          "body": [
+            "Kata dasar ialah kata yang belum menerima sebarang imbuhan, seperti 'bersih', 'tulis' dan 'sapu'. Apabila imbuhan ditambah, terbentuklah kata terbitan yang membawa makna atau fungsi baharu.",
+            "Imbuhan dibahagikan mengikut kedudukannya pada kata dasar."
+          ],
+          "table": {
+            "caption": "Empat jenis imbuhan",
+            "headers": ["Jenis", "Kedudukan", "Contoh"],
+            "rows": [
+              ["Awalan", "di depan kata dasar", "meN- + tulis = menulis; ber- + lari = berlari"],
+              ["Akhiran", "di belakang kata dasar", "tulis + -an = tulisan; makan + -an = makanan"],
+              ["Apitan", "di depan dan di belakang serentak", "ke- + bersih + -an = kebersihan"],
+              ["Sisipan", "di tengah kata dasar", "tunjuk + -el- = telunjuk; gigi + -er- = gerigi"]
+            ]
+          }
+        },
+        {
+          "heading": "Awalan meN- dan perubahan bentuknya",
+          "body": [
+            "Awalan meN- berubah bentuk mengikut huruf awal kata dasar. Huruf awal p, t, k dan s biasanya digugurkan: pukul menjadi memukul, tulis menjadi menulis, kira menjadi mengira dan sapu menjadi menyapu.",
+            "Huruf tidak digugurkan jika kata dasar bermula dengan gugusan konsonan, seperti proses menjadi memproses. Kata dasar satu suku kata menerima menge-, seperti cat menjadi mengecat."
+          ],
+          "table": {
+            "caption": "Bentuk awalan meN-",
+            "headers": ["Bentuk", "Huruf awal kata dasar", "Contoh"],
+            "rows": [
+              ["me-", "l, m, n, r, w, y, ng, ny", "melukis, memasak, menanti, merawat"],
+              ["mem-", "b, p (p gugur), f, v", "membaca, memukul, memfokuskan"],
+              ["men-", "c, d, j, t (t gugur), z", "mencuci, mendengar, menjahit, menulis"],
+              ["meng-", "vokal, g, h, k (k gugur)", "mengajar, menggali, menghantar, mengira"],
+              ["meny-", "s (s gugur)", "menyapu, menyimpan, menyusun"],
+              ["menge-", "kata dasar satu suku kata", "mengecat, mengelap"]
+            ]
+          },
+          "note": "Ingat p, t, k, s gugur: memukul, menulis, mengira, menyapu."
+        },
+        {
+          "heading": "Apitan dalam kata terbitan",
+          "body": [
+            "Apitan hadir serentak di depan dan di belakang kata dasar. Kedua-dua bahagian mesti ada; jika salah satu dibuang, kata itu berubah atau menjadi salah.",
+            "Contohnya, 'kebersihan' dibentuk daripada kata dasar 'bersih' dan apitan ke-...-an. 'Bersihan' atau 'kebersih' bukan kata yang betul."
+          ],
+          "bullets": [
+            "ke-...-an: kebersihan, keselamatan, kejayaan",
+            "peN-...-an: pendidikan, pembacaan, penulisan",
+            "per-...-an: perpustakaan, perjalanan",
+            "meN-...-kan: membersihkan, menyediakan",
+            "meN-...-i: menghadiri, menyayangi"
+          ]
+        },
+        {
+          "heading": "Penjodoh bilangan",
+          "body": [
+            "Penjodoh bilangan ialah kata yang digunakan bersama kata bilangan sebelum kata nama. Susunannya ialah kata bilangan + penjodoh bilangan + kata nama, seperti dua ekor kucing. Bagi bilangan satu, gunakan se-: seekor, sebuah, sehelai.",
+            "Penjodoh bilangan dipilih mengikut bentuk atau jenis kata nama."
+          ],
+          "table": {
+            "caption": "Penjodoh bilangan yang biasa",
+            "headers": ["Penjodoh", "Digunakan untuk", "Contoh"],
+            "rows": [
+              ["orang", "manusia", "seorang murid, tiga orang guru"],
+              ["ekor", "haiwan", "seekor kucing, dua ekor ayam"],
+              ["buah", "benda besar atau umum", "sebuah buku, sebuah rumah, sebuah kereta"],
+              ["helai", "benda nipis dan lembut", "sehelai kain, dua helai kertas, sehelai daun"],
+              ["batang", "benda panjang", "sebatang pen, sebatang pokok, sebatang sungai"],
+              ["biji", "benda kecil atau bulat", "sebiji telur, sebiji bola"],
+              ["keping", "benda leper atau nipis yang keras", "sekeping gambar, sekeping papan"],
+              ["kuntum", "bunga", "sekuntum bunga mawar"],
+              ["utas", "tali atau rantai", "seutas rantai, seutas tali"],
+              ["pucuk", "surat", "sepucuk surat"]
+            ]
+          }
+        },
+        {
+          "heading": "Peraturan penting penjodoh bilangan",
+          "body": [
+            "Selepas kata bilangan, kata nama tidak perlu digandakan kerana bilangan sudah menunjukkan jumlah. Tulis 'dua ekor kucing', bukan 'dua ekor kucing-kucing'.",
+            "Penjodoh bilangan tidak digunakan selepas kata 'para', 'semua' dan 'segala'. Tulis 'semua murid' dan 'para guru'."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Awalan meN- dengan huruf s",
+          "problem": "Kata dasar 'sapu' apabila menerima awalan meN- menjadi",
+          "steps": [
+            "Huruf awal kata dasar ialah s.",
+            "Bagi huruf s, meN- menjadi meny- dan huruf s digugurkan.",
+            "meny- + apu = menyapu."
+          ],
+          "answer": "menyapu"
+        },
+        {
+          "title": "Penjodoh bilangan untuk kain",
+          "problem": "Ibu membeli dua ___ kain batik di pasar.",
+          "steps": [
+            "Kain ialah benda nipis dan lembut.",
+            "Benda nipis dan lembut menggunakan penjodoh bilangan 'helai'."
+          ],
+          "answer": "helai: 'Ibu membeli dua helai kain batik di pasar.'"
+        },
+        {
+          "title": "Menyemak penjodoh bilangan dalam ayat",
+          "problem": "Yang manakah betul? (A) Ayah menanam sebiji pokok mangga. (B) Ayah menanam sebatang pokok mangga. (C) Ayah menanam seekor pokok mangga.",
+          "steps": [
+            "Pokok ialah benda yang panjang dan tegak.",
+            "'Biji' untuk benda kecil atau bulat dan 'ekor' untuk haiwan, jadi A dan C salah.",
+            "Benda panjang menggunakan 'batang'."
+          ],
+          "answer": "B: 'Ayah menanam sebatang pokok mangga.'"
+        },
+        {
+          "title": "Mengenal pasti apitan",
+          "problem": "Perkataan 'kebersihan' dibentuk daripada kata dasar 'bersih' dan imbuhan apa?",
+          "steps": [
+            "Buang kata dasar 'bersih' daripada 'kebersihan'.",
+            "Yang tinggal ialah ke- di depan dan -an di belakang.",
+            "Imbuhan yang hadir di depan dan di belakang serentak ialah apitan."
+          ],
+          "answer": "apitan ke-...-an"
+        }
+      ],
+      "terms": [
+        ["kata dasar", "kata yang belum menerima sebarang imbuhan", "词根"],
+        ["kata terbitan", "kata yang terbentuk apabila kata dasar menerima imbuhan", "派生词"],
+        ["awalan", "imbuhan yang hadir di depan kata dasar", "前缀"],
+        ["apitan", "imbuhan yang hadir di depan dan di belakang kata dasar serentak", "前后缀"],
+        ["penjodoh bilangan", "kata yang digunakan bersama kata bilangan, seperti ekor, buah dan helai", "量词"]
+      ],
+      "mistakes": [
+        "Tidak menggugurkan huruf awal: 'mensapu' atau 'mentulis'. Yang betul ialah menyapu dan menulis.",
+        "Menggugurkan huruf pada gugusan konsonan: 'memroses'. Yang betul ialah memproses.",
+        "Menggandakan kata nama selepas bilangan: 'tiga orang murid-murid'. Tulis 'tiga orang murid'.",
+        "Menggunakan penjodoh yang salah, seperti 'seorang kucing'. Haiwan menggunakan 'ekor'.",
+        "Menambah penjodoh selepas 'semua' atau 'para', seperti 'semua orang murid'."
+      ],
+      "summary": [
+        "Imbuhan terdiri daripada awalan, akhiran, apitan dan sisipan.",
+        "meN- berubah menjadi me-, mem-, men-, meng-, meny- atau menge- mengikut huruf awal kata dasar.",
+        "Huruf p, t, k dan s biasanya gugur: memukul, menulis, mengira, menyapu.",
+        "Apitan seperti ke-...-an hadir di depan dan di belakang serentak: kebersihan.",
+        "Pilih penjodoh bilangan mengikut kata nama: seorang murid, seekor kucing, sehelai kain, sebatang pokok."
+      ]
+    },
+    {
+      "lessonId": "j1-bm-rumusan",
+      "addedOn": "2026-12-12",
+      "hook": "Apabila kawan bertanya tentang filem yang anda tonton, anda tidak menceritakan setiap babak; anda menyampaikan perkara penting sahaja. Dalam pelajaran ini anda akan belajar menulis rumusan yang padat tanpa mengubah maksud petikan.",
+      "sections": [
+        {
+          "heading": "Apakah rumusan?",
+          "body": [
+            "Rumusan ialah ringkasan isi penting petikan yang ditulis semula secara padat menggunakan ayat sendiri. Rumusan tidak menambah apa-apa yang tiada dalam petikan.",
+            "Setiap soalan rumusan mempunyai fokus, iaitu aspek khusus yang perlu dirumuskan, contohnya 'cara-cara menjimatkan air'. Hanya isi yang menjawab fokus boleh dimasukkan, walaupun petikan mengandungi maklumat lain yang menarik."
+          ],
+          "note": "Garis fokus rumusan dahulu. Setiap isi yang dipilih mesti menjawab fokus itu."
+        },
+        {
+          "heading": "Langkah menulis rumusan",
+          "body": [
+            "Ikut langkah berikut supaya rumusan anda lengkap dan tidak tersasar."
+          ],
+          "table": {
+            "caption": "Lima langkah rumusan",
+            "headers": ["Langkah", "Apa yang dilakukan"],
+            "rows": [
+              ["1. Kenal pasti fokus", "Garis kata kunci dalam soalan, contohnya 'cara-cara' atau 'kesan'."],
+              ["2. Baca dan tanda isi", "Garis ayat dalam petikan yang menjawab fokus sahaja."],
+              ["3. Gabung isi", "Satukan contoh atau idea yang sama menjadi satu isi umum."],
+              ["4. Tulis dengan ayat sendiri", "Gunakan sinonim dan kata umum tanpa mengubah maksud."],
+              ["5. Semak", "Pastikan tiada pendapat sendiri, tiada isi berulang dan bahasa betul."]
+            ]
+          }
+        },
+        {
+          "heading": "Membezakan isi dengan bukan isi",
+          "body": [
+            "Tidak semua ayat dalam petikan ialah isi. Ayat pengenalan umum, contoh yang panjang, angka dan cerita sampingan selalunya bukan isi bagi fokus rumusan.",
+            "Contohnya, bagi fokus 'cara-cara menjimatkan air', ayat 'Air ialah sumber penting bagi semua hidupan' tidak sesuai kerana ia menerangkan kepentingan air, bukan cara menjimatkannya. Ayat 'Tutup pili semasa memberus gigi' pula ialah isi."
+          ],
+          "bullets": [
+            "Isi: menjawab fokus secara langsung.",
+            "Bukan isi: pengenalan umum atau definisi.",
+            "Bukan isi: contoh terperinci yang hanya menyokong isi.",
+            "Bukan isi: pendapat yang tiada dalam petikan."
+          ]
+        },
+        {
+          "heading": "Teknik memadatkan ayat",
+          "body": [
+            "Untuk memadatkan, gantikan senarai contoh dengan satu kata umum yang merangkumi semuanya. 'Buku cerita, majalah sains dan surat khabar' boleh diringkaskan menjadi 'pelbagai bahan bacaan'.",
+            "Anda juga boleh menggabungkan dua ayat yang membawa idea sama dan membuang kata yang tidak perlu. Maksud asal mesti dikekalkan."
+          ],
+          "table": {
+            "caption": "Contoh pemadatan",
+            "headers": ["Ayat asal", "Ayat padat"],
+            "rows": [
+              ["Ali gemar membaca buku cerita, majalah sains dan surat khabar.", "Ali gemar membaca pelbagai bahan bacaan."],
+              ["Kita boleh menanam pokok, membersihkan longkang dan mengutip sampah di kawasan rumah.", "Kita boleh menjaga kebersihan dan keindahan kawasan rumah."],
+              ["Murid perlu tidur awal. Murid juga perlu makan sarapan setiap pagi.", "Murid perlu mengamalkan gaya hidup sihat."]
+            ]
+          }
+        },
+        {
+          "heading": "Perkara yang tidak boleh dilakukan",
+          "body": [
+            "Rumusan ialah kerja meringkaskan, bukan kerja mengulas. Oleh itu, anda tidak boleh memasukkan pendapat sendiri, nasihat tambahan atau contoh baharu yang tiada dalam petikan.",
+            "Elakkan juga menyalin ayat petikan bulat-bulat, mengulang isi yang sama dan menulis dalam bentuk senarai bertitik. Rumusan ditulis dalam bentuk perenggan."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Memilih isi mengikut fokus",
+          "problem": "Fokus rumusan ialah cara-cara menjimatkan air. Isi manakah yang TIDAK sesuai: (A) Tutup pili semasa memberus gigi. (B) Gunakan air basuhan beras untuk menyiram pokok. (C) Air ialah sumber penting bagi semua hidupan.",
+          "steps": [
+            "Fokus: cara menjimatkan air.",
+            "A dan B ialah tindakan yang menjimatkan air.",
+            "C menerangkan kepentingan air, bukan cara menjimatkannya."
+          ],
+          "answer": "C: 'Air ialah sumber penting bagi semua hidupan.'"
+        },
+        {
+          "title": "Memadatkan senarai contoh",
+          "problem": "Ayat asal: 'Ali gemar membaca buku cerita, majalah sains dan surat khabar.' Tulis ayat yang paling padat tanpa mengubah maksud.",
+          "steps": [
+            "Kenal pasti senarai contoh: buku cerita, majalah sains, surat khabar.",
+            "Cari kata umum yang merangkum ketiga-tiganya: bahan bacaan.",
+            "Tambah 'pelbagai' untuk menunjukkan jenisnya banyak."
+          ],
+          "answer": "Ali gemar membaca pelbagai bahan bacaan."
+        },
+        {
+          "title": "Mengesan kesalahan rumusan",
+          "problem": "Antara berikut, yang manakah TIDAK boleh dilakukan semasa menulis rumusan: (A) menggunakan ayat sendiri, (B) menggabungkan isi yang sama, (C) memasukkan pendapat sendiri yang tiada dalam petikan?",
+          "steps": [
+            "A dan B ialah teknik rumusan yang betul.",
+            "C menambah maklumat baharu, jadi maksud petikan berubah."
+          ],
+          "answer": "C: memasukkan pendapat sendiri yang tiada dalam petikan."
+        }
+      ],
+      "terms": [
+        ["rumusan", "ringkasan isi penting petikan yang ditulis semula secara padat", "摘要"],
+        ["fokus", "aspek khusus yang perlu dirumuskan", "重点"],
+        ["isi utama", "maklumat terpenting yang menjawab fokus", "主要内容"],
+        ["kata umum", "kata yang merangkumi beberapa contoh sekali gus", "概括词"],
+        ["padat", "ringkas tetapi lengkap maksudnya", "简洁"]
+      ],
+      "mistakes": [
+        "Memasukkan ayat pengenalan atau kepentingan apabila fokus meminta cara atau langkah.",
+        "Menambah pendapat atau nasihat sendiri pada akhir rumusan.",
+        "Menyalin ayat petikan bulat-bulat tanpa memadatkannya.",
+        "Mengulang isi yang sama dengan perkataan berbeza.",
+        "Menukar kata hingga maksud berubah, contohnya 'gemar membaca' menjadi 'terpaksa membaca'."
+      ],
+      "summary": [
+        "Rumusan meringkaskan isi penting tanpa mengubah maksud.",
+        "Kenal pasti fokus dahulu, kemudian pilih isi yang menjawab fokus sahaja.",
+        "Gabungkan contoh menjadi kata umum, seperti 'pelbagai bahan bacaan'.",
+        "Tulis dengan ayat sendiri dalam bentuk perenggan.",
+        "Jangan masukkan pendapat sendiri yang tiada dalam petikan."
+      ]
+    },
+    {
+      "lessonId": "j1-bm-karangan",
+      "addedOn": "2026-12-12",
+      "hook": "Karangan yang baik seperti sebuah rumah: ada pintu masuk, bilik-bilik yang tersusun dan pintu keluar. Dalam pelajaran ini anda akan belajar merancang karangan, menghuraikan setiap isi dan menghubungkan idea dengan penanda wacana.",
+      "sections": [
+        {
+          "heading": "Struktur karangan",
+          "body": [
+            "Karangan terdiri daripada tiga bahagian: pendahuluan, isi dan penutup. Untuk karangan Tingkatan 1, rancangan yang mudah ialah satu perenggan pendahuluan, tiga perenggan isi dan satu perenggan penutup.",
+            "Rancang kerangka sebelum menulis. Senaraikan tiga isi yang berbeza dan tandakan contoh yang akan digunakan untuk setiap isi."
+          ],
+          "table": {
+            "caption": "Bahagian karangan",
+            "headers": ["Bahagian", "Tugas", "Panduan"],
+            "rows": [
+              ["Pendahuluan", "Memperkenalkan tajuk dan menarik minat pembaca", "Mulakan dengan situasi semasa, definisi atau peribahasa, kemudian kaitkan dengan tajuk."],
+              ["Isi", "Membincangkan perkara pokok satu demi satu", "Satu perenggan, satu isi, beserta huraian dan contoh."],
+              ["Penutup", "Merumuskan karangan dan memberi harapan atau seruan", "Jangan masukkan isi baharu."]
+            ]
+          }
+        },
+        {
+          "heading": "Mengembangkan isi",
+          "body": [
+            "Isi yang ditulis dalam satu ayat sahaja tidak cukup. Setiap isi perlu dihuraikan dengan sebab, cara, contoh atau kesan supaya pembaca faham dan yakin.",
+            "Huraian yang baik menjawab soalan 'Mengapa?'. Contohnya, isi 'Bersenam dapat menyihatkan badan' boleh dihuraikan dengan 'Hal ini demikian kerana senaman dapat menguatkan jantung dan melancarkan peredaran darah.'"
+          ],
+          "bullets": [
+            "Ayat isi: nyatakan perkara pokok.",
+            "Huraian: terangkan sebab atau cara (Hal ini demikian kerana ...).",
+            "Contoh: beri situasi yang konkrit (Sebagai contoh, ...).",
+            "Kesan atau kesimpulan kecil: tunjukkan hasilnya (Oleh itu, ...)."
+          ],
+          "note": "Formula perenggan isi: Isi + Huraian + Contoh + Kesimpulan kecil."
+        },
+        {
+          "heading": "Penanda wacana",
+          "body": [
+            "Penanda wacana ialah kata atau frasa yang menghubungkan idea supaya karangan bergerak dengan lancar dari satu ayat ke ayat lain dan dari satu perenggan ke perenggan lain.",
+            "Pilih penanda wacana mengikut tugasnya. Untuk memulakan isi kedua, gunakan penanda yang menunjukkan tambahan, seperti 'Selain itu,' atau 'Di samping itu,'."
+          ],
+          "table": {
+            "caption": "Penanda wacana mengikut fungsi",
+            "headers": ["Fungsi", "Contoh penanda wacana"],
+            "rows": [
+              ["Memulakan isi pertama", "Pertama sekali, ... / Antara ... ialah ..."],
+              ["Menambah isi", "Selain itu, ... / Di samping itu, ... / Seterusnya, ..."],
+              ["Memberi sebab", "Hal ini demikian kerana ..."],
+              ["Memberi contoh", "Sebagai contoh, ... / Misalnya, ..."],
+              ["Menyatakan kesan", "Oleh itu, ... / Oleh sebab itu, ... / Akibatnya, ..."],
+              ["Memulakan isi terakhir", "Akhir sekali, ..."],
+              ["Memulakan penutup", "Kesimpulannya, ... / Secara keseluruhannya, ..."]
+            ]
+          }
+        },
+        {
+          "heading": "Bahasa dan semakan",
+          "body": [
+            "Gunakan ayat lengkap yang gramatis dan kosa kata yang sesuai. Selitkan satu atau dua peribahasa yang tepat maksudnya untuk menambah nilai karangan.",
+            "Selepas menulis, luangkan beberapa minit untuk menyemak ejaan, kata sendi nama, imbuhan dan tanda baca. Kesalahan kecil yang berulang boleh menjejaskan markah bahasa."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Memilih penanda wacana",
+          "problem": "Penanda wacana manakah paling sesuai untuk memulakan isi kedua dalam karangan: (A) Kesimpulannya, (B) Selain itu, (C) Pertama sekali,",
+          "steps": [
+            "'Kesimpulannya' digunakan untuk penutup.",
+            "'Pertama sekali' digunakan untuk isi pertama.",
+            "Isi kedua menambah idea baharu, jadi perlukan penanda tambahan."
+          ],
+          "answer": "B: 'Selain itu,'"
+        },
+        {
+          "title": "Menulis huraian",
+          "problem": "Isi: 'Bersenam dapat menyihatkan badan.' Ayat manakah paling sesuai sebagai huraian: (A) Saya suka bersenam pada waktu petang. (B) Hal ini demikian kerana senaman dapat menguatkan jantung dan melancarkan peredaran darah.",
+          "steps": [
+            "Huraian mesti menerangkan mengapa bersenam menyihatkan badan.",
+            "Ayat A hanya cerita peribadi dan tidak menerangkan sebab.",
+            "Ayat B memberi sebab yang jelas dengan penanda 'Hal ini demikian kerana'."
+          ],
+          "answer": "B: 'Hal ini demikian kerana senaman dapat menguatkan jantung dan melancarkan peredaran darah.'"
+        },
+        {
+          "title": "Membina satu perenggan isi lengkap",
+          "problem": "Kembangkan isi 'Membaca dapat menambah ilmu' menjadi satu perenggan.",
+          "steps": [
+            "Ayat isi: Pertama sekali, membaca dapat menambah ilmu pengetahuan.",
+            "Huraian: Hal ini demikian kerana bahan bacaan mengandungi pelbagai maklumat baharu tentang dunia.",
+            "Contoh: Sebagai contoh, murid yang membaca berita sains akan mengetahui perkembangan teknologi terkini.",
+            "Kesimpulan kecil: Oleh itu, murid yang rajin membaca lebih mudah memahami pelajaran di sekolah."
+          ],
+          "answer": "Pertama sekali, membaca dapat menambah ilmu pengetahuan. Hal ini demikian kerana bahan bacaan mengandungi pelbagai maklumat baharu tentang dunia. Sebagai contoh, murid yang membaca berita sains akan mengetahui perkembangan teknologi terkini. Oleh itu, murid yang rajin membaca lebih mudah memahami pelajaran di sekolah."
+        }
+      ],
+      "terms": [
+        ["pendahuluan", "bahagian karangan yang memperkenalkan tajuk dan menarik minat pembaca", "引言"],
+        ["isi", "perkara pokok yang dibincangkan dalam setiap perenggan", "论点"],
+        ["huraian", "penerangan lanjut bagi sesuatu isi", "阐述"],
+        ["penanda wacana", "kata atau frasa yang menghubungkan idea", "关联词"],
+        ["penutup", "bahagian akhir yang merumuskan karangan", "结尾"],
+        ["kerangka", "rancangan ringkas isi sebelum menulis karangan", "大纲"]
+      ],
+      "mistakes": [
+        "Menulis isi dalam satu ayat tanpa huraian dan contoh.",
+        "Memasukkan dua atau tiga isi dalam satu perenggan sehingga tidak ada yang dihuraikan dengan baik.",
+        "Menggunakan penanda wacana yang salah fungsi, seperti 'Kesimpulannya' untuk isi kedua.",
+        "Memasukkan isi baharu dalam penutup.",
+        "Tidak membuat kerangka, lalu isi berulang atau terkeluar daripada tajuk."
+      ],
+      "summary": [
+        "Karangan mempunyai pendahuluan, isi dan penutup.",
+        "Pendahuluan memperkenalkan tajuk dan menarik minat pembaca.",
+        "Setiap isi dihuraikan dengan sebab, cara, contoh atau kesan.",
+        "Penanda wacana seperti 'Selain itu' dan 'Hal ini demikian kerana' menghubungkan idea.",
+        "Rancang kerangka sebelum menulis dan semak bahasa selepas menulis."
+      ]
+    }
+  ]
+}

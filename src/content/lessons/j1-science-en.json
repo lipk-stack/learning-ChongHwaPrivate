@@ -1,0 +1,2181 @@
+{
+  "subjectId": "j1-science-en",
+  "guides": [
+    {
+      "lessonId": "j1-science-en-investigation",
+      "addedOn": "2026-12-12",
+      "hook": "Every time you test which umbrella keeps you driest in a KL thunderstorm, you are doing a small scientific investigation. In this lesson you will learn how scientists plan fair tests, name their variables, tell observations from inferences and make their results reliable.",
+      "sections": [
+        {
+          "heading": "What is a scientific investigation?",
+          "body": [
+            "A scientific investigation is a careful way of answering a question by collecting evidence. Scientists do not simply guess. They make a prediction, test it with an experiment, record what happens and then decide whether the evidence supports their idea.",
+            "Investigations follow a set of steps. You will not always use every step in the same order, but a good investigation links a testable question, a fair method, clear data and a conclusion that does not claim more than the evidence shows."
+          ],
+          "table": {
+            "caption": "Steps in a scientific investigation",
+            "headers": [
+              "Step",
+              "What you do"
+            ],
+            "rows": [
+              [
+                "1. Identify the problem",
+                "Ask a question that can be tested, e.g. does water temperature affect how fast sugar dissolves?"
+              ],
+              [
+                "2. Make a hypothesis",
+                "Write a testable statement linking two variables."
+              ],
+              [
+                "3. Plan the experiment",
+                "Choose apparatus, decide the variables and how to keep the test fair."
+              ],
+              [
+                "4. Carry out the experiment",
+                "Follow the method safely and repeat the readings."
+              ],
+              [
+                "5. Collect and record data",
+                "Write results in a table with units."
+              ],
+              [
+                "6. Analyse and interpret data",
+                "Calculate averages, draw graphs and look for patterns."
+              ],
+              [
+                "7. Draw a conclusion",
+                "Say whether the hypothesis is accepted or rejected, based only on your data."
+              ],
+              [
+                "8. Write a report",
+                "Communicate the aim, method, results and conclusion."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Variables: what you change, measure and keep the same",
+          "body": [
+            "A variable is any factor that can change in an experiment. In a fair test there are three kinds. The manipulated variable is the one factor you choose to change on purpose. The responding variable is what you measure, because it responds to that change. The constant (controlled) variables are all the other factors you keep the same so they cannot affect the result.",
+            "Look at Aina's experiment. She wants to know whether the temperature of water affects how fast sugar dissolves. She changes the water temperature, so that is the manipulated variable. She times how long the sugar takes to disappear, so the time taken for the sugar to dissolve is the responding variable."
+          ],
+          "table": {
+            "caption": "Variables in Aina's sugar experiment",
+            "headers": [
+              "Type of variable",
+              "Meaning",
+              "In Aina's experiment"
+            ],
+            "rows": [
+              [
+                "Manipulated",
+                "The factor you change on purpose",
+                "Temperature of the water"
+              ],
+              [
+                "Responding",
+                "The factor you measure",
+                "Time taken for the sugar to dissolve"
+              ],
+              [
+                "Constant",
+                "Factors you keep the same",
+                "Mass of sugar, volume of water, type of sugar, rate of stirring"
+              ]
+            ]
+          },
+          "note": "Change only ONE variable at a time. If you change two things together, you cannot tell which one caused the result."
+        },
+        {
+          "heading": "Observation, inference, prediction and hypothesis",
+          "body": [
+            "An observation is information you collect with your senses or with instruments, such as 'the leaves are yellow' or 'the thermometer reads 34 °C'. It describes what is there, with no explanation.",
+            "An inference is a possible explanation for an observation, based on what you already know. 'The leaves are yellow because the plant did not get enough water' is an inference: it goes beyond what you can see and gives a reason. A prediction says what you expect to happen in the future. A hypothesis is a testable statement that links the manipulated variable to the responding variable."
+          ],
+          "table": {
+            "headers": [
+              "Skill",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Observation",
+                "The leaves of the plant are yellow."
+              ],
+              [
+                "Inference",
+                "The leaves are yellow because the plant did not get enough water."
+              ],
+              [
+                "Prediction",
+                "If I do not water the plant for another week, more leaves will turn yellow."
+              ],
+              [
+                "Hypothesis",
+                "The higher the temperature of the water, the shorter the time taken for sugar to dissolve."
+              ]
+            ]
+          },
+          "note": "Words like 'because', 'probably' or 'so' usually show an inference, not an observation."
+        },
+        {
+          "heading": "Measuring with the right units",
+          "body": [
+            "Scientists around the world use the same system of units, called SI units, so that results can be shared and compared. A physical quantity is something you can measure, and each one has an SI unit and a symbol.",
+            "Prefixes make units bigger or smaller: kilo (k) means 1000 times, centi (c) means one hundredth and milli (m) means one thousandth. So 2.5 km = 2500 m, 350 g = 0.35 kg and 45 mm = 4.5 cm. When you read a measuring cylinder, keep your eye level with the bottom of the curved water surface (the meniscus) to avoid a parallax error."
+          ],
+          "table": {
+            "caption": "Some base quantities and their SI units",
+            "headers": [
+              "Quantity",
+              "SI unit",
+              "Symbol",
+              "Common instrument"
+            ],
+            "rows": [
+              [
+                "Length",
+                "metre",
+                "m",
+                "Ruler, measuring tape"
+              ],
+              [
+                "Mass",
+                "kilogram",
+                "kg",
+                "Electronic balance"
+              ],
+              [
+                "Time",
+                "second",
+                "s",
+                "Stopwatch"
+              ],
+              [
+                "Temperature",
+                "kelvin (°C is used in school labs)",
+                "K",
+                "Thermometer"
+              ],
+              [
+                "Electric current",
+                "ampere",
+                "A",
+                "Ammeter"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Making results reliable",
+          "body": [
+            "No measurement is perfect. A stopwatch might be started a little late, or a reading might be taken slightly wrongly. These small, unpredictable differences are called random errors. If you rely on one reading only, one bad reading could mislead you.",
+            "That is why scientists repeat an experiment several times and calculate the average (mean) result. Repeating reduces the effect of random errors and makes the results more reliable. If one reading is very different from the others, it is called an anomalous result. You should check it, repeat that trial if you can, and leave it out of the mean if it was clearly a mistake."
+          ],
+          "note": "Mean = sum of all readings ÷ number of readings."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Naming the variables",
+          "problem": "Jun Hao puts the same seedling type in three pots and gives them 2 hours, 4 hours and 6 hours of light each day. After two weeks he measures the height of each seedling. Name the three kinds of variable.",
+          "steps": [
+            "What did he change on purpose? The number of hours of light each day, so that is the manipulated variable.",
+            "What did he measure? The height of each seedling, so that is the responding variable.",
+            "What must stay the same? Type of seedling, size of pot, type and amount of soil, amount of water."
+          ],
+          "answer": "Manipulated: hours of light per day. Responding: height of the seedling. Constant: type of seedling, pot size, soil, volume of water."
+        },
+        {
+          "title": "Observation or inference?",
+          "problem": "Mei Ling sees wet ground and puddles outside the school canteen in the morning. Which is the observation and which is the inference? (a) The ground is wet. (b) It rained last night.",
+          "steps": [
+            "Statement (a) describes only what she can see, so it is an observation.",
+            "Statement (b) gives a reason that she did not see happen, so it is an inference. Another explanation is possible, for example the cleaners washed the floor."
+          ],
+          "answer": "(a) is an observation; (b) is an inference."
+        },
+        {
+          "title": "Calculating a mean",
+          "problem": "Aina times how long sugar takes to dissolve in water at 30 °C. Her three trials are 42 s, 45 s and 39 s. Find the mean time.",
+          "steps": [
+            "Add the readings: 42 + 45 + 39 = 126 s.",
+            "Divide by the number of readings: 126 ÷ 3 = 42 s."
+          ],
+          "answer": "The mean time is 42 s."
+        },
+        {
+          "title": "Dealing with an anomalous result",
+          "problem": "Four trials give 30 s, 31 s, 45 s and 29 s. Which result is anomalous, and what is the mean of the reliable readings?",
+          "steps": [
+            "Three readings are close together (29 s to 31 s), but 45 s is far away from them, so 45 s is anomalous.",
+            "Leave it out and add the others: 30 + 31 + 29 = 90 s.",
+            "Divide by 3: 90 ÷ 3 = 30 s. (If you had included 45 s, the mean would be 33.75 s, which is misleading.)"
+          ],
+          "answer": "45 s is anomalous; the mean of the reliable readings is 30 s."
+        }
+      ],
+      "terms": [
+        [
+          "hypothesis",
+          "a testable statement that links the manipulated variable to the responding variable",
+          "假设"
+        ],
+        [
+          "variable",
+          "a factor that can change in an experiment",
+          "变量"
+        ],
+        [
+          "manipulated variable",
+          "the factor you change on purpose",
+          "操纵变量"
+        ],
+        [
+          "responding variable",
+          "the factor you measure as the result",
+          "因变量"
+        ],
+        [
+          "constant variable",
+          "a factor kept the same to make the test fair",
+          "固定变量"
+        ],
+        [
+          "inference",
+          "a possible explanation of an observation based on what you know",
+          "推论"
+        ],
+        [
+          "mean",
+          "the sum of the readings divided by the number of readings",
+          "平均值"
+        ]
+      ],
+      "mistakes": [
+        "Mixing up manipulated and responding variables. Ask: what did I change (manipulated) and what did I measure (responding)?",
+        "Writing an inference when asked for an observation. An observation has no 'because'; it only describes what you see or measure.",
+        "Changing more than one variable at once, so the test is not fair.",
+        "Thinking that repeating an experiment makes it more accurate in every case. Repeating mainly reduces the effect of random errors and makes results more reliable.",
+        "Forgetting units in results tables, or reading the measuring cylinder from above instead of at eye level."
+      ],
+      "summary": [
+        "A scientific investigation moves from a testable question and hypothesis to a fair method, data and a conclusion.",
+        "Manipulated variable = what you change; responding variable = what you measure; constant variables = what you keep the same.",
+        "An observation describes; an inference explains; a prediction looks ahead.",
+        "SI units such as metre, kilogram and second let scientists compare results.",
+        "Repeat trials and calculate the mean to reduce random errors and make results more reliable."
+      ]
+    },
+    {
+      "lessonId": "j1-science-en-cell",
+      "addedOn": "2026-12-12",
+      "hook": "Your body is built from trillions of tiny cells, and so is every hibiscus plant at school. In this lesson you will learn what is inside a cell, how plant and animal cells differ, and why some cells have special shapes for special jobs.",
+      "sections": [
+        {
+          "heading": "Cells: the building blocks of life",
+          "body": [
+            "A cell is the basic unit of life. Every living thing is made of one or more cells, and new cells come only from cells that already exist. Most cells are far too small to see with the naked eye, so we use a light microscope to study them.",
+            "Inside a cell are small structures called organelles. Each organelle has a job, and together they keep the cell alive, just as different staff in a school each do a different job so the school can run."
+          ]
+        },
+        {
+          "heading": "Parts of a cell and their jobs",
+          "body": [
+            "Both plant cells and animal cells have a nucleus, cytoplasm, a cell membrane and mitochondria. Plant cells also have a cell wall, chloroplasts and a large central vacuole. Animal cells have no cell wall and no chloroplasts, and if they have vacuoles they are small.",
+            "Because a plant cell has a stiff cell wall, it has a fixed, regular shape, often like a box. An animal cell has only a thin, flexible cell membrane on the outside, so its shape is irregular."
+          ],
+          "table": {
+            "caption": "Organelles, their functions and where they are found",
+            "headers": [
+              "Structure",
+              "Function",
+              "Plant cell",
+              "Animal cell"
+            ],
+            "rows": [
+              [
+                "Nucleus",
+                "Controls all activities of the cell and holds the genetic material",
+                "Yes",
+                "Yes"
+              ],
+              [
+                "Cell membrane",
+                "Controls which substances enter and leave the cell",
+                "Yes",
+                "Yes"
+              ],
+              [
+                "Cytoplasm",
+                "Jelly-like medium where many chemical reactions happen",
+                "Yes",
+                "Yes"
+              ],
+              [
+                "Mitochondrion",
+                "Carries out respiration to release energy",
+                "Yes",
+                "Yes"
+              ],
+              [
+                "Cell wall",
+                "Made of cellulose; gives the cell a fixed shape and support",
+                "Yes",
+                "No"
+              ],
+              [
+                "Chloroplast",
+                "Contains chlorophyll that absorbs light for photosynthesis",
+                "Yes (in green parts)",
+                "No"
+              ],
+              [
+                "Vacuole",
+                "Stores cell sap (water, sugars, salts) and keeps the cell firm",
+                "One large central vacuole",
+                "Small or none"
+              ]
+            ]
+          },
+          "note": "The cell membrane is found in BOTH plant and animal cells. In a plant cell it lies just inside the cell wall."
+        },
+        {
+          "heading": "Unicellular and multicellular organisms",
+          "body": [
+            "A unicellular organism is made of only one cell, and that single cell carries out every life process: feeding, respiration, excretion, growth and reproduction. Examples are Amoeba, Paramecium, Euglena, Chlamydomonas, yeast and bacteria.",
+            "A multicellular organism is made of many cells that share the work. Examples are Hydra, Spirogyra, mushrooms, plants and humans. In multicellular organisms, cells are organised into levels."
+          ],
+          "table": {
+            "caption": "Levels of organisation in a multicellular organism",
+            "headers": [
+              "Level",
+              "Meaning",
+              "Human example",
+              "Plant example"
+            ],
+            "rows": [
+              [
+                "Cell",
+                "Basic unit of life",
+                "Muscle cell",
+                "Palisade cell"
+              ],
+              [
+                "Tissue",
+                "Group of similar cells doing the same job",
+                "Muscle tissue",
+                "Palisade tissue"
+              ],
+              [
+                "Organ",
+                "Different tissues working together",
+                "Heart",
+                "Leaf"
+              ],
+              [
+                "System",
+                "Organs working together",
+                "Blood circulatory system",
+                "Shoot system"
+              ],
+              [
+                "Organism",
+                "A complete living thing",
+                "Human",
+                "Hibiscus plant"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Specialised cells",
+          "body": [
+            "In multicellular organisms, many cells have a special shape or structure that suits their job. These are called specialised cells, and their special features are adaptations.",
+            "The red blood cell is a good example. It has no nucleus and a biconcave disc shape (thinner in the middle than at the edge). Having no nucleus leaves more room for haemoglobin, the red substance that carries oxygen, and the biconcave shape gives a large surface area so oxygen can move in and out quickly. Its small, flexible shape also lets it squeeze through narrow blood capillaries."
+          ],
+          "bullets": [
+            "Nerve cell: very long, with branches, to carry messages (impulses) around the body.",
+            "Muscle cell: long and able to contract, to produce movement; it has many mitochondria for energy.",
+            "White blood cell: can change shape to surround and destroy germs.",
+            "Sperm cell: has a tail to swim towards the egg.",
+            "Root hair cell: a long, thin outgrowth gives a large surface area to absorb water and minerals.",
+            "Palisade cell: packed with chloroplasts to absorb light for photosynthesis.",
+            "Guard cell: a pair surrounds each stoma and opens or closes it."
+          ]
+        },
+        {
+          "heading": "Respiration and photosynthesis in cells",
+          "body": [
+            "All living cells carry out cellular respiration in their mitochondria. Glucose reacts with oxygen to release energy, and carbon dioxide and water are produced. Very active cells, such as muscle cells and sperm cells, have more mitochondria because they need more energy.",
+            "Green plant cells with chloroplasts also carry out photosynthesis. Using light energy absorbed by chlorophyll, they turn carbon dioxide and water into glucose and oxygen. The two processes are linked: the products of one are the raw materials of the other."
+          ],
+          "bullets": [
+            "Respiration: glucose + oxygen → carbon dioxide + water + energy",
+            "Photosynthesis: carbon dioxide + water → glucose + oxygen (needs light and chlorophyll)"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Plant or animal cell?",
+          "problem": "Under the microscope, a cell has a fixed box-like shape, a large central vacuole and many green chloroplasts. Is it a plant cell or an animal cell? Give two reasons.",
+          "steps": [
+            "A fixed, regular shape comes from a cell wall, which only plant cells have.",
+            "Chloroplasts and a large central vacuole are also features of plant cells."
+          ],
+          "answer": "It is a plant cell, because it has a cell wall (fixed shape), chloroplasts and a large central vacuole."
+        },
+        {
+          "title": "Structure found in both",
+          "problem": "Which of these is found in both plant and animal cells: cell wall, chloroplast, cell membrane, large central vacuole?",
+          "steps": [
+            "Cell wall: plant only. Chloroplast: plant only. Large central vacuole: plant only.",
+            "Cell membrane: every cell has one to control what enters and leaves."
+          ],
+          "answer": "Cell membrane."
+        },
+        {
+          "title": "Linking shape to function",
+          "problem": "Explain how the red blood cell is adapted to carry oxygen.",
+          "steps": [
+            "Feature 1: no nucleus, so there is more space for haemoglobin to carry oxygen.",
+            "Feature 2: biconcave disc shape, which gives a large surface area for oxygen to diffuse in and out quickly.",
+            "Feature 3: small and flexible, so it can pass through narrow capillaries."
+          ],
+          "answer": "It has no nucleus and a biconcave disc shape, giving more room for haemoglobin and a large surface area for taking in and releasing oxygen."
+        },
+        {
+          "title": "Unicellular or multicellular?",
+          "problem": "Sort these organisms: Amoeba, Hydra, Paramecium, mushroom, yeast, Spirogyra.",
+          "steps": [
+            "Made of one cell only: Amoeba, Paramecium, yeast.",
+            "Made of many cells: Hydra, mushroom, Spirogyra."
+          ],
+          "answer": "Unicellular: Amoeba, Paramecium, yeast. Multicellular: Hydra, mushroom, Spirogyra."
+        }
+      ],
+      "terms": [
+        [
+          "cell",
+          "the basic unit of life",
+          "细胞"
+        ],
+        [
+          "organelle",
+          "a specialised structure inside a cell",
+          "细胞器"
+        ],
+        [
+          "nucleus",
+          "the organelle that controls the cell's activities",
+          "细胞核"
+        ],
+        [
+          "cell membrane",
+          "the thin layer that controls what enters and leaves a cell",
+          "细胞膜"
+        ],
+        [
+          "chloroplast",
+          "the organelle containing chlorophyll for photosynthesis",
+          "叶绿体"
+        ],
+        [
+          "mitochondrion (plural mitochondria)",
+          "the organelle where respiration releases energy",
+          "线粒体"
+        ],
+        [
+          "tissue",
+          "a group of similar cells working together",
+          "组织"
+        ],
+        [
+          "unicellular",
+          "made of only one cell",
+          "单细胞"
+        ]
+      ],
+      "mistakes": [
+        "Saying animal cells have a cell wall. Only plant cells (and some microorganisms) have one; animal cells have just a cell membrane.",
+        "Thinking the cell membrane is only in animal cells. Plant cells have one too, just inside the cell wall.",
+        "Saying all plant cells have chloroplasts. Root cells, for example, are not green and have no chloroplasts.",
+        "Mixing up tissue and organ. A tissue is many similar cells; an organ is made of several different tissues.",
+        "Forgetting that the red blood cell has no nucleus. It is one of the few human cells without one."
+      ],
+      "summary": [
+        "The cell is the basic unit of life, and organelles inside it each have a job.",
+        "Both plant and animal cells have a nucleus, cytoplasm, cell membrane and mitochondria.",
+        "Only plant cells have a cell wall, chloroplasts and a large central vacuole.",
+        "Unicellular organisms (e.g. Amoeba) are one cell; multicellular organisms organise cells into tissues, organs and systems.",
+        "Specialised cells such as the red blood cell have shapes and features that suit their function."
+      ]
+    },
+    {
+      "lessonId": "j1-science-en-matter",
+      "addedOn": "2026-12-12",
+      "hook": "Why does ice in your teh tarik melt, and why can you smell nasi lemak from the far end of the canteen? In this lesson you will use the particle model to explain the states of matter, changes of state and diffusion.",
+      "sections": [
+        {
+          "heading": "What is matter?",
+          "body": [
+            "Matter is anything that has mass and occupies space. Air, water, your desk and your own body are all matter. Light, heat and sound are not matter, because they have no mass and do not take up space.",
+            "Scientists explain how matter behaves using the particle model (also called the kinetic theory of matter). It says that all matter is made of tiny particles, too small to see, that are always moving, and that there are forces of attraction between them."
+          ]
+        },
+        {
+          "heading": "The three states of matter",
+          "body": [
+            "Matter exists as a solid, a liquid or a gas. What makes the states different is not the particles themselves but how they are arranged, how strongly they attract each other and how they move.",
+            "In a solid, particles are packed closely together in a fixed, orderly arrangement and can only vibrate in place. That is why a solid has a fixed shape and fixed volume. In a liquid, particles are still close but not in fixed positions; they slide past each other, so a liquid flows and takes the shape of its container. In a gas, particles are far apart and move quickly and randomly in all directions, so a gas fills any container and can be compressed easily."
+          ],
+          "table": {
+            "caption": "Comparing solids, liquids and gases",
+            "headers": [
+              "Feature",
+              "Solid",
+              "Liquid",
+              "Gas"
+            ],
+            "rows": [
+              [
+                "Arrangement",
+                "Very close, orderly, fixed positions",
+                "Close but not orderly",
+                "Far apart, random"
+              ],
+              [
+                "Movement",
+                "Vibrate in fixed positions",
+                "Move randomly and slide past each other",
+                "Move freely and quickly in all directions"
+              ],
+              [
+                "Attraction between particles",
+                "Very strong",
+                "Strong",
+                "Very weak"
+              ],
+              [
+                "Shape",
+                "Fixed",
+                "Takes the shape of the container",
+                "Fills the whole container"
+              ],
+              [
+                "Volume",
+                "Fixed",
+                "Fixed",
+                "Not fixed; can be compressed"
+              ],
+              [
+                "Kinetic energy of particles",
+                "Lowest",
+                "Medium",
+                "Highest"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Changes of state",
+          "body": [
+            "When matter is heated, its particles gain kinetic energy and move faster. When it is cooled, the particles lose energy and move more slowly. This explains changes of state.",
+            "When ice melts, its particles gain energy, vibrate more strongly and finally break free from their fixed positions, so they move more freely as a liquid. The particles do NOT grow bigger, melt or change into new particles; each particle stays the same size. Only the arrangement and movement change.",
+            "Pure water melts at 0 °C and boils at 100 °C at normal air pressure. While ice is melting, the temperature stays at 0 °C even though heat is still being taken in, because the heat is being used to overcome the attraction between particles."
+          ],
+          "table": {
+            "headers": [
+              "Change",
+              "From → To",
+              "Heat taken in or given out",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Melting",
+                "Solid → liquid",
+                "Taken in",
+                "Ice cream melting in the sun"
+              ],
+              [
+                "Freezing",
+                "Liquid → solid",
+                "Given out",
+                "Water becoming ice in the freezer"
+              ],
+              [
+                "Evaporation / boiling",
+                "Liquid → gas",
+                "Taken in",
+                "Wet clothes drying; a kettle boiling"
+              ],
+              [
+                "Condensation",
+                "Gas → liquid",
+                "Given out",
+                "Water droplets outside a cold glass of iced Milo"
+              ],
+              [
+                "Sublimation",
+                "Solid → gas",
+                "Taken in",
+                "Mothballs (naphthalene) getting smaller in a cupboard"
+              ],
+              [
+                "Deposition",
+                "Gas → solid",
+                "Given out",
+                "Iodine vapour forming crystals on a cold surface"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Diffusion: evidence that particles move",
+          "body": [
+            "Diffusion is the net movement of particles from a region of high concentration to a region of low concentration. It happens because particles are always moving randomly and spreading out.",
+            "When a bottle of perfume is opened in one corner of a room, perfume particles move randomly among the air particles and spread out until the smell can be noticed across the room. A drop of ink or a purple potassium manganate(VII) crystal in water also spreads slowly until the whole beaker is coloured."
+          ],
+          "bullets": [
+            "Diffusion is fastest in gases, slower in liquids and slowest in solids, because gas particles move fastest and have the most space.",
+            "Diffusion is faster at higher temperatures, because the particles have more kinetic energy.",
+            "Diffusion stops being noticeable when the particles are evenly spread out."
+          ],
+          "note": "Diffusion is caused by the random movement of particles, not by wind or stirring."
+        },
+        {
+          "heading": "Evaporation and boiling are not the same",
+          "body": [
+            "Both change a liquid into a gas, but evaporation happens at any temperature and only at the surface of the liquid, while boiling happens at a fixed temperature (the boiling point) and throughout the liquid, with bubbles forming inside it.",
+            "Evaporation is faster on a hot, windy and dry day, and when the liquid is spread over a large surface area. That is why clothes hung out loosely dry faster than clothes left in a pile."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Identifying the state",
+          "problem": "In a substance, the particles are packed closely in a fixed, orderly pattern and can only vibrate. Name the state.",
+          "steps": [
+            "Close packing and an orderly pattern describe a solid or (partly) a liquid.",
+            "Particles that can only vibrate in fixed positions are found only in a solid."
+          ],
+          "answer": "Solid."
+        },
+        {
+          "title": "Explaining a smell spreading",
+          "problem": "Durian is cut open at one end of a kitchen. A minute later, people at the other end can smell it. Explain using the particle model.",
+          "steps": [
+            "Particles of the durian smell escape into the air, where their concentration near the fruit is high.",
+            "The particles move randomly and collide with air particles, spreading from high to low concentration.",
+            "This net movement is diffusion, and it continues until the particles reach the other end of the kitchen."
+          ],
+          "answer": "The smell spreads by diffusion: smell particles move randomly from high to low concentration."
+        },
+        {
+          "title": "What happens when ice melts?",
+          "problem": "Describe what happens to the particles when ice at 0 °C melts into water.",
+          "steps": [
+            "Heat is absorbed, so the particles gain kinetic energy.",
+            "They vibrate more strongly until they overcome some of the attraction holding them in fixed positions.",
+            "They can now move more freely and slide past each other, but each particle is still the same size."
+          ],
+          "answer": "The particles gain energy and move more freely, but each particle stays the same size."
+        },
+        {
+          "title": "Reading a heating curve",
+          "problem": "A student heats crushed ice from −10 °C. The temperature rises to 0 °C, stays at 0 °C for 4 minutes, then rises again. Why does it stay at 0 °C?",
+          "steps": [
+            "0 °C is the melting point of ice.",
+            "During those 4 minutes, the heat taken in is used to overcome the attraction between particles, not to make them move faster.",
+            "Once all the ice has melted, the heat makes the water particles move faster again, so the temperature rises."
+          ],
+          "answer": "The ice is melting; heat is used to break the particles out of their fixed positions, so the temperature stays constant."
+        }
+      ],
+      "terms": [
+        [
+          "matter",
+          "anything that has mass and occupies space",
+          "物质"
+        ],
+        [
+          "particle model",
+          "a model describing matter as tiny moving particles",
+          "粒子模型"
+        ],
+        [
+          "diffusion",
+          "net movement of particles from high to low concentration",
+          "扩散"
+        ],
+        [
+          "melting point",
+          "the fixed temperature at which a solid becomes a liquid",
+          "熔点"
+        ],
+        [
+          "boiling point",
+          "the fixed temperature at which a liquid boils",
+          "沸点"
+        ],
+        [
+          "sublimation",
+          "a change directly from solid to gas",
+          "升华"
+        ],
+        [
+          "condensation",
+          "a change from gas to liquid when a gas is cooled",
+          "凝结"
+        ]
+      ],
+      "mistakes": [
+        "Saying particles expand, melt or get bigger when heated. The particles stay the same size; they move faster and further apart.",
+        "Thinking heat and light are matter. They have no mass and take up no space.",
+        "Saying evaporation only happens at 100 °C. Water evaporates at any temperature, only from the surface.",
+        "Explaining diffusion as particles 'wanting' to spread out. It happens because particles move randomly.",
+        "Forgetting that temperature stays constant during melting and boiling."
+      ],
+      "summary": [
+        "Matter has mass and occupies space, and is made of tiny particles that are always moving.",
+        "Solid: close, fixed, vibrating particles. Liquid: close, sliding particles. Gas: far apart, fast, random particles.",
+        "Heating gives particles more kinetic energy, causing melting, boiling and sublimation; cooling reverses them.",
+        "Particles never change size during a change of state; only their arrangement and movement change.",
+        "Diffusion is movement from high to low concentration, fastest in gases and faster when hotter."
+      ]
+    },
+    {
+      "lessonId": "j1-science-en-earth",
+      "addedOn": "2026-12-12",
+      "hook": "From the limestone hills of Batu Caves to the rain that falls on KL almost every afternoon, our planet is always changing. In this lesson you will learn how Earth is built in layers, how its four systems interact, and how the water cycle and the rock cycle move materials around.",
+      "sections": [
+        {
+          "heading": "Earth's four systems",
+          "body": [
+            "Scientists study Earth as four connected systems, sometimes called spheres. Matter and energy move between them all the time, so a change in one system affects the others.",
+            "For example, when it rains, water moves from the atmosphere to the geosphere and hydrosphere. Plants (biosphere) take up that water and release some back into the atmosphere through their leaves. Energy from the Sun drives most of these movements."
+          ],
+          "table": {
+            "headers": [
+              "System",
+              "What it includes",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Geosphere",
+                "The solid parts of Earth: rocks, soil, minerals and the interior",
+                "Mountains in the Titiwangsa Range"
+              ],
+              [
+                "Hydrosphere",
+                "All the water on Earth: oceans, rivers, lakes, groundwater and ice",
+                "Sungai Klang, the South China Sea"
+              ],
+              [
+                "Atmosphere",
+                "The layer of air surrounding Earth",
+                "Clouds and the air we breathe"
+              ],
+              [
+                "Biosphere",
+                "All living things and where they live",
+                "Rainforest plants, animals and people"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "The layers inside Earth",
+          "body": [
+            "Earth is made of layers, a bit like a boiled egg with its shell, white and yolk. The outermost layer, the crust, is the thinnest. Under the oceans it is only about 5 km thick, and under the continents it is about 30 km thick on average and thicker under high mountains. Compared with the whole Earth, whose radius is about 6400 km, the crust is less than one hundredth of the way to the centre.",
+            "Below the crust is the mantle, the thickest layer, made of hot rock that can flow very slowly. Under it is the core, made mainly of iron and nickel. The outer core is liquid, while the inner core is solid because the pressure there is enormous.",
+            "The crust and the very top of the mantle together form a rigid layer called the lithosphere, which is broken into large plates that move a few centimetres a year."
+          ],
+          "table": {
+            "caption": "Layers of the Earth (approximate thickness)",
+            "headers": [
+              "Layer",
+              "State",
+              "Main materials",
+              "Thickness"
+            ],
+            "rows": [
+              [
+                "Crust",
+                "Solid",
+                "Rocks such as granite and basalt",
+                "About 5 km (ocean) to 30 km or more (continent)"
+              ],
+              [
+                "Mantle",
+                "Hot rock that can flow slowly",
+                "Rocks rich in iron and magnesium",
+                "About 2900 km"
+              ],
+              [
+                "Outer core",
+                "Liquid",
+                "Iron and nickel",
+                "About 2200 km"
+              ],
+              [
+                "Inner core",
+                "Solid",
+                "Iron and nickel",
+                "About 1250 km (radius)"
+              ]
+            ]
+          },
+          "note": "Thinnest layer: crust. Thickest layer: mantle. Liquid layer: outer core."
+        },
+        {
+          "heading": "The water cycle",
+          "body": [
+            "The water cycle is the continuous movement of water through Earth's systems, powered by heat from the Sun. The same water has been cycling for millions of years.",
+            "Heat from the Sun makes water from seas, rivers and the soil evaporate into water vapour. Plants also give off water vapour through their leaves (transpiration). As the warm, moist air rises it cools, and the water vapour condenses into tiny droplets that form clouds. When the droplets join and become heavy, they fall as rain (precipitation). Rainwater runs off into rivers and the sea, or soaks into the ground as groundwater, and the cycle continues."
+          ],
+          "bullets": [
+            "Evaporation: liquid water → water vapour (heat taken in).",
+            "Transpiration: water vapour released from plant leaves.",
+            "Condensation: water vapour cools → tiny droplets → clouds.",
+            "Precipitation: rain, hail or snow falling from clouds.",
+            "Surface run-off and infiltration: water flows into rivers or soaks into the ground."
+          ]
+        },
+        {
+          "heading": "Rocks and the rock cycle",
+          "body": [
+            "Rocks in the geosphere are grouped into three types according to how they formed. Igneous rocks form when hot molten rock (magma, or lava when it reaches the surface) cools and hardens. If it cools slowly deep underground, as granite does, large crystals form. If it cools quickly on the surface, as basalt does, the crystals are small.",
+            "Sedimentary rocks form when layers of sediment such as sand, mud and shells are deposited, pressed together and cemented over a very long time. They may contain fossils. Metamorphic rocks form when existing rocks are changed by great heat and pressure without melting.",
+            "Weathering and erosion break rocks down, and the pieces are carried and deposited as new sediments. Through these processes, one type of rock can slowly change into another. This is the rock cycle."
+          ],
+          "table": {
+            "caption": "Three types of rock",
+            "headers": [
+              "Type",
+              "How it forms",
+              "Examples"
+            ],
+            "rows": [
+              [
+                "Igneous",
+                "Magma or lava cools and hardens",
+                "Granite, basalt"
+              ],
+              [
+                "Sedimentary",
+                "Layers of sediment are compressed and cemented",
+                "Limestone, sandstone, shale"
+              ],
+              [
+                "Metamorphic",
+                "Existing rock is changed by heat and pressure",
+                "Marble (from limestone), slate (from shale), quartzite (from sandstone)"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Earth's age and natural hazards",
+          "body": [
+            "Earth is about 4.6 billion years old. Fossils found in sedimentary rock layers help scientists work out the order in which rocks formed: in undisturbed layers, the lower layers are usually older.",
+            "Processes inside Earth (such as movements of plates) and on its surface (such as heavy rain) can cause geohazards, for example earthquakes, volcanic eruptions, tsunamis, floods and landslides. Scientists monitor these so that warnings can be given early, and careful planning, such as not clearing trees on steep slopes, helps reduce the risk."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Which layer is thinnest?",
+          "problem": "Name the thinnest and the thickest layers of the Earth.",
+          "steps": [
+            "Crust: about 5 km to 30 km or more. Mantle: about 2900 km. Outer core: about 2200 km. Inner core: about 1250 km.",
+            "The smallest value belongs to the crust; the largest belongs to the mantle."
+          ],
+          "answer": "Thinnest: crust. Thickest: mantle."
+        },
+        {
+          "title": "Naming a water cycle process",
+          "problem": "Water vapour high in the air cools and turns into tiny droplets that form clouds. What is this process?",
+          "steps": [
+            "The change is from gas (water vapour) to liquid (droplets).",
+            "Gas → liquid when cooled is condensation."
+          ],
+          "answer": "Condensation."
+        },
+        {
+          "title": "Classifying a rock",
+          "problem": "Granite forms when hot magma cools and hardens slowly deep underground. What type of rock is it, and why are its crystals large?",
+          "steps": [
+            "Any rock formed from cooled magma or lava is igneous.",
+            "Slow cooling gives the crystals a long time to grow, so they are large."
+          ],
+          "answer": "Granite is an igneous rock; its crystals are large because the magma cooled slowly."
+        },
+        {
+          "title": "How thin is the crust?",
+          "problem": "Continental crust is about 30 km thick and Earth's radius is about 6371 km. Roughly what percentage of the distance to the centre is the crust?",
+          "steps": [
+            "Percentage = 30 ÷ 6371 × 100%.",
+            "30 ÷ 6371 = 0.0047 (to 2 significant figures).",
+            "0.0047 × 100% = 0.47%."
+          ],
+          "answer": "About 0.47%, less than half of one percent, which is why the crust is compared to the skin of an apple."
+        }
+      ],
+      "terms": [
+        [
+          "geosphere",
+          "the solid parts of Earth, including rocks, soil and the interior",
+          "地圈"
+        ],
+        [
+          "hydrosphere",
+          "all the water on Earth",
+          "水圈"
+        ],
+        [
+          "atmosphere",
+          "the layer of air around Earth",
+          "大气层"
+        ],
+        [
+          "biosphere",
+          "all living things on Earth and where they live",
+          "生物圈"
+        ],
+        [
+          "crust",
+          "the thin, solid outer layer of Earth",
+          "地壳"
+        ],
+        [
+          "mantle",
+          "the thick layer of hot rock between the crust and the core",
+          "地幔"
+        ],
+        [
+          "igneous rock",
+          "rock formed when magma or lava cools and hardens",
+          "火成岩"
+        ],
+        [
+          "condensation",
+          "water vapour cooling to form liquid droplets",
+          "凝结"
+        ]
+      ],
+      "mistakes": [
+        "Saying the mantle is the thinnest layer. The crust is the thinnest; the mantle is the thickest.",
+        "Thinking the whole core is liquid. Only the outer core is liquid; the inner core is solid.",
+        "Mixing up evaporation and condensation. Evaporation is liquid → gas; condensation is gas → liquid.",
+        "Calling granite a sedimentary rock because it is common in buildings. It forms from cooled magma, so it is igneous.",
+        "Thinking metamorphic rocks form by melting. They change because of heat and pressure WITHOUT melting."
+      ],
+      "summary": [
+        "Earth has four interacting systems: geosphere, hydrosphere, atmosphere and biosphere.",
+        "Layers from outside in: crust (thinnest), mantle (thickest), liquid outer core, solid inner core.",
+        "The water cycle: evaporation, transpiration, condensation, precipitation and run-off, powered by the Sun.",
+        "Rocks are igneous (from magma), sedimentary (from layers of sediment) or metamorphic (changed by heat and pressure).",
+        "Weathering, erosion and heat inside Earth keep rocks moving through the rock cycle."
+      ]
+    },
+    {
+      "lessonId": "j1-science-en-light",
+      "addedOn": "2026-12-12",
+      "hook": "Why does the word AMBULANCE look back-to-front on the front of an ambulance, and why does a straw look broken in your glass of sirap? In this lesson you will learn how light travels, reflects and refracts, and how to work out angles and images.",
+      "sections": [
+        {
+          "heading": "How light travels",
+          "body": [
+            "Light is a form of energy that travels in straight lines. We show its path with a ray, a straight line with an arrow. Because light travels in straight lines, opaque objects block it and form shadows.",
+            "Light is extremely fast. In air or a vacuum it travels at about 300 000 km per second. It travels more slowly in water (about 225 000 km/s) and in glass (about 200 000 km/s). This change of speed is what causes refraction."
+          ]
+        },
+        {
+          "heading": "Reflection and the law of reflection",
+          "body": [
+            "Reflection happens when light bounces off a surface. A smooth, shiny surface such as a plane (flat) mirror reflects light regularly, so we see a clear image. A rough surface scatters light in many directions.",
+            "To measure angles, draw a normal: a dashed line at 90° to the mirror where the ray hits it. The angle of incidence (i) is the angle between the incident ray and the normal. The angle of reflection (r) is the angle between the reflected ray and the normal.",
+            "The law of reflection says: the angle of incidence equals the angle of reflection (i = r), and the incident ray, the reflected ray and the normal all lie in the same plane. So if a ray hits a plane mirror at an angle of incidence of 35°, the angle of reflection is also 35°."
+          ],
+          "note": "Always measure angles from the NORMAL, not from the mirror surface. If you are given the angle to the mirror, subtract it from 90°."
+        },
+        {
+          "heading": "Images in a plane mirror",
+          "body": [
+            "When you look in a plane mirror, the image you see has five properties. It is the same size as the object, upright (not upside down), laterally inverted (left and right are swapped), virtual (it cannot be caught on a screen because the light only seems to come from behind the mirror) and the same distance behind the mirror as the object is in front of it.",
+            "Lateral inversion is why ambulances have the word written in reverse on the front: a driver ahead sees it the right way round in the rear-view mirror. Plane mirrors are also used in periscopes, where two mirrors at 45° let you see over a wall."
+          ],
+          "table": {
+            "caption": "Curved mirrors and their uses",
+            "headers": [
+              "Mirror",
+              "Shape",
+              "Image of a distant object",
+              "Uses"
+            ],
+            "rows": [
+              [
+                "Plane",
+                "Flat",
+                "Same size, upright, laterally inverted, virtual",
+                "Dressing mirror, periscope"
+              ],
+              [
+                "Concave",
+                "Curves inwards like a cave",
+                "Can be magnified when close; real and upside down when far",
+                "Torch and headlight reflectors, dentist's mirror, make-up mirror"
+              ],
+              [
+                "Convex",
+                "Bulges outwards",
+                "Smaller, upright, virtual; wide field of view",
+                "Road-junction mirrors, car side mirrors, shop security mirrors"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Refraction",
+          "body": [
+            "Refraction is the change in direction of light as it passes from one medium into another, such as from air into water, because its speed changes. When light enters a denser medium (air → water or glass), it slows down and bends towards the normal. When it leaves (water → air), it speeds up and bends away from the normal. A ray that hits the boundary along the normal (at 90° to the surface) goes straight through without bending.",
+            "Refraction explains why a pencil in a glass of water looks bent at the water surface, why a swimming pool looks shallower than it really is, and why a coin in a bowl seems to rise when water is poured in."
+          ],
+          "table": {
+            "headers": [
+              "Light travels from",
+              "Speed",
+              "Bends"
+            ],
+            "rows": [
+              [
+                "Air into water or glass",
+                "Slows down",
+                "Towards the normal"
+              ],
+              [
+                "Water or glass into air",
+                "Speeds up",
+                "Away from the normal"
+              ],
+              [
+                "Any medium, along the normal",
+                "Changes",
+                "Does not bend"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Dispersion, scattering and colour",
+          "body": [
+            "White light is a mixture of colours. A glass prism separates it into a spectrum of seven colours (red, orange, yellow, green, blue, indigo, violet) because each colour is refracted by a slightly different amount: violet bends the most and red the least. This is dispersion, and raindrops do it to make a rainbow.",
+            "Air particles scatter blue light more than red light, so the sky looks blue. The primary colours of light are red, green and blue. Mixing them gives secondary colours: red + green = yellow, red + blue = magenta, green + blue = cyan, and all three together give white. A coloured object looks coloured because it reflects its own colour and absorbs the others."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Angle of reflection",
+          "problem": "A ray of light hits a plane mirror. The angle of incidence is 35°. What is the angle of reflection?",
+          "steps": [
+            "Law of reflection: angle of incidence = angle of reflection.",
+            "So the angle of reflection = 35°."
+          ],
+          "answer": "35°."
+        },
+        {
+          "title": "Angle given from the mirror",
+          "problem": "A ray makes an angle of 50° with the surface of a plane mirror. Find the angle of reflection and the angle between the incident and reflected rays.",
+          "steps": [
+            "The normal is at 90° to the mirror, so angle of incidence = 90° − 50° = 40°.",
+            "Angle of reflection = angle of incidence = 40°.",
+            "Angle between the two rays = 40° + 40° = 80°."
+          ],
+          "answer": "Angle of reflection = 40°; angle between the rays = 80°."
+        },
+        {
+          "title": "Image distance",
+          "problem": "Siti stands 1.5 m in front of a plane mirror. How far is she from her image? She then walks 0.5 m towards the mirror. How far is she from her image now?",
+          "steps": [
+            "The image is as far behind the mirror as the object is in front: 1.5 m.",
+            "Distance from Siti to image = 1.5 m + 1.5 m = 3 m.",
+            "After walking 0.5 m: she is 1.5 − 0.5 = 1 m from the mirror, so 1 m + 1 m = 2 m from her image."
+          ],
+          "answer": "3 m at first, then 2 m."
+        },
+        {
+          "title": "Explaining a bent pencil",
+          "problem": "A pencil in a glass of water looks bent at the water surface. Name and explain the effect.",
+          "steps": [
+            "Light from the underwater part of the pencil travels from water into air.",
+            "It speeds up and bends away from the normal at the surface.",
+            "Our eyes trace the rays back in straight lines, so the underwater part seems to be in a different, higher position."
+          ],
+          "answer": "Refraction: light changes speed and direction as it passes from water into air."
+        }
+      ],
+      "terms": [
+        [
+          "reflection",
+          "the bouncing of light from a surface",
+          "反射"
+        ],
+        [
+          "refraction",
+          "the change in direction of light as it enters another medium",
+          "折射"
+        ],
+        [
+          "normal",
+          "a line drawn at 90° to a surface where a ray hits it",
+          "法线"
+        ],
+        [
+          "angle of incidence",
+          "the angle between the incident ray and the normal",
+          "入射角"
+        ],
+        [
+          "lateral inversion",
+          "left and right being swapped in a mirror image",
+          "左右相反"
+        ],
+        [
+          "virtual image",
+          "an image that cannot be formed on a screen",
+          "虚像"
+        ],
+        [
+          "dispersion",
+          "the splitting of white light into its colours",
+          "色散"
+        ]
+      ],
+      "mistakes": [
+        "Measuring the angle from the mirror instead of the normal. Always use the normal; subtract from 90° if needed.",
+        "Saying a plane mirror image is upside down. It is upright but laterally inverted (left-right swapped).",
+        "Calling a plane mirror image real. It is virtual because it cannot be caught on a screen.",
+        "Confusing reflection with refraction. Reflection bounces back; refraction bends as light passes into a new medium.",
+        "Saying light always bends when it enters water. A ray along the normal goes straight through."
+      ],
+      "summary": [
+        "Light travels in straight lines and is slower in water and glass than in air.",
+        "Law of reflection: angle of incidence = angle of reflection, both measured from the normal.",
+        "A plane mirror image is the same size, upright, laterally inverted, virtual and as far behind the mirror as the object is in front.",
+        "Refraction is bending caused by a change of speed: towards the normal into denser media, away from it when leaving.",
+        "White light disperses into seven colours; red, green and blue are the primary colours of light."
+      ]
+    },
+    {
+      "lessonId": "j1-science-en-response",
+      "addedOn": "2026-12-12",
+      "hook": "When you touch a hot pan you pull your hand back before you even think, and on a hot sports day your face turns red and sweaty. In this lesson you will learn how your body detects changes and responds, and how it keeps conditions inside steady.",
+      "sections": [
+        {
+          "heading": "Stimulus and response",
+          "body": [
+            "A stimulus is any change in the surroundings (or inside the body) that an organism can detect, such as light, sound, heat, touch or a smell. A response is the action the organism takes because of that stimulus.",
+            "Coordination is how the body links the stimulus to the right response. In humans, this work is done mainly by the nervous system (brain, spinal cord and nerves), helped by chemical messengers called hormones."
+          ]
+        },
+        {
+          "heading": "The response pathway",
+          "body": [
+            "Every response follows the same pathway. A receptor detects the stimulus and sends a message (a nerve impulse) to the nervous system. The nervous system (the coordinator) processes the information and sends an impulse to an effector. The effector, which is a muscle or a gland, carries out the response.",
+            "Your sense organs contain receptors: the eyes detect light, the ears detect sound, the nose and tongue detect chemicals, and the skin detects touch, pressure, heat, cold and pain."
+          ],
+          "table": {
+            "caption": "Stimulus → receptor → nervous system → effector → response",
+            "headers": [
+              "Stage",
+              "Job",
+              "Example: hearing the school bell"
+            ],
+            "rows": [
+              [
+                "Stimulus",
+                "A change that can be detected",
+                "Sound of the bell"
+              ],
+              [
+                "Receptor",
+                "Detects the stimulus",
+                "Receptors in the ear"
+              ],
+              [
+                "Nervous system (coordinator)",
+                "Processes the information and decides",
+                "Brain recognises the bell"
+              ],
+              [
+                "Effector",
+                "Muscle or gland that acts",
+                "Leg and arm muscles"
+              ],
+              [
+                "Response",
+                "The action",
+                "You pack your bag and line up"
+              ]
+            ]
+          },
+          "note": "Order to remember: stimulus, receptor, nervous system, effector, response."
+        },
+        {
+          "heading": "Voluntary actions and reflex actions",
+          "body": [
+            "A voluntary action is one you control and think about, such as raising your hand to answer a question or kicking a ball. It is controlled by the brain and can be slower because you decide what to do.",
+            "A reflex action is a fast, automatic response that happens without thinking. It protects the body from harm. When you touch a hot pan, receptors in the skin send an impulse to the spinal cord, which sends an impulse straight back to the arm muscles, and you pull your hand away. You only feel the pain a moment later, when the message reaches the brain. Other reflexes include blinking when something comes near your eye, sneezing, coughing and the knee-jerk."
+          ],
+          "table": {
+            "headers": [
+              "Feature",
+              "Voluntary action",
+              "Reflex action"
+            ],
+            "rows": [
+              [
+                "Controlled by",
+                "Brain, with conscious thought",
+                "Usually the spinal cord, without thinking"
+              ],
+              [
+                "Speed",
+                "Slower",
+                "Very fast"
+              ],
+              [
+                "Can you choose?",
+                "Yes",
+                "No, it is automatic"
+              ],
+              [
+                "Examples",
+                "Writing, talking, picking up a pen",
+                "Pulling hand from a hot pan, blinking, sneezing"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Homeostasis: keeping conditions steady",
+          "body": [
+            "Homeostasis is the way living things keep their internal conditions, such as body temperature and water content, fairly constant even when the surroundings change. Human body temperature stays at about 37 °C.",
+            "On a very hot day, your body loses heat by sweating more (the sweat evaporates and takes heat from the skin) and by widening the blood vessels near the skin, so more blood flows close to the surface and loses heat. That is why your face looks red after running. On a cold day, the opposite happens: you sweat less, the blood vessels near the skin narrow, you shiver to produce heat, and your hairs stand up."
+          ],
+          "table": {
+            "caption": "Controlling body temperature",
+            "headers": [
+              "Response",
+              "Hot day",
+              "Cold day"
+            ],
+            "rows": [
+              [
+                "Sweat",
+                "More sweat produced",
+                "Less sweat produced"
+              ],
+              [
+                "Blood vessels near the skin",
+                "Widen; more heat lost",
+                "Narrow; less heat lost"
+              ],
+              [
+                "Muscles",
+                "No shivering",
+                "Shivering produces heat"
+              ],
+              [
+                "Skin hairs",
+                "Lie flat",
+                "Stand up to trap a layer of air"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Water balance and responses in plants",
+          "body": [
+            "Your body also controls its water content. If you drink little water or sweat a lot, your kidneys produce a small amount of concentrated urine to save water, and you feel thirsty. If you drink a lot, you produce more, diluted urine.",
+            "Plants respond to stimuli too, though more slowly. Shoots grow towards light and roots grow downwards with gravity and towards water. To prevent too much water loss on a hot, dry day, guard cells close the stomata on the leaves, reducing transpiration."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Ordering the pathway",
+          "problem": "Put these in the correct order: effector, stimulus, response, nervous system, receptor.",
+          "steps": [
+            "Something changes first: stimulus.",
+            "It is detected by a receptor, which sends impulses to the nervous system.",
+            "The nervous system sends impulses to an effector, which produces the response."
+          ],
+          "answer": "Stimulus → receptor → nervous system → effector → response."
+        },
+        {
+          "title": "Reflex or voluntary?",
+          "problem": "Classify: (a) quickly pulling your hand away from a hot pan, (b) choosing a drink at the canteen, (c) blinking when dust flies at your eye.",
+          "steps": [
+            "(a) happens automatically and very fast to prevent burns: reflex.",
+            "(b) needs thought and decision: voluntary.",
+            "(c) is automatic and protects the eye: reflex."
+          ],
+          "answer": "(a) reflex, (b) voluntary, (c) reflex."
+        },
+        {
+          "title": "Cooling down on a hot day",
+          "problem": "After a football match on a hot afternoon, Arif's face is red and wet. Explain how these two responses help lower his body temperature.",
+          "steps": [
+            "Wet face: sweat glands release more sweat; as it evaporates it takes heat away from the skin.",
+            "Red face: blood vessels near the skin widen, so more warm blood flows near the surface and heat is lost to the air."
+          ],
+          "answer": "Sweating more and widening of blood vessels near the skin both help the body lose heat."
+        },
+        {
+          "title": "Identifying the parts of a response",
+          "problem": "A cat sees a mouse and runs after it. Identify the stimulus, receptor, effector and response.",
+          "steps": [
+            "Stimulus: the sight of the mouse (light from the mouse).",
+            "Receptor: the cat's eyes.",
+            "Effector: the cat's leg muscles. Response: running after the mouse."
+          ],
+          "answer": "Stimulus: mouse seen; receptor: eyes; effector: leg muscles; response: chasing the mouse."
+        }
+      ],
+      "terms": [
+        [
+          "stimulus",
+          "a change that an organism can detect",
+          "刺激"
+        ],
+        [
+          "receptor",
+          "a cell or organ that detects a stimulus",
+          "感受器"
+        ],
+        [
+          "effector",
+          "a muscle or gland producing a response",
+          "效应器"
+        ],
+        [
+          "reflex",
+          "a rapid automatic response",
+          "反射"
+        ],
+        [
+          "homeostasis",
+          "keeping internal conditions such as temperature fairly constant",
+          "体内平衡"
+        ],
+        [
+          "nerve impulse",
+          "an electrical message carried along nerves",
+          "神经冲动"
+        ]
+      ],
+      "mistakes": [
+        "Putting the effector before the nervous system. The coordinator must decide before an effector acts.",
+        "Saying the brain controls simple reflexes like pulling away from heat. The spinal cord sends the response; the brain feels the pain afterwards.",
+        "Saying blood vessels 'move closer to the skin' when we are hot. They widen (dilate); they do not move.",
+        "Thinking we sweat to get rid of water when hot. The main purpose is cooling, as sweat evaporation removes heat.",
+        "Forgetting that glands, not only muscles, can be effectors."
+      ],
+      "summary": [
+        "A stimulus is a detectable change; a response is the action that follows.",
+        "Pathway: stimulus → receptor → nervous system → effector → response.",
+        "Reflex actions are fast, automatic and protective; voluntary actions involve conscious thought.",
+        "Homeostasis keeps body temperature near 37 °C and water content steady.",
+        "When hot, we sweat more and widen blood vessels near the skin; when cold, we shiver and narrow them."
+      ]
+    },
+    {
+      "lessonId": "j1-science-en-reproduction",
+      "addedOn": "2026-12-12",
+      "hook": "A durian seed, a new Amoeba and a human baby all come from living things reproducing. In this lesson you will compare sexual and asexual reproduction, learn the parts of the human and flower reproductive systems, and see how a flower becomes a fruit with seeds.",
+      "sections": [
+        {
+          "heading": "Why living things reproduce",
+          "body": [
+            "Reproduction is the process by which living things produce new individuals of the same kind. It makes sure a species continues, and it passes genetic information (instructions stored in the nucleus) from parents to offspring.",
+            "There are two kinds of reproduction. Sexual reproduction involves two parents and the joining of male and female gametes (sex cells). Asexual reproduction involves only one parent and no gametes."
+          ],
+          "table": {
+            "headers": [
+              "Feature",
+              "Sexual reproduction",
+              "Asexual reproduction"
+            ],
+            "rows": [
+              [
+                "Number of parents",
+                "Two (usually)",
+                "One"
+              ],
+              [
+                "Gametes involved?",
+                "Yes: male and female gametes fuse",
+                "No"
+              ],
+              [
+                "Offspring",
+                "Show variation; not identical to parents",
+                "Identical to the parent"
+              ],
+              [
+                "Speed",
+                "Slower",
+                "Faster; many offspring quickly"
+              ],
+              [
+                "Examples",
+                "Humans, cats, flowering plants",
+                "Amoeba, yeast, Hydra, potato, Bryophyllum"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Types of asexual reproduction",
+          "body": [
+            "Asexual reproduction is common in simple organisms and many plants. Because there is only one parent, the offspring are copies of it."
+          ],
+          "table": {
+            "headers": [
+              "Method",
+              "What happens",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Binary fission",
+                "One cell divides into two identical cells",
+                "Amoeba, Paramecium, bacteria"
+              ],
+              [
+                "Budding",
+                "A small outgrowth (bud) grows and breaks off",
+                "Yeast, Hydra"
+              ],
+              [
+                "Spore formation",
+                "Tiny spores are released and grow into new organisms",
+                "Mucor (bread mould), ferns, mushrooms"
+              ],
+              [
+                "Vegetative reproduction",
+                "A new plant grows from a stem, leaf or root",
+                "Potato tuber, ginger rhizome, onion bulb, Bryophyllum leaf"
+              ],
+              [
+                "Regeneration",
+                "A piece of the body grows into a whole new organism",
+                "Planaria, starfish"
+              ]
+            ]
+          },
+          "note": "An Amoeba splitting into two by binary fission is asexual reproduction: one parent, no gametes."
+        },
+        {
+          "heading": "The human reproductive system",
+          "body": [
+            "In humans, reproduction is sexual. The male gamete is the sperm and the female gamete is the ovum (egg cell). Each gamete carries half the usual amount of genetic material, so when they fuse the new cell has a full set.",
+            "In the male, sperm are produced in the testes (singular: testis), which also make the male hormone testosterone. Sperm travel along the sperm ducts and leave the body through the urethra in the penis. In the female, ova are produced in the ovaries. An ovum travels along the Fallopian tube (oviduct), where fertilisation can take place. The fertilised egg moves to the uterus, where the baby develops for about nine months.",
+            "From puberty, a female's body goes through a menstrual cycle that lasts about 28 days. Around the middle of the cycle an ovum is released (ovulation). If it is not fertilised, the thickened lining of the uterus breaks down and leaves the body; this is menstruation."
+          ],
+          "table": {
+            "headers": [
+              "Male organ",
+              "Function",
+              "Female organ",
+              "Function"
+            ],
+            "rows": [
+              [
+                "Testis",
+                "Produces sperm and testosterone",
+                "Ovary",
+                "Produces ova and female hormones"
+              ],
+              [
+                "Sperm duct",
+                "Carries sperm towards the urethra",
+                "Fallopian tube",
+                "Carries the ovum; site of fertilisation"
+              ],
+              [
+                "Urethra",
+                "Carries sperm (and urine) out of the body",
+                "Uterus",
+                "Where the embryo implants and the foetus develops"
+              ],
+              [
+                "Scrotum",
+                "Bag of skin that holds the testes",
+                "Cervix and vagina",
+                "Ring of muscle at the uterus opening; passage to the outside"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Sexual reproduction in flowering plants",
+          "body": [
+            "The flower is the reproductive organ of a flowering plant. The male part is the stamen, made of an anther (which produces pollen grains containing the male gamete) and a filament. The female part is the pistil (carpel), made of the stigma, style and ovary. Inside the ovary are ovules, each containing a female gamete.",
+            "Pollination is the transfer of pollen from an anther to a stigma, by insects, birds, wind or water. Self-pollination happens within one flower or plant; cross-pollination happens between two plants of the same kind. Pollination is not yet fertilisation. After pollination, a pollen tube grows down the style into the ovule, and fertilisation happens when the male nucleus fuses with the female nucleus.",
+            "After fertilisation, the flower changes: the petals and stamens wither, the fertilised ovule develops into a seed, and the ovary develops into a fruit that protects the seeds."
+          ],
+          "table": {
+            "caption": "What each part becomes after fertilisation",
+            "headers": [
+              "Before",
+              "After"
+            ],
+            "rows": [
+              [
+                "Ovule",
+                "Seed"
+              ],
+              [
+                "Ovary",
+                "Fruit"
+              ],
+              [
+                "Zygote (fertilised egg)",
+                "Embryo inside the seed"
+              ],
+              [
+                "Petals, stamens, stigma, style",
+                "Usually wither and fall off"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Seed germination",
+          "body": [
+            "A seed contains an embryo plant and stored food. Germination is when the embryo starts to grow into a seedling. Most seeds need water, oxygen and a suitable temperature to germinate. Light is not needed for most seeds to germinate, although the seedling needs light afterwards to make food by photosynthesis."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sexual or asexual?",
+          "problem": "Which is asexual reproduction: (a) a hibiscus flower being pollinated by a bee, (b) an Amoeba splitting into two by binary fission, (c) a sperm fertilising an ovum?",
+          "steps": [
+            "(a) involves pollen and ovules, which carry gametes: sexual.",
+            "(c) involves fusion of male and female gametes: sexual.",
+            "(b) has one parent and no gametes: asexual."
+          ],
+          "answer": "(b) an Amoeba splitting into two by binary fission."
+        },
+        {
+          "title": "From flower to fruit",
+          "problem": "A rambutan flower is pollinated and fertilised. What do the ovule and the ovary develop into?",
+          "steps": [
+            "The fertilised ovule contains the embryo and becomes the seed.",
+            "The ovary wall grows around the seed and becomes the fruit."
+          ],
+          "answer": "The ovule becomes a seed; the ovary becomes the fruit."
+        },
+        {
+          "title": "Matching organs to functions",
+          "problem": "Where are sperm produced, and where does fertilisation usually happen in humans?",
+          "steps": [
+            "Sperm are made in the testes (each one is a testis).",
+            "The ovum meets the sperm in the Fallopian tube, so fertilisation happens there."
+          ],
+          "answer": "Sperm are produced in the testis; fertilisation happens in the Fallopian tube."
+        },
+        {
+          "title": "Planning a germination test",
+          "problem": "Jia Hui sets up three test tubes of green bean seeds: A with damp cotton wool, B with dry cotton wool, C with damp cotton wool kept in the fridge. Only A germinates. What does this show?",
+          "steps": [
+            "A and B differ only in water: B did not germinate, so water is needed.",
+            "A and C differ only in temperature: C did not germinate, so a suitable temperature is needed."
+          ],
+          "answer": "Seeds need water and a suitable temperature to germinate."
+        }
+      ],
+      "terms": [
+        [
+          "gamete",
+          "a reproductive cell with half the usual amount of genetic material",
+          "配子"
+        ],
+        [
+          "fertilisation",
+          "fusion of the nuclei of male and female gametes",
+          "受精"
+        ],
+        [
+          "pollination",
+          "transfer of pollen from an anther to a stigma",
+          "传粉"
+        ],
+        [
+          "binary fission",
+          "one cell dividing into two identical cells",
+          "二分裂"
+        ],
+        [
+          "ovule",
+          "the structure in the ovary that becomes a seed",
+          "胚珠"
+        ],
+        [
+          "testis",
+          "the male organ that produces sperm",
+          "睾丸"
+        ],
+        [
+          "germination",
+          "the growth of a seed into a seedling",
+          "发芽"
+        ]
+      ],
+      "mistakes": [
+        "Thinking pollination and fertilisation are the same. Pollination moves pollen; fertilisation is the later fusion of nuclei.",
+        "Saying the ovary becomes the seed. The ovule becomes the seed; the ovary becomes the fruit.",
+        "Saying sperm are produced in the sperm duct or urethra. They are produced in the testes; the ducts only carry them.",
+        "Thinking seeds need light to germinate. Most need water, oxygen and a suitable temperature.",
+        "Thinking offspring of asexual reproduction look different from the parent. They are identical copies."
+      ],
+      "summary": [
+        "Sexual reproduction joins male and female gametes; asexual reproduction uses one parent and no gametes.",
+        "Asexual methods include binary fission (Amoeba), budding (yeast), spores (Mucor) and vegetative reproduction (potato).",
+        "Sperm are made in the testes and ova in the ovaries; fertilisation happens in the Fallopian tube.",
+        "In flowers, pollination comes first, then fertilisation; the ovule becomes a seed and the ovary becomes a fruit.",
+        "Seeds need water, oxygen and a suitable temperature to germinate."
+      ]
+    },
+    {
+      "lessonId": "j1-science-en-periodic-table",
+      "addedOn": "2026-12-12",
+      "hook": "Malaysia was once one of the world's biggest producers of tin, an element with the symbol Sn. In this lesson you will learn what an element is, how the Periodic Table is organised, how to tell metals from non-metals, and how elements, compounds and mixtures differ.",
+      "sections": [
+        {
+          "heading": "Elements and atoms",
+          "body": [
+            "All matter is made of atoms. An element is a substance made of only one type of atom, and it cannot be broken down into simpler substances by chemical methods. Oxygen, iron, gold and carbon are elements. Water is not, because it contains hydrogen and oxygen.",
+            "Each element has a symbol of one or two letters. The first letter is always a capital and the second is small. Some symbols come from the element's Latin name, which is why iron is Fe (ferrum) and sodium is Na (natrium)."
+          ],
+          "table": {
+            "caption": "Some common elements",
+            "headers": [
+              "Element",
+              "Symbol",
+              "Metal or non-metal?"
+            ],
+            "rows": [
+              [
+                "Hydrogen",
+                "H",
+                "Non-metal"
+              ],
+              [
+                "Carbon",
+                "C",
+                "Non-metal"
+              ],
+              [
+                "Oxygen",
+                "O",
+                "Non-metal"
+              ],
+              [
+                "Sulphur",
+                "S",
+                "Non-metal"
+              ],
+              [
+                "Sodium",
+                "Na",
+                "Metal"
+              ],
+              [
+                "Aluminium",
+                "Al",
+                "Metal"
+              ],
+              [
+                "Iron",
+                "Fe",
+                "Metal"
+              ],
+              [
+                "Copper",
+                "Cu",
+                "Metal"
+              ],
+              [
+                "Tin",
+                "Sn",
+                "Metal"
+              ],
+              [
+                "Gold",
+                "Au",
+                "Metal"
+              ],
+              [
+                "Mercury",
+                "Hg",
+                "Metal (liquid at room temperature)"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "How the Periodic Table is organised",
+          "body": [
+            "The Periodic Table arranges all the known elements (118 of them) in order of increasing proton number, the number of protons in one atom. Hydrogen, with proton number 1, comes first.",
+            "The vertical columns are called groups, and there are 18 of them. Elements in the same group have similar chemical properties. For example, Group 18 contains the noble gases such as helium, neon and argon, which are very unreactive. The horizontal rows are called periods, and there are 7 of them.",
+            "Metals are on the left and in the middle of the table, and non-metals are on the right. Hydrogen is a non-metal even though it sits at the top left. Along the zig-zag line between them are metalloids, such as silicon, which have some properties of both."
+          ],
+          "note": "Groups go DOWN (vertical columns); periods go ACROSS (horizontal rows)."
+        },
+        {
+          "heading": "Metals and non-metals",
+          "body": [
+            "Metals and non-metals have different physical properties, so you can usually tell them apart by testing them.",
+            "There are some exceptions. Mercury is a metal but it is a liquid at room temperature, which is why it was once used in thermometers. Graphite, a form of carbon, is a non-metal but it conducts electricity, so it is used in electrodes. Bromine is a non-metal that is liquid at room temperature."
+          ],
+          "table": {
+            "headers": [
+              "Property",
+              "Metals",
+              "Non-metals"
+            ],
+            "rows": [
+              [
+                "Surface",
+                "Shiny",
+                "Dull"
+              ],
+              [
+                "Malleable (can be hammered into sheets)",
+                "Yes",
+                "No; brittle when solid"
+              ],
+              [
+                "Ductile (can be drawn into wires)",
+                "Yes",
+                "No"
+              ],
+              [
+                "Conduct heat",
+                "Good conductors",
+                "Poor conductors (insulators)"
+              ],
+              [
+                "Conduct electricity",
+                "Good conductors",
+                "Poor conductors (except graphite)"
+              ],
+              [
+                "State at room temperature",
+                "Solid (except mercury)",
+                "Solid, liquid (bromine) or gas"
+              ],
+              [
+                "Examples",
+                "Iron, copper, aluminium, tin",
+                "Sulphur, carbon, oxygen, chlorine"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Elements, compounds and mixtures",
+          "body": [
+            "A compound is a substance made of two or more elements chemically combined, such as water (H₂O), carbon dioxide (CO₂) and sodium chloride (table salt). A compound has properties different from the elements in it, and it can only be separated into its elements by chemical methods. Sodium is a reactive metal and chlorine is a poisonous gas, yet together they form the salt we put on food.",
+            "A mixture contains two or more substances that are physically combined, not chemically joined. Each substance keeps its own properties, the amounts can vary, and a mixture can be separated by physical methods."
+          ],
+          "table": {
+            "caption": "Separating mixtures",
+            "headers": [
+              "Method",
+              "Separates",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Filtration",
+                "An insoluble solid from a liquid",
+                "Sand from water"
+              ],
+              [
+                "Evaporation",
+                "A dissolved solid from its solvent",
+                "Salt from sea water"
+              ],
+              [
+                "Distillation",
+                "A liquid from a solution",
+                "Pure water from salty water"
+              ],
+              [
+                "Magnet",
+                "Magnetic metals from other substances",
+                "Iron filings from sulphur powder"
+              ],
+              [
+                "Paper chromatography",
+                "Different dyes in a mixture",
+                "Colours in black ink"
+              ]
+            ]
+          }
+        }
+      ],
+      "examples": [
+        {
+          "title": "Predicting properties of a non-metal",
+          "problem": "Sulphur is a non-metal. Which set of properties would you expect it to have?",
+          "steps": [
+            "Non-metals are usually dull, not shiny.",
+            "Solid non-metals are brittle: they break or crumble instead of bending.",
+            "Non-metals are poor conductors of heat and electricity."
+          ],
+          "answer": "Dull surface, brittle, poor conductor of heat and electricity."
+        },
+        {
+          "title": "Element, compound or mixture?",
+          "problem": "Classify: oxygen, water, air, sodium chloride, sea water.",
+          "steps": [
+            "Oxygen contains only one type of atom: element.",
+            "Water (H₂O) and sodium chloride are elements chemically combined: compounds.",
+            "Air (nitrogen, oxygen and other gases) and sea water (water with dissolved salts) are physically mixed: mixtures."
+          ],
+          "answer": "Element: oxygen. Compounds: water, sodium chloride. Mixtures: air, sea water."
+        },
+        {
+          "title": "Choosing a metal for a job",
+          "problem": "Explain why copper is used for electrical wires.",
+          "steps": [
+            "Copper is a metal, so it is a good conductor of electricity.",
+            "It is ductile, so it can be drawn into thin wires."
+          ],
+          "answer": "Copper conducts electricity well and is ductile."
+        },
+        {
+          "title": "Mixture versus compound",
+          "problem": "Iron filings and sulphur powder are mixed. A magnet pulls out the iron. When the same mixture is heated strongly, it forms iron sulphide, and the magnet no longer pulls anything out. Explain.",
+          "steps": [
+            "Before heating, iron and sulphur are only physically mixed, so the iron keeps its magnetic property and a magnet can separate it.",
+            "Heating makes iron and sulphur chemically combine into a new compound, iron sulphide.",
+            "The compound has new properties, so it is not attracted like iron, and it cannot be separated by a magnet."
+          ],
+          "answer": "The first is a mixture (separable by a magnet); after heating it becomes a compound with different properties."
+        }
+      ],
+      "terms": [
+        [
+          "element",
+          "a substance made of only one type of atom",
+          "元素"
+        ],
+        [
+          "compound",
+          "two or more elements chemically combined",
+          "化合物"
+        ],
+        [
+          "mixture",
+          "two or more substances physically combined",
+          "混合物"
+        ],
+        [
+          "group",
+          "a vertical column of elements with similar chemical properties",
+          "族"
+        ],
+        [
+          "period",
+          "a horizontal row of elements in the Periodic Table",
+          "周期"
+        ],
+        [
+          "malleable",
+          "able to be hammered into thin sheets without breaking",
+          "有延展性的"
+        ],
+        [
+          "ductile",
+          "able to be drawn into thin wires",
+          "可拉成丝的"
+        ],
+        [
+          "proton number",
+          "the number of protons in one atom of an element",
+          "质子数"
+        ]
+      ],
+      "mistakes": [
+        "Mixing up groups and periods. Groups are vertical columns; periods are horizontal rows.",
+        "Thinking water or salt is an element. They are compounds of two elements.",
+        "Writing symbols wrongly, such as CU or co. The second letter is always small: Cu, Co.",
+        "Calling hydrogen a metal because it is on the left. It is a non-metal.",
+        "Thinking all metals are solid and no non-metals conduct electricity. Mercury and graphite are the exceptions."
+      ],
+      "summary": [
+        "An element contains only one type of atom and has a symbol such as O, Fe or Na.",
+        "The Periodic Table lists elements in order of proton number, in 18 groups (columns) and 7 periods (rows).",
+        "Metals are shiny, malleable, ductile and good conductors; non-metals are dull, brittle and poor conductors.",
+        "Compounds are chemically combined and need chemical methods to separate.",
+        "Mixtures are physically combined and can be separated by filtration, evaporation, distillation or a magnet."
+      ]
+    },
+    {
+      "lessonId": "j1-science-en-air",
+      "addedOn": "2026-12-12",
+      "hook": "Every breath you take is a mixture of gases, and during haze season you can see what happens when that air gets dirty. In this lesson you will learn what air is made of, what fire needs to burn, and how air pollution affects our health and how we can reduce it.",
+      "sections": [
+        {
+          "heading": "What is air made of?",
+          "body": [
+            "Air is a mixture of gases, not a single substance. The gases are not chemically joined, so their amounts can vary slightly from place to place.",
+            "By volume, dry air is about 78% nitrogen and 21% oxygen. Nearly 1% is argon and other noble gases, and only about 0.04% is carbon dioxide. Air also contains water vapour (more on a humid day in Malaysia), dust and microorganisms."
+          ],
+          "table": {
+            "caption": "Approximate composition of dry air by volume",
+            "headers": [
+              "Gas",
+              "Percentage",
+              "Notes"
+            ],
+            "rows": [
+              [
+                "Nitrogen",
+                "About 78%",
+                "The largest part of air; quite unreactive"
+              ],
+              [
+                "Oxygen",
+                "About 21%",
+                "Needed for respiration and combustion"
+              ],
+              [
+                "Argon and other noble gases",
+                "About 0.9%",
+                "Very unreactive"
+              ],
+              [
+                "Carbon dioxide",
+                "About 0.04%",
+                "Used in photosynthesis; turns limewater cloudy"
+              ],
+              [
+                "Water vapour",
+                "Varies",
+                "Not included in 'dry air'"
+              ]
+            ]
+          },
+          "note": "Simple tests: oxygen relights a glowing wooden splint; carbon dioxide turns limewater cloudy (milky)."
+        },
+        {
+          "heading": "Keeping the gases in balance",
+          "body": [
+            "Living things constantly use and release gases. Respiration in cells uses oxygen to break down glucose, releasing energy, carbon dioxide and water. Combustion also uses oxygen and releases carbon dioxide. Photosynthesis in green plants does the opposite: it uses carbon dioxide and releases oxygen.",
+            "These processes together form the oxygen cycle and the carbon cycle, which help keep the amounts of oxygen and carbon dioxide in air fairly constant. Cutting down forests and burning large amounts of fuel upset this balance and add more carbon dioxide to the air."
+          ]
+        },
+        {
+          "heading": "Combustion and the fire triangle",
+          "body": [
+            "Combustion (burning) is a reaction in which a substance reacts with oxygen and releases heat and light. A fire needs three things, shown as the fire triangle: fuel, oxygen and heat. If any one of them is removed, the fire goes out.",
+            "When carbon-based fuels such as petrol, wood or candle wax burn completely in plenty of oxygen, they produce carbon dioxide and water. If there is not enough oxygen, combustion is incomplete, producing soot (carbon) and poisonous carbon monoxide. This is why stoves and generators must never be used in closed rooms."
+          ],
+          "table": {
+            "caption": "Putting out fires by breaking the fire triangle",
+            "headers": [
+              "Method",
+              "Part removed",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Covering with a fire blanket or a lid",
+                "Oxygen",
+                "Small pan fire in the kitchen"
+              ],
+              [
+                "Carbon dioxide or foam extinguisher",
+                "Oxygen",
+                "Fires involving oil or electrical equipment"
+              ],
+              [
+                "Spraying water",
+                "Heat",
+                "Burning wood or paper (never for oil or electrical fires)"
+              ],
+              [
+                "Turning off the gas or clearing a firebreak",
+                "Fuel",
+                "Gas stove fire; forest fire"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Air pollution",
+          "body": [
+            "Air pollution happens when harmful substances, called pollutants, are added to the air. Many come from burning fuels in vehicles, factories and power stations, and from open burning of rubbish or land.",
+            "In Malaysia, air quality is reported using the Air Pollutant Index (API). A reading of 0 to 50 is good, 51 to 100 is moderate, 101 to 200 is unhealthy, 201 to 300 is very unhealthy, and above 300 is hazardous. During haze, schools may limit outdoor activities."
+          ],
+          "table": {
+            "headers": [
+              "Pollutant",
+              "Main source",
+              "Effect"
+            ],
+            "rows": [
+              [
+                "Smoke and haze particles",
+                "Open burning, forest fires, factories",
+                "Breathing problems, asthma, poor visibility"
+              ],
+              [
+                "Carbon monoxide",
+                "Vehicle exhaust, incomplete combustion",
+                "Combines with haemoglobin, reducing the oxygen the blood can carry"
+              ],
+              [
+                "Sulphur dioxide",
+                "Burning coal and oil in factories and power stations",
+                "Causes acid rain, irritates lungs"
+              ],
+              [
+                "Nitrogen oxides",
+                "Vehicle engines",
+                "Cause acid rain and smog"
+              ],
+              [
+                "CFCs",
+                "Old refrigerators, air-conditioners and aerosol sprays",
+                "Damage the ozone layer"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Keeping air clean",
+          "body": [
+            "Everyone can help reduce air pollution. Governments make laws, factories fit filters to their chimneys, and families can make better daily choices."
+          ],
+          "bullets": [
+            "Use public transport such as the MRT and LRT, cycle, walk or carpool.",
+            "Stop open burning of rubbish and leaves.",
+            "Fit filters and scrubbers to factory chimneys.",
+            "Service vehicles regularly so fuel burns completely.",
+            "Plant trees, which absorb carbon dioxide and trap dust.",
+            "Use CFC-free products and save electricity."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Largest gas in air",
+          "problem": "Which gas makes up the largest percentage of air by volume?",
+          "steps": [
+            "Nitrogen is about 78%, oxygen about 21%, argon about 0.9%, carbon dioxide about 0.04%.",
+            "The largest value is 78%."
+          ],
+          "answer": "Nitrogen."
+        },
+        {
+          "title": "Measuring oxygen in air",
+          "problem": "100 cm³ of air is passed many times over heated copper, which removes the oxygen. The volume left is 79 cm³. What percentage of the air was oxygen?",
+          "steps": [
+            "Volume of oxygen removed = 100 − 79 = 21 cm³.",
+            "Percentage = 21 ÷ 100 × 100% = 21%."
+          ],
+          "answer": "About 21% of the air was oxygen."
+        },
+        {
+          "title": "Using the fire triangle",
+          "problem": "A cook puts out a small pan fire by covering the pan with a fire blanket. Which part of the fire triangle is removed?",
+          "steps": [
+            "The blanket does not cool the pan much, and the oil (fuel) is still there.",
+            "It stops fresh air reaching the flames."
+          ],
+          "answer": "Oxygen."
+        },
+        {
+          "title": "Candle and jars",
+          "problem": "In a class experiment, identical lit candles were covered with jars of 250 cm³, 500 cm³ and 1000 cm³. They went out after about 12 s, 24 s and 48 s. Explain the pattern.",
+          "steps": [
+            "Each time the volume of the jar doubles, the time doubles: 12 × 2 = 24 and 24 × 2 = 48.",
+            "A bigger jar contains more air, so it contains more oxygen.",
+            "The candle burns until most of the oxygen in the jar is used up, so it lasts longer in a bigger jar."
+          ],
+          "answer": "The bigger the jar, the more oxygen it holds, so the longer the candle burns."
+        },
+        {
+          "title": "Reading the API",
+          "problem": "One morning during haze, the API in Shah Alam is 152. What is the air quality status, and what should students do?",
+          "steps": [
+            "152 lies between 101 and 200.",
+            "That band is 'unhealthy'."
+          ],
+          "answer": "Unhealthy; students should limit outdoor activities and follow school advice."
+        }
+      ],
+      "terms": [
+        [
+          "combustion",
+          "a reaction in which a substance burns in oxygen, releasing heat and light",
+          "燃烧"
+        ],
+        [
+          "respiration",
+          "a process in cells that uses oxygen to release energy from food",
+          "呼吸作用"
+        ],
+        [
+          "fire triangle",
+          "fuel, oxygen and heat, which are all needed for burning",
+          "燃烧三要素"
+        ],
+        [
+          "pollutant",
+          "a harmful substance added to the air, water or land",
+          "污染物"
+        ],
+        [
+          "carbon monoxide",
+          "a poisonous gas from incomplete combustion that reduces the blood's ability to carry oxygen",
+          "一氧化碳"
+        ],
+        [
+          "acid rain",
+          "rain made acidic by sulphur dioxide and nitrogen oxides",
+          "酸雨"
+        ]
+      ],
+      "mistakes": [
+        "Saying oxygen is the main gas in air. Nitrogen is about 78%; oxygen is about 21%.",
+        "Thinking air is a compound. It is a mixture, so its gases are not chemically joined.",
+        "Using water on an oil or electrical fire. Water spreads burning oil and conducts electricity; remove oxygen instead.",
+        "Mixing up carbon monoxide and carbon dioxide. Carbon monoxide is the poisonous gas that combines with haemoglobin.",
+        "Thinking a candle goes out under a jar because the jar is hot. It goes out because much of the oxygen is used up."
+      ],
+      "summary": [
+        "Air is a mixture: about 78% nitrogen, 21% oxygen, 0.9% noble gases and 0.04% carbon dioxide.",
+        "Respiration and combustion use oxygen; photosynthesis releases oxygen and keeps the gases balanced.",
+        "Combustion needs fuel, oxygen and heat; removing any one puts out the fire.",
+        "Pollutants include haze particles, carbon monoxide, sulphur dioxide, nitrogen oxides and CFCs.",
+        "Public transport, no open burning and chimney filters help keep air clean."
+      ]
+    }
+  ]
+}

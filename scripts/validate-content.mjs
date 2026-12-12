@@ -143,6 +143,83 @@ for (const file of files) {
   }
 }
 
+// ---- Detailed lessons (lesson guides), src/content/lessons/<subjectId>.json ----
+// Every Junior One lesson opens on a guide before its questions. See docs/CONTENT_TOPUP.md.
+const guideTotals = { files: 0, guides: 0 };
+const guidedLessons = new Set();
+const lessonsDir = join(contentDir, 'lessons');
+const allLessonIds = new Set([...tsIds.lessons, ...contentLessons.keys()]);
+const lessonSubject = new Map(contentLessons);
+for (const file of readdirSync(join(root, 'src', 'data')).filter((name) => name.endsWith('.ts'))) {
+  const text = readFileSync(join(root, 'src', 'data', file), 'utf8');
+  let current = null;
+  for (const line of text.split('\n')) {
+    const subject = line.match(/^\s{4}id: '([^']+)'/);
+    if (subject) current = subject[1];
+    for (const match of line.matchAll(/topic\(\s*'([^']+)'/g)) if (current) lessonSubject.set(match[1], current);
+  }
+}
+const textList = (value, min, max, minChars = 4) =>
+  Array.isArray(value) && value.length >= min && value.length <= max && value.every((item) => isText(item, minChars));
+for (const file of existsSync(lessonsDir) ? readdirSync(lessonsDir).filter((name) => name.endsWith('.json')).sort() : []) {
+  const where = `lessons/${file}`;
+  const data = readJson(join(lessonsDir, file));
+  if (!data) continue;
+  guideTotals.files += 1;
+  const subjectId = basename(file, '.json');
+  if (data.subjectId !== subjectId) err(where, `subjectId must be "${subjectId}" (the file name)`);
+  if (!Array.isArray(data.guides)) { err(where, '"guides" must be an array'); continue; }
+  const noChinese = NON_CHINESE_SUBJECTS.has(subjectId);
+  for (const [index, guide] of data.guides.entries()) {
+    const at = `${where} guides[${index}] ${guide.lessonId ?? ''}`;
+    if (!allLessonIds.has(guide.lessonId)) err(at, `lessonId "${guide.lessonId}" not found`);
+    else if (lessonSubject.get(guide.lessonId) && lessonSubject.get(guide.lessonId) !== subjectId) err(at, `lessonId belongs to ${lessonSubject.get(guide.lessonId)}`);
+    if (guidedLessons.has(guide.lessonId)) err(at, 'a lesson can only have one guide');
+    guidedLessons.add(guide.lessonId);
+    checkDate(at, guide.addedOn);
+    if (!isText(guide.hook, 12)) err(at, 'hook must be one or two full sentences');
+    const learnerText = [guide.hook];
+    if (!Array.isArray(guide.sections) || guide.sections.length < 3 || guide.sections.length > 7) err(at, 'sections needs 3–7 parts');
+    for (const [sectionIndex, section] of (guide.sections ?? []).entries()) {
+      const sat = `${at} sections[${sectionIndex}]`;
+      if (!isText(section.heading, 2)) err(sat, 'heading is required');
+      if (!textList(section.body, 1, 5, 12)) err(sat, 'body needs 1–5 paragraphs');
+      if (section.bullets !== undefined && !textList(section.bullets, 2, 8, 2)) err(sat, 'bullets needs 2–8 items');
+      if (section.note !== undefined && !isText(section.note, 6)) err(sat, 'note must be text');
+      if (section.table !== undefined) {
+        const table = section.table;
+        const width = table?.headers?.length ?? 0;
+        if (!textList(table?.headers, 2, 5, 1)) err(sat, 'table.headers needs 2–5 cells');
+        if (!Array.isArray(table?.rows) || table.rows.length < 2 || table.rows.length > 12 || !table.rows.every((row) => Array.isArray(row) && row.length === width && row.every((cell) => isText(cell)))) err(sat, `table.rows needs 2–12 rows of ${width} cells`);
+        learnerText.push(...(table?.headers ?? []), ...(table?.rows ?? []).flat(), table?.caption ?? '');
+      }
+      learnerText.push(section.heading, ...(section.body ?? []), ...(section.bullets ?? []), section.note ?? '');
+    }
+    if (!Array.isArray(guide.examples) || guide.examples.length < 2 || guide.examples.length > 5) err(at, 'examples needs 2–5 worked examples');
+    for (const [exampleIndex, example] of (guide.examples ?? []).entries()) {
+      const eat = `${at} examples[${exampleIndex}]`;
+      if (!isText(example.title, 2) || !isText(example.problem, 6) || !isText(example.answer, 1)) err(eat, 'title, problem and answer are required');
+      if (!textList(example.steps, 1, 8, 2)) err(eat, 'steps needs 1–8 steps');
+      learnerText.push(example.title, example.problem, ...(example.steps ?? []), example.answer);
+    }
+    if (!Array.isArray(guide.terms) || guide.terms.length < 3 || !guide.terms.every((term) => Array.isArray(term) && term.length >= 2 && term.length <= 3 && term.every((part) => isText(part)))) err(at, 'terms needs at least 3 [term, meaning, translation?] lists');
+    else learnerText.push(...guide.terms.map(([term, meaning]) => `${term} ${meaning}`));
+    if (!textList(guide.mistakes, 2, 6, 8)) err(at, 'mistakes needs 2–6 common mistakes');
+    if (!textList(guide.summary, 3, 6, 6)) err(at, 'summary needs 3–6 points');
+    learnerText.push(...(guide.mistakes ?? []), ...(guide.summary ?? []));
+    // Translations in terms[2] may be Chinese; everything else follows the subject's language.
+    if (noChinese && CJK.test(learnerText.join(' '))) err(at, 'contains Chinese characters in a non-Chinese subject (only a term translation may)');
+    guideTotals.guides += 1;
+  }
+}
+// Every Junior One lesson must have a guide; a new lesson ships with its guide the same day.
+for (const [lessonId, subjectId] of contentLessons) {
+  if (!guidedLessons.has(lessonId)) err(`junior-one/${subjectId}.json`, `lesson "${lessonId}" has no guide in src/content/lessons/${subjectId}.json`);
+}
+for (const lessonId of tsIds.lessons) {
+  if (lessonSubject.get(lessonId)?.startsWith('j1-') && !guidedLessons.has(lessonId)) err('lessons', `Junior One lesson "${lessonId}" has no guide`);
+}
+
 // ---- Games ----
 const gameTotals = {};
 function evaluateArithmetic(expression) {
@@ -221,5 +298,5 @@ if (errors.length) {
 }
 console.log(
   `Content OK: ${totals.files} subject files, ${totals.modules} modules, ${totals.lessons} lessons, ${totals.questions} questions` +
-    ` (${totals.today} added today), games ${JSON.stringify(gameTotals)}, bridge bank ${bankCount} questions.`,
+    ` (${totals.today} added today), ${guideTotals.guides} lesson guides, games ${JSON.stringify(gameTotals)}, bridge bank ${bankCount} questions.`,
 );

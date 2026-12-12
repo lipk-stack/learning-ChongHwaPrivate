@@ -1,0 +1,1879 @@
+{
+ "subjectId": "j1-english",
+ "guides": [
+  {
+   "lessonId": "j1-en-reading",
+   "addedOn": "2026-12-12",
+   "hook": "Every comprehension paper, notice and news article is built the same way: one big idea, held up by smaller pieces of support. In this lesson you will learn to find the main idea, follow words like “it” and “however”, and point to the evidence in the text.",
+   "sections": [
+    {
+     "heading": "How a paragraph is built",
+     "body": [
+      "Most paragraphs in school texts are about one main idea. The main idea is the central point the writer wants you to understand. It is often (but not always) stated in the first sentence, which we call the topic sentence.",
+      "The other sentences are supporting details. They explain, give reasons, give examples or show results. They make the main idea believable, but they are not the main idea themselves.",
+      "A quick test: ask “Which sentence could the other sentences be used to prove?” That sentence is usually the main idea."
+     ],
+     "table": {
+      "caption": "Roles of sentences in a paragraph",
+      "headers": [
+       "Role",
+       "What it does",
+       "Example"
+      ],
+      "rows": [
+       [
+        "Topic sentence (main idea)",
+        "States the central point",
+        "Our school canteen has become healthier this year."
+       ],
+       [
+        "Reason",
+        "Explains why",
+        "The canteen now sells fruit instead of fried snacks."
+       ],
+       [
+        "Example",
+        "Gives a specific case",
+        "For example, cut papaya costs only RM 1."
+       ],
+       [
+        "Result",
+        "Shows what happened",
+        "As a result, fewer students buy fizzy drinks."
+       ]
+      ]
+     },
+     "note": "The main idea is general; supporting details are specific. If a sentence mentions one small fact, it is probably a detail."
+    },
+    {
+     "heading": "Summarise each paragraph in a few words",
+     "body": [
+      "Good readers label each paragraph in the margin with a short phrase, such as “why bees matter” or “problem with the road”. This turns a long passage into a simple map.",
+      "When a question asks about the whole passage, look at your paragraph labels. When a question asks about one detail, your labels tell you which paragraph to search."
+     ],
+     "bullets": [
+      "Paragraph 1: introduces the topic",
+      "Paragraphs 2–3: develop reasons or events",
+      "Last paragraph: conclusion, result or opinion"
+     ]
+    },
+    {
+     "heading": "Reference words: what does “it” point to?",
+     "body": [
+      "Writers avoid repeating the same noun again and again, so they use reference words such as it, they, he, she, this, these and which. Each one points back to a noun or idea mentioned earlier.",
+      "To find what a reference word means, look backwards for the nearest noun that matches in number (one or many) and makes sense. Then test it: put your answer in place of the reference word and read the sentence again. If it still makes sense, you are right."
+     ],
+     "table": {
+      "caption": "Matching reference words to what they point to",
+      "headers": [
+       "Reference word",
+       "Points to",
+       "Example"
+      ],
+      "rows": [
+       [
+        "it",
+        "one thing or idea",
+        "Mira picked up the violin. It felt heavy. (it = the violin)"
+       ],
+       [
+        "they / them",
+        "more than one person or thing",
+        "The prefects arrived early. They set up the chairs."
+       ],
+       [
+        "he / she",
+        "one person",
+        "Mr Tan smiled because he was proud."
+       ],
+       [
+        "this / that",
+        "an idea or event just mentioned",
+        "The lift broke down. This made everyone late."
+       ],
+       [
+        "which",
+        "the noun or idea before it",
+        "Bees carry pollen, which helps plants make fruit."
+       ]
+      ]
+     },
+     "note": "Swap test: replace the reference word with your answer. “The book was about a brave girl” makes sense, so “It” = the book."
+    },
+    {
+     "heading": "Linking words show how ideas connect",
+     "body": [
+      "Linking words (also called connectors) are signposts. They tell you whether the next idea agrees with, adds to, or goes against the one before it. Knowing them helps you predict what comes next.",
+      "The word “However” is very common in exam questions. It always shows a contrast: the next sentence says something different from, or opposite to, what you expected."
+     ],
+     "table": {
+      "caption": "Common linking words",
+      "headers": [
+       "Purpose",
+       "Linking words"
+      ],
+      "rows": [
+       [
+        "Contrast",
+        "however, but, although, on the other hand"
+       ],
+       [
+        "Addition",
+        "and, also, moreover, in addition"
+       ],
+       [
+        "Cause and result",
+        "because, so, therefore, as a result"
+       ],
+       [
+        "Example",
+        "for example, for instance, such as"
+       ],
+       [
+        "Sequence",
+        "first, then, next, finally"
+       ]
+      ]
+     }
+    },
+    {
+     "heading": "Using evidence in your answers",
+     "body": [
+      "Evidence is the part of the text that proves your answer. When a question says “Give a reason from the text” or “Which phrase shows…”, you must point to words that are really in the passage.",
+      "Keep evidence short and exact. Copy only the words you need, and make sure your answer matches what the question asks: a reason, a feeling, a fact or an opinion."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "title": "Finding what “It” refers to",
+     "problem": "Read: “Tom gave his sister a book because she loves stories. It was about a brave girl.” What does “It” refer to?",
+     "steps": [
+      "“It” refers to one thing, not a person.",
+      "Look back for nouns: Tom, sister, book, stories.",
+      "Tom and his sister are people, so they would be “he” and “she”. “Stories” is plural, so it would be “they”.",
+      "Swap test: “The book was about a brave girl.” This makes sense."
+     ],
+     "answer": "“It” refers to the book."
+    },
+    {
+     "title": "What a linking word shows",
+     "problem": "Read: “Many students cycle to school. However, the road near the market is busy and dangerous.” What does “However” show?",
+     "steps": [
+      "Sentence 1 is positive: students cycle to school.",
+      "Sentence 2 gives a problem: the road is dangerous.",
+      "The second idea goes against the first, and “However” is a contrast word."
+     ],
+     "answer": "“However” shows a contrast."
+    },
+    {
+     "title": "Choosing the main idea",
+     "problem": "Read: “Bees are important to farmers. They carry pollen from flower to flower, which helps plants make fruit. Without bees, many crops would produce much less food.” What is the main idea?",
+     "steps": [
+      "Sentence 2 explains how bees help (a reason).",
+      "Sentence 3 shows what would happen without bees (a result).",
+      "Both sentences support the first sentence, which is general.",
+      "Note also: “They” = bees, and “which” = carrying pollen from flower to flower."
+     ],
+     "answer": "The main idea is: Bees are important to farmers."
+    },
+    {
+     "title": "Giving evidence",
+     "problem": "Read: “Aina practised the speech every night for a week. On the day of the contest, she spoke without looking at her notes.” Which phrase shows that Aina worked hard?",
+     "steps": [
+      "The question asks for proof of hard work.",
+      "Look for an action that takes effort over time.",
+      "“practised the speech every night for a week” shows steady effort."
+     ],
+     "answer": "“practised the speech every night for a week”"
+    }
+   ],
+   "terms": [
+    [
+     "main idea",
+     "the central point a paragraph or text develops",
+     "中心思想"
+    ],
+    [
+     "topic sentence",
+     "the sentence that states the main idea of a paragraph",
+     "主题句"
+    ],
+    [
+     "supporting detail",
+     "a reason, example or fact that backs up the main idea",
+     "支持细节"
+    ],
+    [
+     "reference word",
+     "a word such as it, they or this that points to another noun or idea",
+     "指代词"
+    ],
+    [
+     "linking word",
+     "a word that shows how two ideas connect, such as however or because",
+     "连接词"
+    ],
+    [
+     "evidence",
+     "words from the text that prove an answer",
+     "证据"
+    ]
+   ],
+   "mistakes": [
+    "Choosing a detail as the main idea. Ask whether the sentence is general enough to cover the whole paragraph.",
+    "Matching “it” to the nearest noun without checking. Use the swap test and check number: “it” is one thing, “they” is more than one.",
+    "Reading “However” as if it adds more of the same idea. It always signals a contrast.",
+    "Giving an answer from your own opinion instead of the text. Find the words in the passage that prove it."
+   ],
+   "summary": [
+    "Each paragraph has one main idea, often in the topic sentence, supported by details.",
+    "Label each paragraph with a short phrase to map the text.",
+    "Reference words point back to a noun or idea; check with the swap test.",
+    "Linking words show contrast, addition, cause, example or sequence.",
+    "Support your answers with short, exact evidence from the text."
+   ]
+  },
+  {
+   "lessonId": "j1-en-vocabulary",
+   "addedOn": "2026-12-12",
+   "hook": "Knowing a word means more than knowing its meaning: you also need to know which words it goes with and how it changes form. In this lesson you will build word networks so you can choose the right word in a sentence and guess new words from their parts.",
+   "sections": [
+    {
+     "heading": "Collocations: words that go together",
+     "body": [
+      "A collocation is a pair or group of words that native speakers usually use together. There is often no logical reason; it is simply how English is used. We say “heavy rain”, not “strong rain”, and “make a decision”, not “do a decision”.",
+      "The verbs make and do cause many mistakes. A rough guide: use do for tasks, work and duties; use make for creating or producing something, including plans, choices and sounds. There are exceptions, so the best way is to learn them as fixed partners."
+     ],
+     "table": {
+      "caption": "Common collocations with do and make",
+      "headers": [
+       "do + …",
+       "make + …"
+      ],
+      "rows": [
+       [
+        "do your homework",
+        "make a decision"
+       ],
+       [
+        "do the housework",
+        "make a mistake"
+       ],
+       [
+        "do the dishes",
+        "make a plan"
+       ],
+       [
+        "do exercise",
+        "make friends"
+       ],
+       [
+        "do your best",
+        "make noise"
+       ],
+       [
+        "do someone a favour",
+        "make an effort"
+       ]
+      ]
+     },
+     "note": "Learn word partners, not single words. Write “do homework” in your notebook, not just “homework”."
+    },
+    {
+     "heading": "Prefixes change meaning",
+     "body": [
+      "A prefix is a group of letters added to the front of a word. It changes the meaning but usually not the word class. If you know the prefix, you can often guess a new word.",
+      "For example, the prefix un- means “not”: unhappy means not happy, unkind means not kind, and unfair means not fair."
+     ],
+     "table": {
+      "caption": "Useful prefixes",
+      "headers": [
+       "Prefix",
+       "Meaning",
+       "Examples"
+      ],
+      "rows": [
+       [
+        "un-",
+        "not",
+        "unhappy, unkind, unfair"
+       ],
+       [
+        "dis-",
+        "not, or the opposite of",
+        "dislike, disagree, dishonest"
+       ],
+       [
+        "im- / in-",
+        "not",
+        "impossible, incorrect"
+       ],
+       [
+        "re-",
+        "again",
+        "rewrite, replay, recycle"
+       ],
+       [
+        "pre-",
+        "before",
+        "preview, prepay"
+       ],
+       [
+        "mis-",
+        "wrongly",
+        "misspell, misunderstand"
+       ]
+      ]
+     }
+    },
+    {
+     "heading": "Suffixes and word families",
+     "body": [
+      "A suffix is added to the end of a word. It often changes the word class: a verb can become a noun, or a noun can become an adjective.",
+      "A word family is a group of words built from the same root. For example: decide (verb), decision (noun), decisive (adjective) and decisively (adverb). In a gap-fill question, look at the words around the gap to decide which family member you need."
+     ],
+     "table": {
+      "caption": "Word families",
+      "headers": [
+       "Verb",
+       "Noun",
+       "Adjective",
+       "Adverb"
+      ],
+      "rows": [
+       [
+        "decide",
+        "decision",
+        "decisive",
+        "decisively"
+       ],
+       [
+        "create",
+        "creation",
+        "creative",
+        "creatively"
+       ],
+       [
+        "care",
+        "care",
+        "careful / careless",
+        "carefully"
+       ],
+       [
+        "succeed",
+        "success",
+        "successful",
+        "successfully"
+       ]
+      ]
+     },
+     "bullets": [
+      "-tion / -sion often makes a noun: decide → decision",
+      "-ful means “full of”: careful, helpful",
+      "-less means “without”: careless, homeless",
+      "-ly often makes an adverb: quick → quickly",
+      "-er / -or often means a person: teacher, visitor"
+     ]
+    },
+    {
+     "heading": "Which word class does the gap need?",
+     "body": [
+      "Grammar clues around a gap tell you the word class. After “a”, “an”, “the” or an adjective such as “quick”, you usually need a noun. After a subject such as “she”, you usually need a verb. Before a noun, you usually need an adjective.",
+      "So in “She made a quick ___”, the words “a quick” tell you a noun is needed, and the collocation “make a decision” tells you which noun."
+     ]
+    },
+    {
+     "heading": "Context clues",
+     "body": [
+      "When you meet a new word, read the sentences around it. Writers often give a definition, an example, a synonym or an opposite nearby.",
+      "Example: “The hall was crowded; there was hardly any space to stand.” The second half explains that crowded means full of people."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "title": "make or do?",
+     "problem": "Choose the correct word: Please ___ your homework before dinner. (make / do)",
+     "steps": [
+      "Homework is a task or duty.",
+      "The fixed partner is “do homework”."
+     ],
+     "answer": "do: “Please do your homework before dinner.”"
+    },
+    {
+     "title": "Working out a prefix",
+     "problem": "In “unhappy”, “unkind” and “unfair”, what does the prefix un- mean?",
+     "steps": [
+      "Remove the prefix: happy, kind, fair.",
+      "Compare: an unkind person is a person who is not kind.",
+      "The same pattern works for all three words."
+     ],
+     "answer": "un- means “not”."
+    },
+    {
+     "title": "Choosing the family member",
+     "problem": "Choose the correct word: She made a quick ___ to join the chess club. (decide / decision / decisive)",
+     "steps": [
+      "The gap comes after “a quick”, so a noun is needed.",
+      "decide is a verb and decisive is an adjective.",
+      "decision is the noun, and “make a decision” is a collocation."
+     ],
+     "answer": "decision"
+    },
+    {
+     "title": "Using a suffix",
+     "problem": "Complete: Ravi forgot his water bottle again. He is very ___ . (care)",
+     "steps": [
+      "After “very”, we need an adjective.",
+      "Forgetting things suggests a lack of care.",
+      "-less means “without”, so careless = without care."
+     ],
+     "answer": "careless"
+    }
+   ],
+   "terms": [
+    [
+     "collocation",
+     "words that are commonly used together",
+     "搭配"
+    ],
+    [
+     "word family",
+     "related forms of one root, such as decide, decision and decisive",
+     "词族"
+    ],
+    [
+     "prefix",
+     "letters added to the start of a word to change its meaning",
+     "前缀"
+    ],
+    [
+     "suffix",
+     "letters added to the end of a word, often changing its word class",
+     "后缀"
+    ],
+    [
+     "context clue",
+     "a hint in nearby words that helps you guess a meaning",
+     "上下文线索"
+    ],
+    [
+     "word class",
+     "the type of word, such as noun, verb, adjective or adverb",
+     "词性"
+    ]
+   ],
+   "mistakes": [
+    "Saying “do a decision” or “make homework”. Learn make and do with their partners.",
+    "Putting a verb where a noun is needed. Check the words before the gap: after “a” or “the” you usually need a noun.",
+    "Thinking every word starting with un- or in- has a prefix. “Uncle” and “insect” are not “not + word”.",
+    "Learning only the meaning of a word. Also note its partners and its family forms."
+   ],
+   "summary": [
+    "Collocations are fixed word partners: do homework, make a decision.",
+    "Prefixes change meaning: un- means not, re- means again.",
+    "Suffixes often change word class: decide → decision.",
+    "Grammar clues around a gap show which word class you need.",
+    "Context clues help you guess new words."
+   ]
+  },
+  {
+   "lessonId": "j1-en-speaking",
+   "addedOn": "2026-12-12",
+   "hook": "Whether it is a class presentation, a speaking test or a talk at assembly, listeners remember a speech that has one clear message and an easy path to follow. In this lesson you will learn how to plan a short talk, guide listeners with signposting, and stay calm if you lose your place.",
+   "sections": [
+    {
+     "heading": "One message, three parts",
+     "body": [
+      "Before you plan anything, finish this sentence: “I want my listeners to remember that…”. That is your main message. Everything in the talk should support it.",
+      "A short talk has three parts. The opening catches attention and tells listeners what the talk is about. The body gives two or three key points, each with an example. The close sums up and leaves listeners with something to think about or do."
+     ],
+     "table": {
+      "caption": "Plan for a two-minute talk on saving water",
+      "headers": [
+       "Part",
+       "What to include",
+       "Example"
+      ],
+      "rows": [
+       [
+        "Opening",
+        "A hook and the topic",
+        "Did you know that a dripping tap wastes water all day long? Today I will share three easy ways to save water."
+       ],
+       [
+        "Point 1",
+        "Idea + example",
+        "First, turn off the tap while you brush your teeth."
+       ],
+       [
+        "Point 2",
+        "Idea + example",
+        "Next, take shorter showers."
+       ],
+       [
+        "Point 3",
+        "Idea + example",
+        "Finally, report leaking taps at school."
+       ],
+       [
+        "Close",
+        "Sum up + action",
+        "Small habits save a lot. Start with one today."
+       ]
+      ]
+     }
+    },
+    {
+     "heading": "Strong openings",
+     "body": [
+      "Your first few sentences decide whether people keep listening. Avoid dull starts such as “Um, my topic is water.” Instead, use a hook and then state your topic clearly.",
+      "A good opening does two jobs: it makes the audience curious, and it tells them what to expect."
+     ],
+     "bullets": [
+      "Ask a question: “Have you ever wondered…?”",
+      "Share a surprising fact: “Did you know that…?”",
+      "Tell a very short story: “Last week, our class tap leaked all weekend…”",
+      "Then preview: “Today I will share three ways to…”"
+     ]
+    },
+    {
+     "heading": "Signposting: guiding your listeners",
+     "body": [
+      "Readers can look back at a page, but listeners cannot. Signposting phrases are like road signs. They tell listeners where you are in the talk and what is coming next.",
+      "A signposting phrase is about the talk itself, not about the topic. “Finally, let me sum up my three main points” is signposting. “Water is precious” is content."
+     ],
+     "table": {
+      "caption": "Signposting phrases",
+      "headers": [
+       "Purpose",
+       "Phrases"
+      ],
+      "rows": [
+       [
+        "Introducing",
+        "Today I'm going to talk about… / My talk has three parts."
+       ],
+       [
+        "Ordering points",
+        "First,… / Next,… / My last point is…"
+       ],
+       [
+        "Giving an example",
+        "For example,… / Let me give you an example."
+       ],
+       [
+        "Moving on",
+        "Now let's look at… / That brings me to…"
+       ],
+       [
+        "Concluding",
+        "To sum up,… / Finally, let me sum up my three main points."
+       ]
+      ]
+     }
+    },
+    {
+     "heading": "Delivery: pace, pauses and voice",
+     "body": [
+      "Pace is the speed at which you talk. Nervous speakers often rush. Speak a little slower than in normal conversation, especially for numbers, names and key points.",
+      "Pauses are useful. A short pause after a question gives listeners time to think. A pause before your main point makes it stand out.",
+      "Speak loudly enough for the back row, look at different parts of the audience, and use short notes with key words instead of a full script."
+     ]
+    },
+    {
+     "heading": "If you forget what to say",
+     "body": [
+      "Everyone loses their place sometimes. The audience usually does not notice a short silence, but they do notice panic.",
+      "Pause, breathe, look at your notes to find your next key word, and then continue calmly. Do not apologise again and again or start the whole talk from the beginning."
+     ],
+     "note": "Pause, check your notes, continue calmly. A calm pause looks confident."
+    }
+   ],
+   "examples": [
+    {
+     "title": "Spotting a signposting phrase",
+     "problem": "Which sentence is a signposting phrase? (a) Water is very important. (b) Finally, let me sum up my three main points. (c) My family uses a lot of water.",
+     "steps": [
+      "Signposting tells listeners where they are in the talk.",
+      "(a) and (c) are about the topic, water.",
+      "(b) tells listeners the talk is ending and a summary is coming."
+     ],
+     "answer": "(b) Finally, let me sum up my three main points."
+    },
+    {
+     "title": "Improving an opening",
+     "problem": "Improve this opening for a two-minute talk on saving water: “Um, hello. My topic is water.”",
+     "steps": [
+      "Add a hook: a question or surprising fact.",
+      "State the topic and preview the points.",
+      "Put it together: “Did you know that a dripping tap wastes water all day long? Today I will share three easy ways to save water.”"
+     ],
+     "answer": "“Did you know that a dripping tap wastes water all day long? Today I will share three easy ways to save water.”"
+    },
+    {
+     "title": "Losing your place",
+     "problem": "During your presentation, you forget your next point. What should you do?",
+     "steps": [
+      "Stay calm; a short silence is normal.",
+      "Pause and look at your key-word notes.",
+      "Continue from the next point without restarting."
+     ],
+     "answer": "Pause, check your notes and continue calmly."
+    }
+   ],
+   "terms": [
+    [
+     "signposting",
+     "phrases that guide listeners through a talk",
+     "路标语"
+    ],
+    [
+     "pace",
+     "the speed at which a speaker talks",
+     "语速"
+    ],
+    [
+     "hook",
+     "an opening that catches the audience's attention",
+     "开场吸引句"
+    ],
+    [
+     "main message",
+     "the one idea you want listeners to remember",
+     "核心信息"
+    ],
+    [
+     "pause",
+     "a short, planned stop in speaking",
+     "停顿"
+    ]
+   ],
+   "mistakes": [
+    "Starting with “Um, my topic is…”. Begin with a hook and a clear preview.",
+    "Giving too many points. Two or three points with examples are easier to follow.",
+    "Reading a full script word for word. Use short notes with key words.",
+    "Rushing because you are nervous. Slow down and pause before key points.",
+    "Ending suddenly with “That's all.” Sum up your points and give a final thought."
+   ],
+   "summary": [
+    "Plan one main message with an opening, two or three points, and a close.",
+    "Open with a hook, then say what the talk will cover.",
+    "Signposting phrases show listeners where you are in the talk.",
+    "Control your pace and use pauses on purpose.",
+    "If you forget, pause, check your notes and continue calmly."
+   ]
+  },
+  {
+   "lessonId": "j1-en-listening",
+   "addedOn": "2026-12-12",
+   "hook": "School announcements, listening tests and even voice messages from friends all go by once, quickly. In this lesson you will learn to catch the gist first, then pick out exact details, and take short notes that really help.",
+   "sections": [
+    {
+     "heading": "Gist and detail",
+     "body": [
+      "The gist is the general meaning: what the message is mainly about. Detail is a specific piece of information, such as a time, place, name, number or action.",
+      "A gist question asks “What is this mainly about?” A detail question asks “Where?”, “When?”, “How much?” or “What must students do?”. Listen in two layers: first for the gist, then for the details."
+     ],
+     "table": {
+      "caption": "Gist or detail?",
+      "headers": [
+       "Question",
+       "Type",
+       "What you listen for"
+      ],
+      "rows": [
+       [
+        "What is the announcement mainly about?",
+        "Gist",
+        "The overall situation or change"
+       ],
+       [
+        "Where should students go?",
+        "Detail",
+        "A place, such as Room 12"
+       ],
+       [
+        "When is the trip now?",
+        "Detail",
+        "A day, date or time"
+       ],
+       [
+        "What is the speaker's purpose?",
+        "Gist",
+        "To inform, remind, invite or warn"
+       ]
+      ]
+     }
+    },
+    {
+     "heading": "Before you listen: predict",
+     "body": [
+      "Read the questions before the recording starts. They tell you what to listen for. Underline key words such as where, when and how many.",
+      "Think about the situation and predict likely words. An announcement about a school trip will probably mention a day, a time, a place, a form and things to bring. A weather report will mention rain, temperature and places."
+     ],
+     "bullets": [
+      "Who is speaking, and to whom?",
+      "Where is this happening?",
+      "When: what day, date or time?",
+      "What action is required?"
+     ]
+    },
+    {
+     "heading": "Watch out for changes and distractors",
+     "body": [
+      "Speakers often mention more than one day, place or number. Only one is the answer. Words like moved, changed, instead, not… but and actually warn you that the information is changing.",
+      "In “The trip has been moved from Friday to next Monday”, both days are mentioned, but the trip is now on Monday. Friday is the old information."
+     ],
+     "note": "When you hear “from … to …”, the answer is usually the second one: the new information."
+    },
+    {
+     "heading": "Taking short notes",
+     "body": [
+      "You cannot write every word, and trying to do so makes you miss the next part. Write only key words, numbers and names. Use abbreviations and symbols.",
+      "Good notes are short but complete: you should still understand them a minute later."
+     ],
+     "table": {
+      "caption": "Useful note-taking shortcuts",
+      "headers": [
+       "Shortcut",
+       "Meaning"
+      ],
+      "rows": [
+       [
+        "Mon, Tue, Fri",
+        "Monday, Tuesday, Friday"
+       ],
+       [
+        "Rm 12",
+        "Room 12"
+       ],
+       [
+        "→ or “to”",
+        "changes to / leads to"
+       ],
+       [
+        "&",
+        "and"
+       ],
+       [
+        "approx.",
+        "about"
+       ],
+       [
+        "no.",
+        "number"
+       ]
+      ]
+     }
+    },
+    {
+     "heading": "Listening twice",
+     "body": [
+      "In most tests you hear the recording twice. Use the first listening to get the gist and answer the easier questions. Use the second listening to check details and fill gaps.",
+      "Check your answers fit the question: if the question asks “where”, your answer must be a place."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "title": "Getting the gist",
+     "problem": "Announcement: “Attention, all Junior One students. The science trip has been moved from Friday to next Monday. Please bring your signed form to Room 12.” What is the gist?",
+     "steps": [
+      "Ask: what is the main message?",
+      "The key word is “moved”: something has changed.",
+      "The form and the room are details that support this message."
+     ],
+     "answer": "The science trip is on a different day now."
+    },
+    {
+     "title": "Picking out a detail",
+     "problem": "In the same announcement, where should students bring their forms?",
+     "steps": [
+      "“Where” asks for a place.",
+      "Listen for the phrase after “bring your signed form to”.",
+      "The place is Room 12."
+     ],
+     "answer": "Room 12"
+    },
+    {
+     "title": "Writing useful notes",
+     "problem": "Which note is the most useful for that announcement? (a) Attention all Junior One students the science trip has been moved (b) Trip: Fri to Mon. Form: Rm 12. (c) Science",
+     "steps": [
+      "(a) copies words and misses the key details.",
+      "(c) is too short to be useful.",
+      "(b) records the change of day and where to bring the form with abbreviations."
+     ],
+     "answer": "(b) Trip: Fri to Mon. Form: Rm 12."
+    },
+    {
+     "title": "Avoiding a distractor",
+     "problem": "Message: “Badminton practice is usually at 3 p.m., but today it starts at 4 p.m. in the school hall.” What time does practice start today?",
+     "steps": [
+      "Two times are mentioned.",
+      "“usually” gives the normal time; “but today” gives the change.",
+      "The question asks about today."
+     ],
+     "answer": "4 p.m."
+    }
+   ],
+   "terms": [
+    [
+     "gist",
+     "the general meaning of what you hear",
+     "大意"
+    ],
+    [
+     "detail",
+     "a specific piece of information, such as a time or place",
+     "细节"
+    ],
+    [
+     "predict",
+     "guess what you will hear before listening",
+     "预测"
+    ],
+    [
+     "distractor",
+     "information that sounds like the answer but is not",
+     "干扰项"
+    ],
+    [
+     "abbreviation",
+     "a short form of a word, such as Rm for Room",
+     "缩写"
+    ]
+   ],
+   "mistakes": [
+    "Trying to write every word. Write only key words, numbers and names.",
+    "Choosing the first day or number you hear. Listen for change words such as moved, but and instead.",
+    "Answering a gist question with a single detail. The gist covers the whole message.",
+    "Not reading the questions first. They tell you exactly what to listen for."
+   ],
+   "summary": [
+    "The gist is the general meaning; details are specific facts.",
+    "Read the questions and predict before you listen.",
+    "Listen for who, where, when and what action is needed.",
+    "Watch for change words; the new information is usually the answer.",
+    "Take short notes with abbreviations."
+   ]
+  },
+  {
+   "lessonId": "j1-en-sentence-control",
+   "addedOn": "2026-12-12",
+   "hook": "Clear writing depends on complete sentences that are joined in the right way. In this lesson you will learn to spot fragments and run-on sentences, and choose conjunctions that show time, cause, contrast and condition.",
+   "sections": [
+    {
+     "heading": "Clauses: the building blocks",
+     "body": [
+      "A clause is a group of words with a subject and a verb. An independent clause makes sense on its own and can be a sentence: “The bus was late.”",
+      "A dependent clause also has a subject and a verb, but it begins with a word like because, when, although or if, so it cannot stand alone: “because the bus was late”. It needs an independent clause to complete it.",
+      "Every complete sentence must have at least one independent clause."
+     ],
+     "table": {
+      "caption": "Independent or dependent?",
+      "headers": [
+       "Clause",
+       "Type",
+       "Can it stand alone?"
+      ],
+      "rows": [
+       [
+        "The bus was late.",
+        "Independent",
+        "Yes"
+       ],
+       [
+        "because the bus was late",
+        "Dependent",
+        "No"
+       ],
+       [
+        "We missed the start of the film.",
+        "Independent",
+        "Yes"
+       ],
+       [
+        "when the bell rang",
+        "Dependent",
+        "No"
+       ]
+      ]
+     }
+    },
+    {
+     "heading": "Fragments and run-on sentences",
+     "body": [
+      "A fragment is an incomplete sentence. It may be missing a subject, a verb, or an independent clause. “Because it was raining.” is a fragment. Fix it by joining it to an independent clause: “We stayed indoors because it was raining.”",
+      "A run-on sentence joins two independent clauses with no proper link: “My brother loves football he plays every evening.” A comma splice uses only a comma: “My brother loves football, he plays every evening.” Both are errors."
+     ],
+     "bullets": [
+      "Use a full stop: My brother loves football. He plays every evening.",
+      "Use a comma + and / but / so: My brother loves football, and he plays every evening.",
+      "Use a subordinating conjunction: Because my brother loves football, he plays every evening.",
+      "Use a semicolon: My brother loves football; he plays every evening."
+     ],
+     "note": "A comma alone cannot join two complete sentences. Add a conjunction or use a full stop."
+    },
+    {
+     "heading": "Choosing the right conjunction",
+     "body": [
+      "Conjunctions show the relationship between ideas. The wrong one changes the meaning. “I stayed home because it rained” gives a reason; “I stayed home, but it rained” makes no sense.",
+      "Ask yourself: is the second idea a reason, a result, a contrast, a time or a condition?"
+     ],
+     "table": {
+      "caption": "Conjunctions by meaning",
+      "headers": [
+       "Relationship",
+       "Conjunctions",
+       "Example"
+      ],
+      "rows": [
+       [
+        "Contrast",
+        "but, although, though, yet",
+        "Although it rained, the match continued."
+       ],
+       [
+        "Cause (reason)",
+        "because, since, as",
+        "We ran because we were late."
+       ],
+       [
+        "Result",
+        "so",
+        "The bus was late, so we missed the film."
+       ],
+       [
+        "Time",
+        "when, while, before, after, until",
+        "Wash your hands before you eat."
+       ],
+       [
+        "Condition",
+        "if, unless",
+        "If you hurry, you will catch the bus."
+       ],
+       [
+        "Addition",
+        "and",
+        "I bought nasi lemak and my sister bought roti canai."
+       ]
+      ]
+     }
+    },
+    {
+     "heading": "Commas with joined clauses",
+     "body": [
+      "When a dependent clause comes first, put a comma after it: “When the bell rang, everyone left.” When it comes second, you usually do not need a comma: “Everyone left when the bell rang.”",
+      "When you join two independent clauses with and, but or so, put a comma before the conjunction in longer sentences: “The bus was late, so we missed the start of the film.”"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "title": "Finding the complete sentence",
+     "problem": "Which is a complete sentence? (a) Because the bus was late. (b) The bus was late, so we missed the start of the film. (c) Missing the start of the film.",
+     "steps": [
+      "(a) begins with because and has no independent clause, so it is a fragment.",
+      "(c) has no subject and no full verb, so it is a fragment.",
+      "(b) has two independent clauses joined correctly by a comma and “so”."
+     ],
+     "answer": "(b) The bus was late, so we missed the start of the film."
+    },
+    {
+     "title": "Choosing a conjunction",
+     "problem": "Choose the best conjunction: I wanted to play outside, ___ it was raining heavily. (so / but / because)",
+     "steps": [
+      "Idea 1: I wanted to play outside.",
+      "Idea 2: it was raining heavily, which stops the plan.",
+      "The ideas go against each other, so we need a contrast word."
+     ],
+     "answer": "but"
+    },
+    {
+     "title": "Correcting a run-on",
+     "problem": "Correct this run-on sentence: “My brother loves football he plays every evening.”",
+     "steps": [
+      "There are two independent clauses: “My brother loves football” and “he plays every evening”.",
+      "They need a proper link.",
+      "Add a comma and “and”, or use a full stop."
+     ],
+     "answer": "My brother loves football, and he plays every evening."
+    },
+    {
+     "title": "Showing a condition",
+     "problem": "Join these with a suitable conjunction: “You do not study. You will find the test difficult.”",
+     "steps": [
+      "The first idea is a condition for the second.",
+      "unless means “if … not”, so it can replace “You do not…”.",
+      "Put the dependent clause first and add a comma."
+     ],
+     "answer": "Unless you study, you will find the test difficult. (or: If you do not study, you will find the test difficult.)"
+    }
+   ],
+   "terms": [
+    [
+     "clause",
+     "a group of words with a subject and a verb",
+     "分句"
+    ],
+    [
+     "independent clause",
+     "a clause that can stand alone as a sentence",
+     "独立分句"
+    ],
+    [
+     "dependent clause",
+     "a clause that cannot stand alone, often starting with because, when or if",
+     "从属分句"
+    ],
+    [
+     "conjunction",
+     "a word that connects clauses or ideas",
+     "连词"
+    ],
+    [
+     "fragment",
+     "an incomplete sentence",
+     "不完整句"
+    ],
+    [
+     "run-on sentence",
+     "two sentences joined without correct punctuation or a conjunction",
+     "连写句"
+    ]
+   ],
+   "mistakes": [
+    "Writing a “because” clause on its own as a sentence. Join it to an independent clause.",
+    "Joining two sentences with only a comma (a comma splice). Add and, but or so, or use a full stop.",
+    "Using “so” for a reason and “because” for a result. Because gives the reason; so gives the result.",
+    "Using “but” and “although” together: “Although it rained, but we played” is wrong. Use only one."
+   ],
+   "summary": [
+    "Every sentence needs at least one independent clause.",
+    "A fragment is incomplete; a run-on joins sentences without a proper link.",
+    "Fix run-ons with a full stop, a comma + conjunction, or a semicolon.",
+    "Choose conjunctions by meaning: contrast, cause, result, time, condition.",
+    "Put a comma after a dependent clause that starts the sentence."
+   ]
+  },
+  {
+   "lessonId": "j1-en-composition",
+   "addedOn": "2026-12-12",
+   "hook": "A good story is not just a list of things that happened; it shows a character facing a moment that changes them. In this lesson you will learn to start close to the action, show feelings through details, and end with a reflection that gives your story meaning.",
+   "sections": [
+    {
+     "heading": "The shape of a narrative",
+     "body": [
+      "A narrative is writing that tells a connected story. In school compositions, the strongest stories focus on one important event rather than a whole day.",
+      "Think of your story in three movements: a scene that sets up the moment, a change or problem that the character faces, and a reflection on what it meant."
+     ],
+     "table": {
+      "caption": "Planning a narrative",
+      "headers": [
+       "Stage",
+       "Purpose",
+       "Example: a football match"
+      ],
+      "rows": [
+       [
+        "Scene",
+        "Put the reader in the moment",
+        "The whistle blew, and I had ten seconds to save the match."
+       ],
+       [
+        "Rising problem",
+        "Build tension with details",
+        "My legs ached. The goalkeeper stepped forward."
+       ],
+       [
+        "Turning point",
+        "The key moment of change",
+        "I passed to Wei Jie instead of shooting myself."
+       ],
+       [
+        "Resolution",
+        "What happened after",
+        "He scored, and the crowd roared."
+       ],
+       [
+        "Reflection",
+        "What the experience meant",
+        "I learned that trusting teammates can matter more than glory."
+       ]
+      ]
+     }
+    },
+    {
+     "heading": "Open close to the important event",
+     "body": [
+      "Many students begin with waking up, brushing teeth and eating breakfast. These details waste words and bore the reader. Start as near as possible to the exciting or important moment.",
+      "You can start with action, dialogue or a striking detail. Background information can be added in a sentence or two later."
+     ],
+     "bullets": [
+      "Action: The whistle blew, and I had ten seconds to save the match.",
+      "Dialogue: “You're on next,” whispered Miss Lee.",
+      "Detail: The microphone felt cold and heavy in my hand."
+     ]
+    },
+    {
+     "heading": "Show, don't tell",
+     "body": [
+      "Telling names a feeling directly: “I was nervous.” Showing lets the reader see actions, body language and details, and work out the feeling themselves. Showing makes the reader feel they are there.",
+      "Use specific actions, small physical details and short pieces of dialogue to reveal what a character is like."
+     ],
+     "table": {
+      "caption": "Telling versus showing",
+      "headers": [
+       "Telling",
+       "Showing"
+      ],
+      "rows": [
+       [
+        "She was nervous.",
+        "Her fingers kept twisting the edge of her shirt."
+       ],
+       [
+        "I was scared.",
+        "My hand tightened around the microphone."
+       ],
+       [
+        "He was angry.",
+        "He slammed his bag on the desk and stared out of the window."
+       ],
+       [
+        "We were tired.",
+        "We dragged our feet up the last flight of stairs."
+       ],
+       [
+        "She was happy.",
+        "She skipped down the corridor, humming."
+       ]
+      ]
+     },
+     "note": "If a sentence names a feeling (nervous, sad, happy), try replacing it with something the reader can see or hear."
+    },
+    {
+     "heading": "Ending with reflection",
+     "body": [
+      "A reflection explains what the experience meant to the writer or character. It answers the question: “What did I learn, or how did I change?”",
+      "A good reflection is linked to the events of the story and is specific. “It was a fun day” is weak. “That day I learned that asking for help is not a sign of weakness” is strong, because it shows a change in thinking."
+     ]
+    },
+    {
+     "heading": "Language checklist",
+     "body": [
+      "Write mostly in the simple past tense and keep it consistent. Vary sentence length: short sentences build tension, longer ones describe.",
+      "Punctuate dialogue correctly: put spoken words inside quotation marks, and start a new line when a new person speaks."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "title": "Showing nervousness",
+     "problem": "Which sentence shows that a character is nervous instead of telling? (a) She felt very nervous. (b) Her fingers kept twisting the edge of her shirt. (c) She was worried and nervous.",
+     "steps": [
+      "(a) and (c) name the feeling directly, so they tell.",
+      "(b) describes an action the reader can picture.",
+      "The reader works out that she is nervous."
+     ],
+     "answer": "(b) Her fingers kept twisting the edge of her shirt."
+    },
+    {
+     "title": "Choosing an opening",
+     "problem": "You are writing about a football match you nearly lost. Which opening starts closest to the important event? (a) I woke up early and ate breakfast. (b) The whistle blew, and I had ten seconds to save the match. (c) Football is my favourite sport.",
+     "steps": [
+      "(a) starts hours before the event.",
+      "(c) is general background.",
+      "(b) puts the reader right in the tense final moment."
+     ],
+     "answer": "(b) The whistle blew, and I had ten seconds to save the match."
+    },
+    {
+     "title": "Writing a reflection",
+     "problem": "Your story is about struggling with a Science project until you asked your teacher for help. Write a reflective final sentence.",
+     "steps": [
+      "Ask: what changed in my thinking?",
+      "Link it to the event: asking for help.",
+      "State the lesson clearly."
+     ],
+     "answer": "That day I learned that asking for help is not a sign of weakness."
+    },
+    {
+     "title": "Turning telling into showing",
+     "problem": "Rewrite to show, not tell: “I was very tired after the cross-country run.”",
+     "steps": [
+      "Think of what tiredness looks and feels like.",
+      "Choose two specific details: body and actions.",
+      "Write them in the past tense."
+     ],
+     "answer": "I collapsed onto the grass, my chest heaving, too tired even to untie my shoes."
+    }
+   ],
+   "terms": [
+    [
+     "narrative",
+     "writing that tells a connected story",
+     "记叙文"
+    ],
+    [
+     "reflection",
+     "what the experience means to the writer or character",
+     "感悟"
+    ],
+    [
+     "show, don't tell",
+     "revealing feelings through actions and details instead of naming them",
+     "以描写代替直述"
+    ],
+    [
+     "turning point",
+     "the moment in a story when things change",
+     "转折点"
+    ],
+    [
+     "dialogue",
+     "the words characters speak, written in quotation marks",
+     "对话"
+    ]
+   ],
+   "mistakes": [
+    "Starting with waking up and breakfast. Begin near the important event.",
+    "Naming every feeling. Show it through actions, body language and dialogue.",
+    "Ending with “It was a fun day” or “Then I woke up and it was a dream”. End with a meaningful reflection.",
+    "Switching between past and present tense. Keep the narrative in the past tense.",
+    "Trying to include too many events. Focus on one moment of change."
+   ],
+   "summary": [
+    "A strong narrative focuses on one important event and a change.",
+    "Open with action, dialogue or a striking detail close to the event.",
+    "Show feelings with specific actions and details.",
+    "End with a reflection about what was learned.",
+    "Keep the past tense and punctuate dialogue correctly."
+   ]
+  },
+  {
+   "lessonId": "j1-en-summary",
+   "addedOn": "2026-12-12",
+   "hook": "When you tell a friend what a long video was about in thirty seconds, you are summarising. In this lesson you will learn how to keep the important points of a text, cut the rest, and rewrite them in your own words with a neutral tone.",
+   "sections": [
+    {
+     "heading": "What a summary is",
+     "body": [
+      "A summary is a shorter version of a text that keeps the original meaning. It includes the writer's main idea and key supporting points, but not every detail.",
+      "A summary is not your opinion of the text. Do not add new ideas, comments or feelings such as “I think this is very interesting”."
+     ],
+     "table": {
+      "caption": "Keep or leave out?",
+      "headers": [
+       "Keep",
+       "Leave out"
+      ],
+      "rows": [
+       [
+        "The main idea",
+        "Examples and illustrations"
+       ],
+       [
+        "Key supporting points",
+        "Repeated ideas"
+       ],
+       [
+        "Important results",
+        "Minor details, numbers and names that are not essential"
+       ],
+       [
+        "The writer's meaning",
+        "Your own opinions"
+       ]
+      ]
+     }
+    },
+    {
+     "heading": "Step by step",
+     "body": [
+      "Follow these steps to produce a clear summary within the word limit."
+     ],
+     "bullets": [
+      "Read the whole text once for the gist.",
+      "Read the question: what exactly must you summarise?",
+      "Underline only the points that answer the question.",
+      "Cross out examples, repetition and minor details.",
+      "Group similar points under one general idea.",
+      "Rewrite the points in your own words in full sentences.",
+      "Check the word count and that the meaning has not changed."
+     ]
+    },
+    {
+     "heading": "Generalising: from lists to one idea",
+     "body": [
+      "Writers often list several examples. In a summary, replace the list with one general word or phrase that covers them all. This is called generalising.",
+      "For example, “switching off lights, unplugging chargers and closing the fridge door quickly” are all small everyday actions, so they become “simple daily habits”."
+     ],
+     "table": {
+      "caption": "Turning examples into one general idea",
+      "headers": [
+       "Examples in the text",
+       "General idea"
+      ],
+      "rows": [
+       [
+        "switching off lights, unplugging chargers, closing the fridge door quickly",
+        "simple daily habits that save energy"
+       ],
+       [
+        "rubbish in rivers, oil spills, factory waste",
+        "human activity damages waterways"
+       ],
+       [
+        "badminton, football, swimming",
+        "sports"
+       ],
+       [
+        "apples, bananas, papayas",
+        "fruit"
+       ]
+      ]
+     }
+    },
+    {
+     "heading": "Paraphrasing accurately",
+     "body": [
+      "To paraphrase is to express the same meaning in different words. Use synonyms, change the word form, or change the sentence structure. A good paraphrase keeps every important part of the meaning.",
+      "Check three things: the subject, the action and the scope. If the original says “around the world”, your paraphrase must also mean everywhere, not “in Malaysia”."
+     ],
+     "note": "Changing words is not enough; the meaning must stay exactly the same. Do not make it stronger, weaker or narrower."
+    },
+    {
+     "heading": "Neutral tone",
+     "body": [
+      "A neutral tone is language without personal judgement. Avoid words like “terrible”, “amazing” or “I believe” unless the writer used them. Report what the writer says, not how you feel about it."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "title": "What to leave out",
+     "problem": "When you write a summary, what should you leave out?",
+     "steps": [
+      "A summary keeps the main idea and key points.",
+      "Examples only illustrate points; repetition adds nothing new."
+     ],
+     "answer": "Examples and repeated ideas (and minor details or your own opinions)."
+    },
+    {
+     "title": "Checking a paraphrase",
+     "problem": "Original: “Plastic waste is harming sea animals around the world.” Which is the best paraphrase? (a) Plastic rubbish is hurting marine life everywhere. (b) Plastic is useful for sea animals. (c) Plastic waste harms some fish in Malaysia.",
+     "steps": [
+      "Check the subject: plastic waste = plastic rubbish.",
+      "Check the action: harming = hurting; sea animals = marine life.",
+      "Check the scope: around the world = everywhere.",
+      "(b) changes the meaning; (c) narrows the scope to Malaysia."
+     ],
+     "answer": "(a) Plastic rubbish is hurting marine life everywhere."
+    },
+    {
+     "title": "Generalising a list",
+     "problem": "Original: “Students can save energy by switching off lights, unplugging chargers and closing the fridge door quickly.” Write the best summary point.",
+     "steps": [
+      "The main idea: students can save energy.",
+      "The three actions are examples.",
+      "They are all small, everyday actions, so group them as “simple daily habits”."
+     ],
+     "answer": "Students can save energy through simple daily habits."
+    },
+    {
+     "title": "Summarising a short paragraph",
+     "problem": "Summarise in one sentence: “Reading every day helps students in many ways. It improves their vocabulary because they meet new words. It also improves their concentration. For example, a student who reads for twenty minutes each night may find it easier to focus in class.”",
+     "steps": [
+      "Main idea: daily reading helps students.",
+      "Key points: better vocabulary and better concentration.",
+      "Leave out the reason detail and the twenty-minute example.",
+      "Paraphrase in a neutral tone."
+     ],
+     "answer": "Reading daily helps students build their vocabulary and focus better."
+    }
+   ],
+   "terms": [
+    [
+     "summary",
+     "a shorter version of a text that keeps its main meaning",
+     "摘要"
+    ],
+    [
+     "paraphrase",
+     "to express the same meaning in different words",
+     "改述"
+    ],
+    [
+     "neutral tone",
+     "language without personal judgement",
+     "中立语气"
+    ],
+    [
+     "generalise",
+     "to replace several examples with one broader idea",
+     "概括"
+    ],
+    [
+     "key point",
+     "an important idea that supports the main idea",
+     "要点"
+    ]
+   ],
+   "mistakes": [
+    "Copying whole sentences from the text. Paraphrase in your own words.",
+    "Keeping examples and lists. Replace them with a general idea.",
+    "Changing the meaning while paraphrasing, for example narrowing “around the world” to one country.",
+    "Adding your own opinion. Keep a neutral tone.",
+    "Going over the word limit. Cut minor details first."
+   ],
+   "summary": [
+    "A summary keeps the main idea and key points in fewer words.",
+    "Leave out examples, repetition, minor details and opinions.",
+    "Generalise lists into one broad idea.",
+    "Paraphrase without changing the subject, action or scope.",
+    "Use a neutral tone and stay within the word limit."
+   ]
+  },
+  {
+   "lessonId": "j1-en-tenses",
+   "addedOn": "2026-12-12",
+   "hook": "“I eat”, “I am eating”, “I ate” and “I have eaten” all describe eating, but each tells the listener something different about time. In this lesson you will learn to choose the right tense by asking when an action happens and how it connects to now.",
+   "sections": [
+    {
+     "heading": "Two questions to choose a tense",
+     "body": [
+      "Before you choose a tense, ask: When does the action happen: past, present or now? Is it a habit or fact, an action in progress, a finished action, or a past action that matters now?",
+      "Time markers in the sentence are strong clues. Words like every day point to the simple present, now and Look! point to the present continuous, and yesterday or last year point to the simple past."
+     ],
+     "table": {
+      "caption": "Five key tenses",
+      "headers": [
+       "Tense",
+       "Form",
+       "Use",
+       "Time markers",
+       "Example"
+      ],
+      "rows": [
+       [
+        "Simple present",
+        "verb / verb + s",
+        "habits, routines, facts",
+        "every day, always, usually",
+        "She walks to school every day."
+       ],
+       [
+        "Present continuous",
+        "am / is / are + -ing",
+        "happening now",
+        "now, at the moment, Look!",
+        "Look, she is walking to the gate."
+       ],
+       [
+        "Simple past",
+        "past form (walked, went)",
+        "finished at a known time",
+        "yesterday, last week, in 2024, ago",
+        "I visited Penang last year."
+       ],
+       [
+        "Past continuous",
+        "was / were + -ing",
+        "in progress in the past",
+        "when, while",
+        "I was reading when the phone rang."
+       ],
+       [
+        "Present perfect",
+        "have / has + past participle",
+        "past action linked to now",
+        "ever, never, already, just, yet",
+        "I have lost my key, so I can't open the door."
+       ]
+      ]
+     }
+    },
+    {
+     "heading": "Present tenses: habit or now?",
+     "body": [
+      "Use the simple present for habits and facts: “The sun rises in the east.” “My father drinks kopi every morning.” Remember to add -s or -es with he, she and it: she walks, he watches.",
+      "Use the present continuous for actions happening at this moment: “Look! The children are playing in the rain.” Use am with I, is with he/she/it, and are with you/we/they."
+     ],
+     "note": "Some verbs describe states, not actions, and are not normally used in the continuous: know, like, want, believe. Say “I know the answer”, not “I am knowing the answer”."
+    },
+    {
+     "heading": "Past tenses: finished or in progress?",
+     "body": [
+      "Use the simple past for an action finished at a known past time: “I did my homework yesterday evening.” Regular verbs add -ed (played, visited); irregular verbs have their own forms (did, went, ate).",
+      "Use the past continuous for a longer action that was in progress when a shorter action interrupted it. The longer action uses was/were + -ing; the short interrupting action uses the simple past: “I was having a shower when the lights suddenly went out.”"
+     ]
+    },
+    {
+     "heading": "The present perfect: past linked to now",
+     "body": [
+      "The present perfect (have/has + past participle) talks about a past action when the exact time is not important, but the result or experience matters now. “Have you ever eaten durian?” asks about your life experience up to now.",
+      "Do not use the present perfect with a finished time such as yesterday, last week or in 2023. Say “I ate durian last week”, not “I have eaten durian last week”."
+     ],
+     "table": {
+      "caption": "Irregular verbs to know",
+      "headers": [
+       "Base form",
+       "Simple past",
+       "Past participle"
+      ],
+      "rows": [
+       [
+        "do",
+        "did",
+        "done"
+       ],
+       [
+        "eat",
+        "ate",
+        "eaten"
+       ],
+       [
+        "go",
+        "went",
+        "gone"
+       ],
+       [
+        "see",
+        "saw",
+        "seen"
+       ],
+       [
+        "write",
+        "wrote",
+        "written"
+       ],
+       [
+        "take",
+        "took",
+        "taken"
+       ],
+       [
+        "have",
+        "had",
+        "had"
+       ],
+       [
+        "buy",
+        "bought",
+        "bought"
+       ]
+      ]
+     }
+    }
+   ],
+   "examples": [
+    {
+     "title": "Happening now",
+     "problem": "Look! The children ___ in the rain. (play)",
+     "steps": [
+      "“Look!” shows the action is happening now.",
+      "Use the present continuous: are + playing (children is plural)."
+     ],
+     "answer": "are playing"
+    },
+    {
+     "title": "Finished at a known time",
+     "problem": "I ___ my homework yesterday evening. (do)",
+     "steps": [
+      "“yesterday evening” is a finished past time.",
+      "Use the simple past.",
+      "do is irregular: do → did."
+     ],
+     "answer": "did"
+    },
+    {
+     "title": "Life experience",
+     "problem": "Have you ever ___ durian? (eat)",
+     "steps": [
+      "“Have … ever” is the present perfect: have + past participle.",
+      "eat → ate → eaten. The past participle is eaten."
+     ],
+     "answer": "eaten"
+    },
+    {
+     "title": "Interrupted action",
+     "problem": "I ___ a shower when the lights suddenly went out. (have)",
+     "steps": [
+      "Two past actions: having a shower (long) and the lights going out (short).",
+      "The long action was in progress, so use the past continuous.",
+      "Subject I → was + having."
+     ],
+     "answer": "was having"
+    },
+    {
+     "title": "Correcting a tense error",
+     "problem": "Correct the error: “I have visited Penang last year.”",
+     "steps": [
+      "“last year” is a finished past time.",
+      "The present perfect cannot be used with a finished time.",
+      "Change to the simple past."
+     ],
+     "answer": "I visited Penang last year."
+    }
+   ],
+   "terms": [
+    [
+     "simple present",
+     "a tense for habits, routines and facts",
+     "一般现在时"
+    ],
+    [
+     "present continuous",
+     "am/is/are + -ing, for actions happening now",
+     "现在进行时"
+    ],
+    [
+     "simple past",
+     "a tense for actions finished at a known past time",
+     "一般过去时"
+    ],
+    [
+     "past continuous",
+     "was/were + -ing, for an action in progress in the past",
+     "过去进行时"
+    ],
+    [
+     "present perfect",
+     "have/has + past participle, for past actions linked to now",
+     "现在完成时"
+    ],
+    [
+     "time marker",
+     "a word or phrase that signals the tense, such as yesterday, now or already",
+     "时间标志词"
+    ]
+   ],
+   "mistakes": [
+    "Using the present perfect with yesterday or last week. Use the simple past with finished times.",
+    "Forgetting -s with he, she or it in the simple present: “She walk” should be “She walks”.",
+    "Using the past form after have: “Have you ever ate…?” Use the past participle: eaten.",
+    "Using the simple past for the long background action: “I had a shower when the lights went out” changes the meaning. Use “was having”.",
+    "Putting state verbs in the continuous: “I am knowing” should be “I know”."
+   ],
+   "summary": [
+    "Ask when the action happens and how it connects to now.",
+    "Simple present for habits and facts; present continuous for now.",
+    "Simple past for finished actions at a known time.",
+    "Past continuous for a long action interrupted by a short one.",
+    "Present perfect for past actions linked to now, never with yesterday or last week."
+   ]
+  },
+  {
+   "lessonId": "j1-en-agreement-articles",
+   "addedOn": "2026-12-12",
+   "hook": "Small words cause big mistakes: “is” or “are”, “a” or “an”, “a” or “the”. In this lesson you will learn to make verbs agree with their subjects and to choose the right article every time.",
+   "sections": [
+    {
+     "heading": "Subject–verb agreement",
+     "body": [
+      "The subject is the person or thing that does the action. The verb must agree with the subject in number: a singular subject takes a singular verb, and a plural subject takes a plural verb.",
+      "In the simple present, a singular verb usually ends in -s: “The boy runs.” A plural verb does not: “The boys run.” The verb be changes completely: is/was for singular, are/were for plural."
+     ],
+     "table": {
+      "caption": "Agreement rules",
+      "headers": [
+       "Rule",
+       "Example"
+      ],
+      "rows": [
+       [
+        "Singular subject → singular verb",
+        "The boy runs. My sister is in Form 3."
+       ],
+       [
+        "Plural subject → plural verb",
+        "The boys run. My sisters are in Form 3."
+       ],
+       [
+        "Two subjects joined by and → plural",
+        "Mei and Ali are prefects."
+       ],
+       [
+        "Words between subject and verb do not count",
+        "The box of pencils is on the desk."
+       ],
+       [
+        "everyone, everybody, each, nobody, someone → singular",
+        "Everyone is ready. Each student has a locker."
+       ],
+       [
+        "There is / There are: look at the noun after",
+        "There is a bag. There are two bags."
+       ]
+      ]
+     }
+    },
+    {
+     "heading": "Finding the real subject",
+     "body": [
+      "Many mistakes happen when a phrase comes between the subject and the verb. In “The list of names ___ on the notice board”, the nearest noun is “names”, but the real subject is “list”. A list is one thing, so the verb is “is”.",
+      "Trick: cover the phrase starting with “of”, “in” or “with” and read the sentence again. “The list … is on the notice board.” “Everyone … has a library card.”"
+     ],
+     "note": "Cross out the middle phrase (of…, in…, with…) to find the real subject before choosing the verb."
+    },
+    {
+     "heading": "a or an? Listen to the sound",
+     "body": [
+      "Use a or an for one thing that is not specific, or when you mention something for the first time. The choice depends on the first sound of the next word, not the first letter.",
+      "Use a before a consonant sound and an before a vowel sound. “Honest” starts with the letter h, but the h is silent, so it begins with a vowel sound: an honest girl. “Uniform” starts with the letter u, but it sounds like “you”, so it is a uniform."
+     ],
+     "table": {
+      "caption": "Choosing by sound",
+      "headers": [
+       "Word",
+       "First sound",
+       "Article"
+      ],
+      "rows": [
+       [
+        "egg",
+        "vowel",
+        "an egg"
+       ],
+       [
+        "hour",
+        "vowel (silent h)",
+        "an hour"
+       ],
+       [
+        "honest girl",
+        "vowel (silent h)",
+        "an honest girl"
+       ],
+       [
+        "uniform",
+        "consonant (you-)",
+        "a uniform"
+       ],
+       [
+        "university",
+        "consonant (you-)",
+        "a university"
+       ],
+       [
+        "one-day trip",
+        "consonant (w-)",
+        "a one-day trip"
+       ],
+       [
+        "house",
+        "consonant (h is heard)",
+        "a house"
+       ]
+      ]
+     }
+    },
+    {
+     "heading": "When to use the",
+     "body": [
+      "Use the when the listener knows which one you mean. This happens when you mention something for the second time, when there is only one (the sun, the moon), or when the situation makes it clear (Close the door, please).",
+      "A common pattern: first mention with a/an, second mention with the. “I saw an eagle in the sky. The eagle was flying very high.”",
+      "Use no article for things in general with plural or uncountable nouns: “Cats like milk.” “Water is important.”"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "title": "Ignoring the middle phrase",
+     "problem": "The list of names ___ on the notice board. (is / are)",
+     "steps": [
+      "Cover “of names”: The list ___ on the notice board.",
+      "The real subject “list” is singular.",
+      "Singular verb: is."
+     ],
+     "answer": "is"
+    },
+    {
+     "title": "Silent h",
+     "problem": "She is ___ honest girl who always tells the truth. (a / an)",
+     "steps": [
+      "Say “honest” aloud: the h is silent.",
+      "It begins with a vowel sound.",
+      "Use an before a vowel sound."
+     ],
+     "answer": "an"
+    },
+    {
+     "title": "Everyone takes a singular verb",
+     "problem": "Everyone in my class ___ a library card. (have / has)",
+     "steps": [
+      "Cover “in my class”: Everyone ___ a library card.",
+      "Everyone is singular.",
+      "The singular form of have is has."
+     ],
+     "answer": "has"
+    },
+    {
+     "title": "First and second mention",
+     "problem": "I saw ___ eagle in the sky. ___ eagle was flying very high.",
+     "steps": [
+      "First mention: the eagle is new to the listener, so use a/an.",
+      "“eagle” begins with a vowel sound, so use an.",
+      "Second mention: the listener now knows which eagle, so use The (capital T at the start of a sentence)."
+     ],
+     "answer": "an / The"
+    },
+    {
+     "title": "Two subjects",
+     "problem": "My brother and his friend ___ going to the Petronas Twin Towers. (is / are)",
+     "steps": [
+      "Two people are joined by “and”.",
+      "Together they make a plural subject.",
+      "Plural verb: are."
+     ],
+     "answer": "are"
+    }
+   ],
+   "terms": [
+    [
+     "subject",
+     "the person or thing that does the action of the verb",
+     "主语"
+    ],
+    [
+     "agreement",
+     "matching the verb form to a singular or plural subject",
+     "主谓一致"
+    ],
+    [
+     "indefinite article",
+     "a or an, used for one thing that is not specific",
+     "不定冠词"
+    ],
+    [
+     "definite article",
+     "the, used for a specific thing both speakers know",
+     "定冠词"
+    ],
+    [
+     "vowel sound",
+     "a sound like a, e, i, o, u at the start of a word, such as the o in honest",
+     "元音"
+    ]
+   ],
+   "mistakes": [
+    "Making the verb agree with the nearest noun: “The box of pencils are” should be “The box of pencils is”.",
+    "Using a plural verb with everyone or each: “Everyone have” should be “Everyone has”.",
+    "Choosing a/an by spelling instead of sound: say “an hour” and “a uniform”.",
+    "Using a/an for something already mentioned. On second mention, use the.",
+    "Adding the before general plural nouns: “The cats like milk” means specific cats; for cats in general say “Cats like milk”."
+   ],
+   "summary": [
+    "Singular subjects take singular verbs; plural subjects take plural verbs.",
+    "Ignore phrases between the subject and the verb.",
+    "Everyone, each and nobody take a singular verb.",
+    "Use a before a consonant sound and an before a vowel sound.",
+    "Use a/an for first mention and the when the listener knows which one."
+   ]
+  }
+ ]
+}

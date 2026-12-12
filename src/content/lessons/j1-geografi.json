@@ -1,0 +1,655 @@
+{
+  "subjectId": "j1-geografi",
+  "guides": [
+    {
+      "lessonId": "j1-geografi-peta",
+      "addedOn": "2026-12-12",
+      "hook": "Apabila anda memberi arah kepada rakan untuk ke kantin atau stesen LRT, anda sebenarnya menggunakan kemahiran geografi. Dalam pelajaran ini, anda akan belajar menentukan arah mata angin dan bearing, menyatakan kedudukan, serta melukis peta lakar yang jelas.",
+      "sections": [
+        {
+          "heading": "Arah mata angin",
+          "body": [
+            "Arah mata angin membantu kita menyatakan arah dengan tepat. Terdapat empat arah utama: utara, timur, selatan dan barat. Di antara arah utama terdapat empat arah perantaraan: timur laut, tenggara, barat daya dan barat laut. Jumlahnya lapan arah mata angin.",
+            "Cara mudah mengingat arah perantaraan: timur laut di antara utara dan timur, tenggara di antara timur dan selatan, barat daya di antara selatan dan barat, dan barat laut di antara barat dan utara.",
+            "Pada kebanyakan peta, arah utara berada di bahagian atas peta dan ditunjukkan dengan anak panah bertanda U."
+          ]
+        },
+        {
+          "heading": "Bearing: arah dalam darjah",
+          "body": [
+            "Bearing ialah arah yang diukur dalam darjah dari arah utara, mengikut arah putaran jam. Utara ialah 000°, dan satu pusingan penuh ialah 360°.",
+            "Bearing sentiasa ditulis dengan tiga digit, contohnya 045° dan bukan 45°. Oleh sebab lapan arah mata angin membahagikan 360° kepada lapan bahagian yang sama, setiap arah berbeza 45° daripada arah sebelahnya."
+          ],
+          "table": {
+            "caption": "Lapan arah mata angin dan bearingnya",
+            "headers": ["Arah mata angin", "Bearing", "Terletak di antara"],
+            "rows": [
+              ["Utara", "000° atau 360°", "Titik permulaan"],
+              ["Timur laut", "045°", "Utara dan timur"],
+              ["Timur", "090°", "Timur laut dan tenggara"],
+              ["Tenggara", "135°", "Timur dan selatan"],
+              ["Selatan", "180°", "Tenggara dan barat daya"],
+              ["Barat daya", "225°", "Selatan dan barat"],
+              ["Barat", "270°", "Barat daya dan barat laut"],
+              ["Barat laut", "315°", "Barat dan utara"]
+            ]
+          },
+          "note": "Bearing diukur dari utara mengikut arah jam dan ditulis dengan tiga digit."
+        },
+        {
+          "heading": "Kedudukan: relatif dan mutlak",
+          "body": [
+            "Kedudukan relatif menerangkan lokasi sesuatu tempat berbanding tempat lain, contohnya perpustakaan terletak di sebelah timur dewan sekolah, atau Melaka terletak di selatan Kuala Lumpur.",
+            "Kedudukan mutlak pula menggunakan garis lintang (latitud) dan garis bujur (longitud). Garis lintang diukur ke utara atau selatan dari Khatulistiwa, manakala garis bujur diukur ke timur atau barat dari Garisan Meridian Pangkal.",
+            "Malaysia terletak dekat dengan Khatulistiwa, kira-kira antara garis lintang 1° U hingga 7° U dan garis bujur 100° T hingga 119° T. Kedudukan ini menjelaskan mengapa Malaysia panas sepanjang tahun."
+          ]
+        },
+        {
+          "heading": "Unsur-unsur peta lakar",
+          "body": [
+            "Peta lakar ialah peta ringkas yang dilukis dengan tangan untuk menunjukkan susunan tempat di sesuatu kawasan, contohnya kawasan sekolah atau taman perumahan. Peta lakar tidak perlu tepat seperti peta topografi, tetapi mesti jelas dan mudah difahami."
+          ],
+          "bullets": [
+            "Tajuk: menyatakan kawasan yang ditunjukkan, contohnya Peta Lakar Kawasan Sekolah.",
+            "Arah utara: anak panah bertanda U supaya pembaca tahu arah.",
+            "Simbol: tanda ringkas yang mewakili ciri seperti sekolah, masjid, kuil, gereja, sungai dan jalan.",
+            "Petunjuk: kotak yang menerangkan maksud setiap simbol yang digunakan.",
+            "Bingkai: garis sempadan yang mengemaskan peta."
+          ],
+          "note": "Petunjuk menerangkan maksud simbol. Tanpa petunjuk, pembaca tidak tahu apa yang diwakili oleh simbol."
+        },
+        {
+          "heading": "Simbol yang konsisten",
+          "body": [
+            "Simbol boleh berbentuk titik (untuk tempat kecil seperti klinik), garis (untuk jalan, sungai dan landasan kereta api) atau kawasan (untuk hutan, padang dan kawasan perumahan). Gunakan simbol yang sama bagi benda yang sama di seluruh peta.",
+            "Warna juga membantu. Lazimnya biru untuk sungai dan tasik, hijau untuk hutan atau tumbuhan, dan merah atau hitam untuk jalan dan bangunan. Pastikan setiap warna dan simbol dimasukkan ke dalam petunjuk."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Menukar bearing kepada arah",
+          "problem": "Bearing 270° merujuk kepada arah mana?",
+          "steps": [
+            "Mulakan dari utara (000°) dan pusing mengikut arah jam.",
+            "Timur 090°, selatan 180°, kemudian tambah 90° lagi: 180° + 90° = 270°.",
+            "Arah pada 270° ialah barat."
+          ],
+          "answer": "Barat."
+        },
+        {
+          "title": "Arah perantaraan",
+          "problem": "Bearing 135° berada di antara arah timur dan selatan. Apakah arah mata angin bagi bearing ini?",
+          "steps": [
+            "Timur ialah 090° dan selatan ialah 180°.",
+            "Titik tengahnya: (90 + 180) ÷ 2 = 135.",
+            "Arah di antara timur dan selatan ialah tenggara."
+          ],
+          "answer": "Tenggara."
+        },
+        {
+          "title": "Arah di sekolah",
+          "problem": "Dari pintu pagar sekolah, kantin terletak pada bearing 225°. Apakah arah kantin dari pintu pagar? Kemudian, apakah bearing bagi arah barat laut?",
+          "steps": [
+            "Selatan 180° dan barat 270°; titik tengahnya ialah 225°.",
+            "Arah di antara selatan dan barat ialah barat daya.",
+            "Barat laut berada di antara barat (270°) dan utara (360°): 270° + 45° = 315°."
+          ],
+          "answer": "Kantin berada di arah barat daya; bearing barat laut ialah 315°."
+        },
+        {
+          "title": "Melukis peta lakar",
+          "problem": "Lukis peta lakar kawasan sekolah anda. Apakah unsur yang mesti ada?",
+          "steps": [
+            "Tulis tajuk: Peta Lakar Kawasan Sekolah.",
+            "Lukis anak panah arah utara di penjuru peta.",
+            "Lukis jalan dan bangunan dengan simbol yang ringkas dan konsisten.",
+            "Sediakan petunjuk yang menerangkan setiap simbol dan warna.",
+            "Lukis bingkai di sekeliling peta."
+          ],
+          "answer": "Peta lakar yang lengkap ada tajuk, arah utara, simbol, petunjuk dan bingkai."
+        }
+      ],
+      "terms": [
+        ["arah mata angin", "lapan arah seperti utara, timur laut dan timur", "方位"],
+        ["bearing", "arah dalam darjah dari utara mengikut arah jam", "方位角"],
+        ["petunjuk", "penerangan bagi simbol pada peta", "图例"],
+        ["simbol", "tanda yang mewakili sesuatu ciri pada peta", "符号"],
+        ["peta lakar", "peta ringkas yang dilukis dengan tangan", "草图"],
+        ["garis lintang", "garis khayalan yang mengukur jarak ke utara atau selatan Khatulistiwa", "纬线"],
+        ["garis bujur", "garis khayalan yang mengukur jarak ke timur atau barat Meridian Pangkal", "经线"]
+      ],
+      "mistakes": [
+        "Mengukur bearing lawan arah jam. Bearing sentiasa diukur dari utara mengikut arah jam.",
+        "Menulis bearing dengan dua digit seperti 45°. Tulis tiga digit: 045°.",
+        "Mengelirukan barat daya dengan barat laut. Barat daya di bawah (antara selatan dan barat); barat laut di atas (antara barat dan utara).",
+        "Menyamakan petunjuk dengan arah utara. Petunjuk menerangkan simbol; anak panah U menunjukkan arah.",
+        "Menggunakan simbol yang berbeza untuk benda yang sama. Simbol mesti konsisten."
+      ],
+      "summary": [
+        "Terdapat lapan arah mata angin: empat utama dan empat perantaraan.",
+        "Bearing diukur dari utara mengikut arah jam dan ditulis dengan tiga digit.",
+        "Timur 090°, tenggara 135°, selatan 180°, barat 270°.",
+        "Kedudukan boleh relatif (berbanding tempat lain) atau mutlak (latitud dan longitud).",
+        "Peta lakar perlu ada tajuk, arah utara, simbol, petunjuk dan bingkai."
+      ]
+    },
+    {
+      "lessonId": "j1-geografi-bumi",
+      "addedOn": "2026-12-12",
+      "hook": "Dari puncak Gunung Kinabalu hingga ke muara sungai di pantai, permukaan bumi Malaysia sangat pelbagai. Pelajaran ini menerangkan bentuk muka bumi utama Malaysia, proses yang membentuknya dan cara sungai berubah dari hulu ke hilir.",
+      "sections": [
+        {
+          "heading": "Bagaimana bentuk muka bumi terbentuk?",
+          "body": [
+            "Bentuk muka bumi ialah rupa permukaan bumi seperti gunung, bukit, dataran, lembah dan pantai. Ia dibentuk oleh dua jenis proses.",
+            "Proses dalaman berlaku di dalam bumi. Pergerakan kerak bumi boleh melipat dan mengangkat batuan sehingga membentuk banjaran gunung. Gempa bumi dan gunung berapi juga ialah kesan proses dalaman.",
+            "Proses luaran berlaku di permukaan bumi. Luluhawa memecahkan batuan, hakisan oleh air sungai, ombak dan angin mengikis permukaan, dan pemendapan meninggalkan bahan seperti pasir dan kelodak di tempat baharu."
+          ]
+        },
+        {
+          "heading": "Bentuk muka bumi utama Malaysia",
+          "body": [
+            "Malaysia mempunyai tiga bentuk muka bumi utama: tanah tinggi, tanah pamah dan pinggir laut."
+          ],
+          "table": {
+            "caption": "Bentuk muka bumi utama Malaysia",
+            "headers": ["Bentuk muka bumi", "Ciri", "Contoh"],
+            "rows": [
+              ["Tanah tinggi", "Kawasan bergunung dan berbukit, sejuk dan berhutan", "Banjaran Titiwangsa, Banjaran Crocker, Gunung Kinabalu (4 095 m), Gunung Tahan (2 187 m)"],
+              ["Tanah pamah", "Kawasan rendah dan rata, sesuai untuk pertanian dan bandar", "Dataran di pantai barat Semenanjung, lembah sungai"],
+              ["Pinggir laut", "Kawasan pertemuan daratan dengan laut", "Pantai, teluk, tanjung, pulau dan kawasan paya bakau"]
+            ]
+          },
+          "note": "Gunung Kinabalu di Sabah ialah gunung tertinggi di Malaysia. Gunung Tahan ialah puncak tertinggi di Semenanjung Malaysia."
+        },
+        {
+          "heading": "Sistem saliran",
+          "body": [
+            "Saliran ialah sistem aliran air di sesuatu kawasan. Sungai utama menerima air daripada anak-anak sungai (cabang). Tempat sungai bermula dipanggil punca, dan tempat sungai bertemu laut dipanggil muara.",
+            "Lembangan sungai ialah keseluruhan kawasan yang mengalirkan air ke sebatang sungai utama. Kawasan tanah tinggi yang memisahkan dua lembangan sungai dipanggil legeh.",
+            "Sungai Pahang ialah sungai terpanjang di Semenanjung Malaysia, manakala Sungai Rajang di Sarawak ialah sungai terpanjang di Malaysia. Banjaran Titiwangsa memisahkan sungai yang mengalir ke pantai barat dengan sungai yang mengalir ke pantai timur Semenanjung."
+          ]
+        },
+        {
+          "heading": "Hulu, tengah dan hilir sungai",
+          "body": [
+            "Sungai berubah sepanjang perjalanannya. Di hulu, cerun curam menyebabkan air mengalir deras dan banyak menghakis. Di bahagian tengah, sungai mengangkut bahan dan mula berliku-liku. Di hilir, cerun landai menyebabkan aliran perlahan, jadi sungai memendapkan kelodak.",
+            "Apabila sungai memendapkan banyak kelodak di muaranya lebih cepat daripada ombak dapat membawanya pergi, terbentuklah delta. Tanah delta dan dataran banjir sangat subur dan sesuai untuk penanaman padi."
+          ],
+          "table": {
+            "caption": "Perbandingan bahagian sungai",
+            "headers": ["Bahagian", "Cerun dan aliran", "Proses utama", "Bentuk muka bumi"],
+            "rows": [
+              ["Hulu", "Curam, aliran deras", "Hakisan", "Lurah berbentuk V, air terjun, jeram"],
+              ["Tengah", "Kurang curam, aliran sederhana", "Pengangkutan", "Liku-liku sungai, lembah lebih luas"],
+              ["Hilir", "Landai, aliran perlahan", "Pemendapan", "Dataran banjir, tasik ladam, delta"]
+            ]
+          }
+        },
+        {
+          "heading": "Kepentingan sungai kepada manusia",
+          "body": [
+            "Sungai membekalkan air untuk minuman, pertanian dan industri. Sungai juga menjadi laluan pengangkutan, kawasan perikanan dan tempat rekreasi. Banyak bandar awal di Malaysia, termasuk Kuala Lumpur, bermula di pertemuan sungai.",
+            "Namun pembangunan dan pembuangan sampah boleh mencemarkan sungai. Pemuliharaan lembangan sungai penting supaya sungai kekal bersih untuk generasi akan datang."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Gunung tertinggi",
+          "problem": "Apakah gunung tertinggi di Malaysia, dan di negeri mana ia terletak?",
+          "steps": [
+            "Bandingkan ketinggian: Gunung Kinabalu 4 095 m, Gunung Tahan 2 187 m.",
+            "4 095 lebih tinggi daripada 2 187.",
+            "Gunung Kinabalu terletak di Sabah."
+          ],
+          "answer": "Gunung Kinabalu di Sabah."
+        },
+        {
+          "title": "Sungai terpanjang di Semenanjung",
+          "problem": "Apakah sungai terpanjang di Semenanjung Malaysia?",
+          "steps": [
+            "Perhatikan perkataan Semenanjung; Sarawak dan Sabah tidak termasuk.",
+            "Sungai Rajang lebih panjang tetapi ia di Sarawak.",
+            "Di Semenanjung, sungai terpanjang ialah Sungai Pahang."
+          ],
+          "answer": "Sungai Pahang."
+        },
+        {
+          "title": "Tempat terbentuknya delta",
+          "problem": "Di bahagian manakah sungai paling banyak memendapkan kelodak sehingga boleh membentuk delta?",
+          "steps": [
+            "Pemendapan berlaku apabila aliran air menjadi perlahan.",
+            "Aliran paling perlahan di kawasan landai berhampiran laut.",
+            "Kawasan ini ialah hilir sungai."
+          ],
+          "answer": "Hilir."
+        },
+        {
+          "title": "Mengenal pasti proses",
+          "problem": "Sebuah sungai mengalir deras di kawasan bukit dan membentuk lurah berbentuk V serta air terjun. Di bahagian manakah sungai ini dan apakah proses utamanya?",
+          "steps": [
+            "Aliran deras dan kawasan bukit menunjukkan cerun yang curam.",
+            "Lurah V dan air terjun terbentuk akibat hakisan ke bawah.",
+            "Ciri ini sepadan dengan hulu sungai."
+          ],
+          "answer": "Hulu sungai; proses utamanya ialah hakisan."
+        }
+      ],
+      "terms": [
+        ["bentuk muka bumi", "rupa permukaan bumi seperti gunung dan dataran", "地形"],
+        ["saliran", "sistem aliran air di sesuatu kawasan", "水系"],
+        ["lembangan sungai", "kawasan yang mengalirkan air ke sungai utama", "流域"],
+        ["hakisan", "proses mengikis dan membawa pergi tanah atau batuan", "侵蚀"],
+        ["pemendapan", "proses meninggalkan bahan seperti kelodak di tempat baharu", "沉积"],
+        ["delta", "tanah rendah berbentuk kipas di muara sungai hasil pemendapan", "三角洲"],
+        ["legeh", "kawasan tinggi yang memisahkan dua lembangan sungai", "分水岭"]
+      ],
+      "mistakes": [
+        "Mengatakan Gunung Tahan ialah gunung tertinggi di Malaysia. Ia tertinggi di Semenanjung sahaja; yang tertinggi di Malaysia ialah Gunung Kinabalu.",
+        "Menjawab Sungai Rajang bagi soalan tentang Semenanjung. Sungai Rajang di Sarawak; di Semenanjung jawapannya Sungai Pahang.",
+        "Menyangka delta terbentuk di hulu. Delta terbentuk di hilir, tempat aliran perlahan dan kelodak dimendapkan.",
+        "Mengelirukan hakisan dengan pemendapan. Hakisan mengikis; pemendapan meninggalkan bahan."
+      ],
+      "summary": [
+        "Bentuk muka bumi dibentuk oleh proses dalaman dan proses luaran.",
+        "Malaysia mempunyai tanah tinggi, tanah pamah dan pinggir laut.",
+        "Gunung Kinabalu ialah gunung tertinggi di Malaysia; Sungai Pahang sungai terpanjang di Semenanjung.",
+        "Hulu banyak menghakis, tengah mengangkut, hilir memendap.",
+        "Delta dan dataran banjir di hilir subur untuk pertanian."
+      ]
+    },
+    {
+      "lessonId": "j1-geografi-penduduk",
+      "addedOn": "2026-12-12",
+      "hook": "Mengapakah jalan di Kuala Lumpur sesak setiap pagi, sedangkan di pedalaman Sarawak rumah-rumah terletak berjauhan? Pelajaran ini menerangkan taburan dan kepadatan penduduk Malaysia, cara mengiranya, serta jenis dan fungsi petempatan.",
+      "sections": [
+        {
+          "heading": "Taburan penduduk",
+          "body": [
+            "Taburan penduduk ialah pola penyebaran penduduk di sesuatu kawasan. Penduduk Malaysia tidak tersebar sekata. Menurut Jabatan Perangkaan Malaysia, penduduk Malaysia dianggarkan kira-kira 34.2 juta orang pada tahun 2025.",
+            "Taburan penduduk dibahagikan kepada tiga jenis: padat, sederhana dan jarang. Kawasan padat mempunyai ramai penduduk dalam keluasan yang kecil, manakala kawasan jarang mempunyai sedikit penduduk dalam keluasan yang besar."
+          ],
+          "table": {
+            "caption": "Jenis taburan penduduk",
+            "headers": ["Jenis", "Ciri", "Contoh kawasan"],
+            "rows": [
+              ["Padat", "Ramai penduduk, banyak bangunan dan kemudahan", "Lembah Klang (Kuala Lumpur dan Selangor), Pulau Pinang"],
+              ["Sederhana", "Penduduk tidak terlalu ramai, campuran bandar kecil dan kampung", "Kawasan pertanian di dataran dan bandar kecil"],
+              ["Jarang", "Sedikit penduduk, rumah berjauhan", "Kawasan pedalaman yang bergunung dan berhutan di Sarawak, Sabah dan Pahang"]
+            ]
+          }
+        },
+        {
+          "heading": "Faktor yang mempengaruhi taburan penduduk",
+          "body": [
+            "Faktor fizikal ialah keadaan semula jadi, manakala faktor manusia berkaitan ekonomi dan pembangunan. Kedua-duanya bekerjasama menentukan di mana orang tinggal."
+          ],
+          "bullets": [
+            "Bentuk muka bumi: kawasan pamah lebih mudah dibangunkan berbanding kawasan bergunung.",
+            "Sumber air dan tanah subur: menarik penduduk untuk bertani dan tinggal.",
+            "Peluang pekerjaan: bandar mempunyai kilang, pejabat dan perniagaan.",
+            "Kemudahan: sekolah, hospital, pusat membeli-belah dan internet.",
+            "Jaringan pengangkutan: jalan raya, lebuh raya, LRT, MRT dan pelabuhan.",
+            "Sejarah: bandar seperti Kuala Lumpur dan Ipoh berkembang daripada kegiatan perlombongan bijih timah."
+          ],
+          "note": "Bandar utama padat kerana terdapat banyak peluang pekerjaan dan kemudahan."
+        },
+        {
+          "heading": "Kepadatan penduduk",
+          "body": [
+            "Kepadatan penduduk menunjukkan purata bilangan orang bagi setiap kilometer persegi (km²). Ia membolehkan kita membandingkan kawasan yang berlainan saiz.",
+            "Rumusnya: kepadatan penduduk = jumlah penduduk ÷ keluasan kawasan (km²). Unitnya ialah orang sekilometer persegi.",
+            "Sebagai contoh, keluasan Malaysia kira-kira 330 803 km². Dengan penduduk kira-kira 34.2 juta, kepadatan purata Malaysia ialah kira-kira 103 orang sekilometer persegi. Namun angka purata ini menyembunyikan perbezaan besar: Kuala Lumpur sangat padat, manakala Sarawak sangat jarang."
+          ],
+          "note": "Bahagi penduduk dengan keluasan, bukan keluasan dengan penduduk."
+        },
+        {
+          "heading": "Jenis dan pola petempatan",
+          "body": [
+            "Petempatan ialah tempat manusia tinggal dan menjalankan kegiatan. Petempatan bandar mempunyai penduduk yang ramai dan padat serta kegiatan utama dalam perkhidmatan, perniagaan dan perindustrian. Petempatan luar bandar lebih kecil, dan penduduknya banyak terlibat dalam pertanian, perikanan atau perhutanan.",
+            "Pola petempatan menunjukkan susunan rumah. Pola berjajar terbentuk di sepanjang jalan, sungai atau pantai. Pola berkelompok terbentuk apabila rumah berkumpul di sekitar sesuatu tumpuan seperti persimpangan jalan atau sumber air. Pola berselerak terdapat di kawasan pertanian atau pedalaman, dengan rumah yang berjauhan."
+          ]
+        },
+        {
+          "heading": "Fungsi petempatan",
+          "body": [
+            "Setiap petempatan mempunyai fungsi utama. Fungsi ini biasanya berkait dengan kemudahan yang terdapat di situ."
+          ],
+          "table": {
+            "caption": "Contoh fungsi petempatan di Malaysia",
+            "headers": ["Fungsi", "Contoh", "Kemudahan yang berkaitan"],
+            "rows": [
+              ["Pentadbiran", "Putrajaya", "Pejabat kerajaan dan kementerian"],
+              ["Pelabuhan", "Pelabuhan Klang", "Dermaga, gudang dan kontena"],
+              ["Pelancongan", "Cameron Highlands, Langkawi", "Hotel, tempat menarik dan pengangkutan pelancong"],
+              ["Perdagangan dan kewangan", "Kuala Lumpur", "Bank, pejabat dan pusat beli-belah"]
+            ]
+          }
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sebab bandar padat",
+          "problem": "Mengapakah kawasan bandar utama di Malaysia biasanya berpenduduk padat?",
+          "steps": [
+            "Fikirkan faktor yang menarik penduduk.",
+            "Bandar mempunyai kilang, pejabat dan perniagaan, jadi banyak pekerjaan.",
+            "Bandar juga mempunyai sekolah, hospital dan pengangkutan awam."
+          ],
+          "answer": "Terdapat banyak peluang pekerjaan dan kemudahan."
+        },
+        {
+          "title": "Mengira kepadatan penduduk",
+          "problem": "Sebuah daerah mempunyai 120 000 penduduk dan keluasan 400 km persegi. Berapakah kepadatan penduduknya?",
+          "steps": [
+            "Rumus: kepadatan = jumlah penduduk ÷ keluasan.",
+            "Gantikan nilai: 120 000 ÷ 400.",
+            "120 000 ÷ 400 = 300."
+          ],
+          "answer": "300 orang sekilometer persegi."
+        },
+        {
+          "title": "Membandingkan dua daerah",
+          "problem": "Daerah A ada 250 000 penduduk dalam 500 km². Daerah B ada 120 000 penduduk dalam 400 km². Daerah manakah lebih padat?",
+          "steps": [
+            "Daerah A: 250 000 ÷ 500 = 500 orang sekilometer persegi.",
+            "Daerah B: 120 000 ÷ 400 = 300 orang sekilometer persegi.",
+            "Bandingkan: 500 lebih besar daripada 300."
+          ],
+          "answer": "Daerah A lebih padat walaupun keluasannya lebih besar."
+        },
+        {
+          "title": "Mengenal pasti kawasan jarang",
+          "problem": "Kawasan manakah berkemungkinan besar mempunyai taburan penduduk jarang: pusat bandar Kuala Lumpur, dataran pantai barat Selangor, atau kawasan pedalaman Sarawak yang bergunung dan berhutan?",
+          "steps": [
+            "Kuala Lumpur dan Selangor mempunyai banyak pekerjaan dan kemudahan, jadi padat.",
+            "Kawasan bergunung dan berhutan sukar dibina jalan dan bangunan.",
+            "Kemudahan dan pekerjaan di kawasan itu sedikit."
+          ],
+          "answer": "Kawasan pedalaman Sarawak yang bergunung dan berhutan."
+        }
+      ],
+      "terms": [
+        ["taburan penduduk", "pola penyebaran penduduk", "人口分布"],
+        ["kepadatan penduduk", "purata bilangan orang bagi setiap kilometer persegi", "人口密度"],
+        ["petempatan bandar", "petempatan dengan penduduk padat dan fungsi bandar", "城市聚落"],
+        ["petempatan luar bandar", "petempatan kecil yang banyak terlibat dalam pertanian", "乡村聚落"],
+        ["pola berjajar", "rumah tersusun di sepanjang jalan, sungai atau pantai", "线状聚落"],
+        ["fungsi petempatan", "peranan utama sesuatu petempatan", "聚落功能"]
+      ],
+      "mistakes": [
+        "Membahagi keluasan dengan penduduk (400 ÷ 120 000). Rumus yang betul: penduduk ÷ keluasan.",
+        "Lupa menulis unit. Jawapan kepadatan mesti ada unit orang sekilometer persegi.",
+        "Menyangka kawasan yang lebih luas pasti lebih ramai penduduk. Bandingkan kepadatan, bukan keluasan.",
+        "Memberi satu faktor sahaja. Taburan penduduk dipengaruhi faktor fizikal dan faktor manusia."
+      ],
+      "summary": [
+        "Taburan penduduk Malaysia tidak sekata: padat, sederhana dan jarang.",
+        "Bandar padat kerana peluang pekerjaan, kemudahan dan pengangkutan.",
+        "Kepadatan penduduk = jumlah penduduk ÷ keluasan (orang sekilometer persegi).",
+        "Pola petempatan boleh berjajar, berkelompok atau berselerak.",
+        "Setiap petempatan mempunyai fungsi seperti pentadbiran, pelabuhan atau pelancongan."
+      ]
+    },
+    {
+      "lessonId": "j1-geografi-asean",
+      "addedOn": "2026-12-12",
+      "hook": "Malaysia berjiran dengan negara-negara yang berkongsi cuaca panas, nasi sebagai makanan utama dan sungai-sungai besar. Dalam pelajaran ini, anda akan membandingkan tanah besar dan kepulauan Asia Tenggara serta menjelaskan mengapa penduduk tertumpu di kawasan tertentu.",
+      "sections": [
+        {
+          "heading": "Kedudukan Asia Tenggara",
+          "body": [
+            "Asia Tenggara terletak di antara benua Asia dengan benua Australia, serta di antara Lautan Hindi dengan Lautan Pasifik. Kebanyakan kawasannya berada berhampiran Khatulistiwa.",
+            "Asia Tenggara terdiri daripada sebelas negara. Pada Oktober 2025, Timor-Leste menjadi anggota ke-11 ASEAN, jadi kini semua negara Asia Tenggara ialah anggota ASEAN.",
+            "Asia Tenggara dibahagikan kepada dua kawasan: tanah besar dan kepulauan. Malaysia istimewa kerana Semenanjung Malaysia berada di tanah besar, manakala Sabah dan Sarawak berada di Pulau Borneo."
+          ],
+          "table": {
+            "caption": "Negara di tanah besar dan kepulauan Asia Tenggara",
+            "headers": ["Kawasan", "Negara", "Ciri utama"],
+            "rows": [
+              ["Tanah besar", "Myanmar, Thailand, Laos, Kemboja, Vietnam", "Daratan bersambung dengan benua Asia, banjaran dan sungai besar"],
+              ["Kepulauan", "Indonesia, Filipina, Singapura, Brunei, Timor-Leste", "Ribuan pulau, laut di antara pulau, banyak gunung berapi"],
+              ["Kedua-duanya", "Malaysia", "Semenanjung di tanah besar; Sabah dan Sarawak di Borneo"]
+            ]
+          }
+        },
+        {
+          "heading": "Persamaan: iklim tropika",
+          "body": [
+            "Secara umum, Asia Tenggara mengalami iklim tropika yang panas dan lembap. Suhu tinggi sepanjang tahun kerana kawasan ini dekat dengan Khatulistiwa dan menerima cahaya matahari yang terik.",
+            "Hujan turun dengan banyak, dan angin monsun mempengaruhi musim hujan. Di Malaysia, Monsun Timur Laut biasanya membawa hujan lebat ke pantai timur Semenanjung pada hujung tahun. Kawasan yang lebih jauh dari Khatulistiwa, seperti bahagian utara Myanmar dan Thailand, mempunyai musim kering yang lebih jelas.",
+            "Iklim panas dan lembap menyokong hutan hujan tropika dan sesuai untuk tanaman seperti padi, kelapa sawit dan getah."
+          ]
+        },
+        {
+          "heading": "Perbezaan: bentuk muka bumi",
+          "body": [
+            "Tanah besar Asia Tenggara mempunyai banjaran gunung yang memanjang dari utara ke selatan dan sungai-sungai besar yang mengalir di antaranya. Sungai-sungai ini membentuk lembah dan delta yang luas di hilirnya.",
+            "Kawasan kepulauan terdiri daripada ribuan pulau. Indonesia dan Filipina terletak di Lingkaran Api Pasifik, jadi terdapat banyak gunung berapi dan gempa bumi. Abu gunung berapi menghasilkan tanah yang subur.",
+            "Laos ialah satu-satunya negara Asia Tenggara yang tidak mempunyai pantai, kerana ia dikelilingi oleh negara lain di tanah besar."
+          ],
+          "table": {
+            "caption": "Sungai utama di tanah besar Asia Tenggara",
+            "headers": ["Sungai", "Negara utama", "Kawasan delta atau lembah"],
+            "rows": [
+              ["Sungai Mekong", "Melalui Laos, Thailand, Kemboja dan Vietnam", "Delta Mekong di selatan Vietnam"],
+              ["Sungai Chao Phraya", "Thailand", "Lembah dan delta di sekitar Bangkok"],
+              ["Sungai Irrawaddy", "Myanmar", "Delta Irrawaddy di selatan Myanmar"],
+              ["Sungai Merah", "Vietnam", "Delta di utara Vietnam"]
+            ]
+          }
+        },
+        {
+          "heading": "Penduduk dan petempatan",
+          "body": [
+            "Penduduk Asia Tenggara tertumpu di lembah sungai, delta dan dataran pantai. Kawasan ini mempunyai tanah aluvium yang subur, bekalan air yang cukup untuk sawah padi dan mudah dihubungkan dengan jalan atau sungai.",
+            "Delta Mekong di selatan Vietnam ialah contoh terbaik: tanahnya subur, sawah padi luas dan petempatannya padat. Pulau Jawa di Indonesia juga sangat padat kerana tanah gunung berapinya subur.",
+            "Sebaliknya, kawasan pergunungan dan hutan tebal di pedalaman mempunyai penduduk yang jarang kerana sukar dihubungkan dan kurang sesuai untuk pertanian besar-besaran."
+          ],
+          "note": "Tanah subur + air + pengangkutan = penduduk padat di lembah sungai dan delta."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Negara tanah besar",
+          "problem": "Antara negara berikut, yang manakah terletak di tanah besar Asia Tenggara: Indonesia, Filipina atau Thailand?",
+          "steps": [
+            "Indonesia dan Filipina terdiri daripada ribuan pulau, jadi negara kepulauan.",
+            "Thailand bersambung dengan Myanmar, Laos, Kemboja dan Semenanjung Malaysia melalui daratan."
+          ],
+          "answer": "Thailand."
+        },
+        {
+          "title": "Iklim Asia Tenggara",
+          "problem": "Secara umumnya, apakah jenis iklim di Asia Tenggara? Berikan satu sebab.",
+          "steps": [
+            "Kebanyakan Asia Tenggara terletak dekat Khatulistiwa.",
+            "Kawasan dekat Khatulistiwa menerima cahaya matahari terik sepanjang tahun, jadi suhunya tinggi.",
+            "Hujan yang banyak menjadikan udara lembap."
+          ],
+          "answer": "Tropika yang panas dan lembap, kerana kedudukannya berhampiran Khatulistiwa."
+        },
+        {
+          "title": "Delta yang subur",
+          "problem": "Delta sungai yang subur di selatan Vietnam menyokong penanaman padi dan petempatan yang padat. Apakah sungai itu?",
+          "steps": [
+            "Sungai Merah membentuk delta di utara Vietnam, jadi bukan jawapannya.",
+            "Sungai yang bermuara di selatan Vietnam selepas melalui Laos, Thailand dan Kemboja ialah Sungai Mekong."
+          ],
+          "answer": "Sungai Mekong."
+        },
+        {
+          "title": "Menjelaskan lokasi petempatan",
+          "problem": "Mengapakah petempatan di tanah besar Asia Tenggara banyak terdapat di lembah sungai berbanding di kawasan pergunungan?",
+          "steps": [
+            "Lembah sungai dan delta mempunyai tanah aluvium yang subur.",
+            "Air sungai mencukupi untuk sawah padi.",
+            "Sungai dan dataran memudahkan pengangkutan.",
+            "Kawasan pergunungan curam, berhutan dan sukar dihubungkan."
+          ],
+          "answer": "Lembah sungai menyediakan tanah subur, air dan pengangkutan, jadi lebih ramai penduduk tinggal di situ."
+        }
+      ],
+      "terms": [
+        ["tanah besar", "kawasan daratan utama yang bersambung", "大陆"],
+        ["kepulauan", "kumpulan pulau dalam satu wilayah", "群岛"],
+        ["iklim tropika", "iklim panas dan lembap sepanjang tahun", "热带气候"],
+        ["monsun", "angin bermusim yang membawa musim hujan", "季风"],
+        ["delta", "tanah rendah yang subur di muara sungai", "三角洲"],
+        ["Khatulistiwa", "garis lintang 0° yang membahagi bumi kepada utara dan selatan", "赤道"]
+      ],
+      "mistakes": [
+        "Meletakkan Indonesia atau Filipina di tanah besar. Kedua-duanya negara kepulauan.",
+        "Mengatakan seluruh Malaysia di tanah besar. Hanya Semenanjung di tanah besar; Sabah dan Sarawak di Borneo.",
+        "Mengelirukan Delta Mekong (selatan Vietnam) dengan delta Sungai Merah (utara Vietnam).",
+        "Menyatakan iklim Asia Tenggara sejuk atau kering. Iklimnya tropika, panas dan lembap."
+      ],
+      "summary": [
+        "Asia Tenggara ada sebelas negara, terbahagi kepada tanah besar dan kepulauan.",
+        "Malaysia berada di kedua-dua kawasan: Semenanjung di tanah besar, Sabah dan Sarawak di Borneo.",
+        "Persamaan utama ialah iklim tropika yang panas dan lembap.",
+        "Tanah besar ada banjaran dan sungai besar; kepulauan ada banyak pulau dan gunung berapi.",
+        "Penduduk padat di lembah sungai dan delta yang subur seperti Delta Mekong."
+      ]
+    },
+    {
+      "lessonId": "j1-geografi-water-waste",
+      "addedOn": "2026-12-12",
+      "hook": "Setiap kali anda membuka paip di rumah, air itu sudah melalui perjalanan panjang dari hutan, sungai dan loji rawatan. Dalam pelajaran ini, anda akan belajar bagaimana air bersih sampai ke rumah, cara menjimatkannya, dan cara mengurangkan sisa domestik dari punca.",
+      "sections": [
+        {
+          "heading": "Sumber air",
+          "body": [
+            "Air bersih berasal daripada kitaran air: air menyejat dari laut, membentuk awan, turun sebagai hujan, lalu mengalir ke sungai atau meresap ke dalam tanah.",
+            "Sumber air terbahagi kepada air permukaan (sungai, tasik dan empangan) dan air bawah tanah (air yang tersimpan di dalam lapisan tanah dan batuan). Di Malaysia, kebanyakan bekalan air paip diambil daripada sungai dan empangan.",
+            "Kawasan tadahan ialah kawasan, biasanya tanah tinggi berhutan, yang mengumpul air hujan dan mengalirkannya ke sungai atau takungan. Hutan di kawasan tadahan menahan tanah daripada terhakis dan memastikan air yang mengalir lebih bersih."
+          ],
+          "note": "Kawasan tadahan perlu dipelihara untuk memastikan bekalan air bersih yang mencukupi."
+        },
+        {
+          "heading": "Rantaian bekalan air bersih",
+          "body": [
+            "Air mentah dari sungai atau empangan belum selamat untuk diminum. Air itu dihantar dahulu ke loji rawatan air sebelum disalurkan ke rumah.",
+            "Rantaian lengkapnya: kawasan tadahan → sungai atau empangan → loji rawatan air → tangki simpanan → paip agihan → rumah, sekolah dan kilang."
+          ],
+          "table": {
+            "caption": "Peringkat utama dalam loji rawatan air konvensional",
+            "headers": ["Peringkat", "Apa yang berlaku"],
+            "rows": [
+              ["Pengudaraan", "Air dicampur dengan udara untuk membuang gas dan bau serta mengoksidakan besi"],
+              ["Pengentalan dan penggumpalan", "Bahan kimia ditambah supaya zarah kecil bergumpal menjadi lebih besar"],
+              ["Pemendapan", "Gumpalan yang berat mendap ke dasar tangki"],
+              ["Penurasan", "Air ditapis melalui lapisan pasir dan batu kelikir"],
+              ["Pengklorinan", "Klorin ditambah untuk membunuh bakteria berbahaya"],
+              ["Pelarasan pH dan pemfluoridaan", "Kapur menyeimbangkan keasidan; fluorida membantu mencegah kerosakan gigi"]
+            ]
+          }
+        },
+        {
+          "heading": "Ancaman dan penjimatan air",
+          "body": [
+            "Bekalan air boleh terganggu apabila hutan di kawasan tadahan ditebang, sungai dicemari sisa kilang atau sampah, dan apabila kemarau berpanjangan. Air yang tercemar lebih sukar dan lebih mahal untuk dirawat.",
+            "Setiap orang boleh membantu menjimatkan air di rumah dan di sekolah."
+          ],
+          "bullets": [
+            "Tutup paip semasa memberus gigi atau menyabun tangan.",
+            "Mandi dengan pancuran air dalam masa yang singkat.",
+            "Laporkan atau baiki paip yang bocor dengan segera.",
+            "Gunakan semula air basuhan sayur untuk menyiram pokok.",
+            "Jangan buang minyak masak atau sampah ke dalam longkang dan sungai."
+          ]
+        },
+        {
+          "heading": "Sisa domestik",
+          "body": [
+            "Sisa domestik ialah buangan daripada aktiviti rumah tangga, seperti sisa makanan, plastik, kertas, kaca, tin aluminium dan sisa berbahaya seperti bateri. Sisa yang tidak diurus boleh menyumbat longkang, mencemarkan sungai dan menjadi tempat pembiakan nyamuk.",
+            "Di Malaysia, pengasingan sisa di punca diwajibkan di negeri-negeri yang menerima pakai Akta Pengurusan Sisa Pepejal dan Pembersihan Awam 2007. Pengasingan sisa di punca bermaksud isi rumah mengasingkan bahan kitar semula daripada sisa lain sebelum dikutip."
+          ]
+        },
+        {
+          "heading": "Hierarki pengurusan sisa",
+          "body": [
+            "Tidak semua tindakan sama berkesan. Tindakan di bahagian atas hierarki mencegah sisa lebih awal, jadi lebih baik untuk alam sekitar.",
+            "Kitar semula penting, tetapi ia tetap memerlukan tenaga dan pengangkutan. Cara terbaik ialah tidak menghasilkan sisa sejak awal, contohnya membawa beg sendiri supaya tidak perlu beg plastik baharu."
+          ],
+          "table": {
+            "caption": "Hierarki kurangkan, guna semula dan kitar semula",
+            "headers": ["Tahap", "Maksud", "Contoh"],
+            "rows": [
+              ["1. Kurangkan (paling berkesan)", "Elakkan menghasilkan sisa", "Bawa beg dan botol air sendiri; beli mengikut keperluan"],
+              ["2. Guna semula", "Gunakan barang sekali lagi", "Gunakan balang kaca sebagai bekas alat tulis"],
+              ["3. Kitar semula", "Proses bahan menjadi barang baharu", "Asingkan kertas, plastik, tin dan kaca"],
+              ["4. Pelupusan (pilihan terakhir)", "Buang ke tapak pelupusan", "Sisa yang tidak boleh dikitar semula"]
+            ]
+          }
+        }
+      ],
+      "examples": [
+        {
+          "title": "Kepentingan kawasan tadahan",
+          "problem": "Mengapakah kawasan tadahan air perlu dipelihara?",
+          "steps": [
+            "Kawasan tadahan mengumpul air hujan dan mengalirkannya ke sungai atau empangan.",
+            "Hutan menahan tanah daripada terhakis, jadi air tidak keruh.",
+            "Jika hutan ditebang, air berkurang dan menjadi tercemar."
+          ],
+          "answer": "Untuk memastikan bekalan air bersih yang mencukupi."
+        },
+        {
+          "title": "Ke mana air mentah dihantar",
+          "problem": "Selepas air diambil dari sungai atau empangan, ke manakah air itu dihantar dahulu sebelum disalurkan ke rumah?",
+          "steps": [
+            "Air mentah mengandungi kelodak dan bakteria.",
+            "Ia perlu dirawat melalui pemendapan, penurasan dan pengklorinan.",
+            "Proses ini berlaku di loji rawatan air."
+          ],
+          "answer": "Loji rawatan air."
+        },
+        {
+          "title": "Mencegah sisa sejak awal",
+          "problem": "Tindakan manakah paling berkesan untuk mencegah sisa sejak awal: mengitar semula beg plastik, membuang beg plastik ke dalam tong sampah, atau membawa beg sendiri supaya tidak perlu beg plastik baharu?",
+          "steps": [
+            "Kitar semula berlaku selepas sisa sudah dihasilkan.",
+            "Membuang ke tong sampah ialah pelupusan, pilihan terakhir.",
+            "Membawa beg sendiri bermaksud beg plastik baharu tidak dihasilkan langsung, iaitu tahap kurangkan."
+          ],
+          "answer": "Membawa beg sendiri supaya tidak perlu beg plastik baharu."
+        },
+        {
+          "title": "Mengira air yang dijimatkan",
+          "problem": "Katakan pancuran air di rumah mengalirkan 10 liter air seminit. Jika Mei Ling mengurangkan masa mandinya daripada 10 minit kepada 5 minit setiap hari, berapa liter air dijimatkan dalam seminggu?",
+          "steps": [
+            "Air sebelum: 10 × 10 = 100 liter sehari.",
+            "Air selepas: 10 × 5 = 50 liter sehari.",
+            "Jimat sehari: 100 − 50 = 50 liter.",
+            "Jimat seminggu: 50 × 7 = 350 liter."
+          ],
+          "answer": "350 liter air dijimatkan dalam seminggu."
+        }
+      ],
+      "terms": [
+        ["kawasan tadahan", "kawasan yang mengumpul air ke sungai atau takungan", "集水区"],
+        ["loji rawatan air", "tempat air mentah dibersihkan sebelum diagihkan", "滤水厂"],
+        ["sisa domestik", "buangan daripada aktiviti rumah tangga", "家庭废物"],
+        ["kitar semula", "memproses bahan terpakai menjadi barang baharu", "回收再利用"],
+        ["pengasingan sisa di punca", "mengasingkan bahan kitar semula di rumah sebelum dikutip", "垃圾分类"],
+        ["air bawah tanah", "air yang tersimpan di dalam lapisan tanah dan batuan", "地下水"]
+      ],
+      "mistakes": [
+        "Menyangka air sungai terus disalurkan ke rumah. Air mesti dirawat di loji rawatan air dahulu.",
+        "Menganggap kitar semula sebagai cara terbaik. Mengurangkan sisa dari punca lebih berkesan.",
+        "Memilih membuang sampah ke dalam tong sebagai cara mencegah sisa. Itu pelupusan, bukan pencegahan.",
+        "Melupakan peranan hutan di kawasan tadahan. Hutan menjaga kuantiti dan kebersihan air."
+      ],
+      "summary": [
+        "Kawasan tadahan mengumpul air hujan dan perlu dipelihara.",
+        "Air mentah dari sungai atau empangan dirawat di loji rawatan air sebelum sampai ke rumah.",
+        "Rawatan air termasuk pemendapan, penurasan dan pengklorinan.",
+        "Hierarki sisa: kurangkan, guna semula, kitar semula, kemudian pelupusan.",
+        "Membawa beg sendiri ialah contoh mencegah sisa sejak awal."
+      ]
+    }
+  ]
+}

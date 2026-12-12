@@ -167,3 +167,36 @@ export type AppRoute =
   | 'parent'
   | 'settings';
 
+
+/** A detailed lesson shown before a lesson's questions. Files: src/content/lessons/<subjectId>.json */
+export interface GuideTable {
+  caption?: string;
+  headers: string[];
+  rows: string[][];
+}
+
+export interface GuideSection {
+  heading: string;
+  body: string[];
+  bullets?: string[];
+  table?: GuideTable;
+  note?: string;
+}
+
+export interface GuideExample {
+  title: string;
+  problem: string;
+  steps: string[];
+  answer: string;
+}
+
+export interface LessonGuide {
+  lessonId: string;
+  addedOn: string;
+  hook: string;
+  sections: GuideSection[];
+  examples: GuideExample[];
+  terms: Array<[string, string, string?]>;
+  mistakes: string[];
+  summary: string[];
+}

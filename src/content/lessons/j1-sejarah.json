@@ -1,0 +1,655 @@
+{
+  "subjectId": "j1-sejarah",
+  "guides": [
+    {
+      "lessonId": "j1-sejarah-ilmu",
+      "addedOn": "2026-12-12",
+      "hook": "Setiap bangunan lama di Kuala Lumpur, setiap gambar lama datuk nenek dan setiap artifak di Muzium Negara menyimpan cerita tentang masa lalu. Dalam pelajaran ini, anda akan belajar cara ahli sejarah menyiasat masa lalu: memilih sumber, menyusun peristiwa mengikut masa dan membuat tafsiran berdasarkan bukti.",
+      "sections": [
+        {
+          "heading": "Apakah sejarah?",
+          "body": [
+            "Sejarah ialah kajian tentang peristiwa yang berlaku pada masa lalu. Ahli sejarah bukan sekadar menghafal tarikh. Mereka bertanya apa yang berlaku, mengapa ia berlaku, apa yang berubah dan apa yang kekal sama (kesinambungan) hingga hari ini.",
+            "Perkataan sejarah dikaitkan dengan perkataan Arab syajaratun yang bermaksud pokok, iaitu seperti salasilah keturunan yang bercabang. Perkataan Inggeris history pula berasal daripada perkataan Yunani historia yang bermaksud penyelidikan atau penyiasatan.",
+            "Herodotus, seorang penulis Yunani, sering digelar Bapa Sejarah kerana beliau menyiasat dan mencatat peristiwa secara teratur. Ibn Khaldun pula terkenal kerana menekankan bahawa setiap cerita tentang masa lalu mesti diperiksa dengan teliti sebelum dipercayai."
+          ],
+          "note": "Sejarah = masa lalu + bukti + tafsiran. Tanpa bukti, sesuatu cerita hanyalah andaian."
+        },
+        {
+          "heading": "Sumber primer dan sumber sekunder",
+          "body": [
+            "Sumber primer ialah bahan asal yang dihasilkan pada zaman peristiwa itu berlaku atau oleh orang yang terlibat secara langsung. Contohnya surat yang ditulis oleh seorang pedagang pada zaman itu, catatan harian, dokumen rasmi, gambar asal, batu bersurat dan artifak.",
+            "Sumber sekunder pula ialah bahan yang ditulis kemudian oleh orang yang tidak mengalami peristiwa itu. Penulisnya mengkaji sumber primer, lalu menghuraikan dan mentafsirnya. Buku teks, buku rujukan, artikel jurnal dan dokumentari ialah sumber sekunder.",
+            "Contoh sumber primer di Malaysia ialah Batu Bersurat Terengganu. Batu ini dari abad ke-14, ditulis dalam tulisan Jawi dan ditemui di Kuala Berang, Terengganu. Pada tahun 2009, UNESCO menyenaraikannya dalam Daftar Ingatan Dunia (Memory of the World)."
+          ],
+          "table": {
+            "caption": "Membezakan sumber primer dan sekunder",
+            "headers": ["Ciri", "Sumber primer", "Sumber sekunder"],
+            "rows": [
+              ["Bila dihasilkan", "Pada zaman peristiwa itu", "Selepas peristiwa itu"],
+              ["Siapa yang menghasilkan", "Orang yang terlibat atau menyaksikan", "Pengkaji yang membaca sumber lain"],
+              ["Contoh bertulis", "Surat, diari, dokumen rasmi, batu bersurat", "Buku teks, buku rujukan, artikel"],
+              ["Contoh bukan bertulis", "Artifak, gambar asal, rakaman asal", "Dokumentari, model replika"],
+              ["Kelebihan", "Maklumat asli dan terus daripada zaman itu", "Lebih mudah difahami dan merangkumi banyak sumber"]
+            ]
+          }
+        },
+        {
+          "heading": "Kaedah mengkaji sejarah",
+          "body": [
+            "Ahli sejarah mengumpul maklumat melalui beberapa kaedah. Setiap kaedah ada kekuatan dan kelemahan, jadi lebih baik menggunakan lebih daripada satu kaedah dan membandingkan hasilnya."
+          ],
+          "bullets": [
+            "Kaedah lisan: mendengar tradisi lisan, cerita rakyat atau menemu bual orang yang mengalami peristiwa itu.",
+            "Kaedah bertulis: membaca dokumen, surat, akhbar lama, manuskrip dan buku di arkib atau perpustakaan.",
+            "Kaedah arkeologi: mengkaji artifak dan tapak lama yang digali, seperti alat batu dan tembikar.",
+            "Lawatan: melawat muzium, tapak sejarah dan bangunan bersejarah untuk melihat bukti secara langsung."
+          ],
+          "note": "Tradisi lisan mudah berubah apabila diceritakan dari generasi ke generasi, jadi bandingkan dengan sumber bertulis atau artifak."
+        },
+        {
+          "heading": "Masa dan kronologi",
+          "body": [
+            "Kronologi ialah susunan peristiwa mengikut urutan masa, daripada yang paling awal kepada yang paling akhir. Dengan kronologi, kita dapat melihat sebab dan akibat: peristiwa yang berlaku dahulu boleh mempengaruhi peristiwa kemudian.",
+            "Tahun dikira berdasarkan kalendar Masihi. SM bermaksud Sebelum Masihi dan M bermaksud Masihi. Bagi tahun SM, nombor yang lebih besar adalah lebih awal; contohnya 3000 SM lebih awal daripada 1000 SM.",
+            "Unit masa yang penting ialah dekad (10 tahun), abad (100 tahun) dan alaf (1000 tahun). Abad pertama Masihi ialah tahun 1 hingga 100, jadi abad ke-16 ialah tahun 1501 hingga 1600.",
+            "Cara cepat mencari abad: buang dua digit terakhir, kemudian tambah 1. Contohnya 1511: buang 11 menjadi 15, tambah 1 menjadi abad ke-16. Tetapi bagi tahun yang berakhir dengan 00, abadnya ialah dua digit pertama sahaja; contohnya tahun 2000 ialah abad ke-20."
+          ],
+          "table": {
+            "caption": "Menukar tahun kepada abad",
+            "headers": ["Tahun", "Peristiwa", "Abad"],
+            "rows": [
+              ["1301 hingga 1400", "Batu Bersurat Terengganu diukir dalam tulisan Jawi", "Ke-14"],
+              ["1511", "Portugis menawan Melaka", "Ke-16"],
+              ["1641", "Belanda menawan Melaka daripada Portugis", "Ke-17"],
+              ["1957", "Persekutuan Tanah Melayu mencapai kemerdekaan", "Ke-20"],
+              ["2026", "Tahun semasa", "Ke-21"]
+            ]
+          }
+        },
+        {
+          "heading": "Bukti, fakta dan tafsiran",
+          "body": [
+            "Fakta ialah maklumat yang boleh dibuktikan dengan sumber, contohnya Portugis menawan Melaka pada tahun 1511. Pendapat pula ialah pandangan peribadi yang tidak boleh dibuktikan, contohnya ayat yang mengatakan sesuatu zaman itu paling hebat.",
+            "Tafsiran ialah penjelasan ahli sejarah tentang maksud bukti. Dua ahli sejarah mungkin mentafsir bukti yang sama secara berbeza. Tafsiran yang baik sentiasa disokong oleh bukti, menyebut sumbernya dan adil kepada semua pihak.",
+            "Artifak memberi bukti material, iaitu benda yang boleh dilihat dan dipegang. Namun artifak tidak boleh bercakap. Kita perlu membuat inferens, iaitu kesimpulan yang munasabah berdasarkan bukti, dan menyemaknya dengan sumber lain."
+          ]
+        },
+        {
+          "heading": "Mengapakah kita belajar sejarah?",
+          "body": [
+            "Sejarah membantu kita memahami asal usul masyarakat dan negara kita, menghargai warisan pelbagai kaum di Malaysia dan belajar daripada kejayaan serta kesilapan masa lalu. Sejarah juga melatih kita berfikir secara kritis: bertanya, menilai sumber dan tidak mudah percaya kepada berita yang tidak disokong bukti."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Mengenal pasti sumber primer",
+          "problem": "Seorang murid mengkaji perdagangan di Melaka pada abad ke-15. Dia ada tiga bahan: (a) buku teks yang diterbitkan pada tahun 2020, (b) surat yang ditulis oleh seorang pedagang yang berada di Melaka pada zaman itu, (c) dokumentari televisyen. Yang manakah sumber primer?",
+          "steps": [
+            "Tanya: bahan mana yang dihasilkan pada zaman peristiwa itu oleh orang yang terlibat?",
+            "Buku teks tahun 2020 ditulis lama selepas abad ke-15, jadi ia sumber sekunder.",
+            "Dokumentari juga dihasilkan kemudian, jadi ia sumber sekunder.",
+            "Surat pedagang itu ditulis pada zaman itu oleh orang yang berada di Melaka."
+          ],
+          "answer": "(b) Surat yang ditulis oleh seorang pedagang pada zaman peristiwa itu ialah sumber primer."
+        },
+        {
+          "title": "Menentukan abad",
+          "problem": "Portugis menawan Melaka pada tahun 1511. Tahun 1511 berada dalam abad ke berapa?",
+          "steps": [
+            "Abad ke-16 merangkumi tahun 1501 hingga 1600.",
+            "Cara cepat: buang dua digit terakhir 1511 menjadi 15.",
+            "Tambah 1: 15 + 1 = 16."
+          ],
+          "answer": "Tahun 1511 berada dalam abad ke-16."
+        },
+        {
+          "title": "Menyusun peristiwa mengikut kronologi",
+          "problem": "Susun peristiwa ini mengikut kronologi: kemerdekaan Persekutuan Tanah Melayu (1957), Portugis menawan Melaka (1511), Kesultanan Melayu Melaka diasaskan (sekitar 1400), Belanda menawan Melaka (1641). Berapa tahun jarak antara peristiwa 1511 dengan kemerdekaan?",
+          "steps": [
+            "Bandingkan tahun: sekitar 1400, 1511, 1641, 1957.",
+            "Susun daripada yang paling awal: 1400 → 1511 → 1641 → 1957.",
+            "Jarak masa: 1957 − 1511 = 446 tahun."
+          ],
+          "answer": "Kesultanan Melayu Melaka diasaskan → Portugis menawan Melaka → Belanda menawan Melaka → kemerdekaan. Jaraknya 446 tahun."
+        },
+        {
+          "title": "Menilai tradisi lisan",
+          "problem": "Seorang penduduk kampung bercerita bahawa sebuah perigi lama di kampungnya dibina oleh seorang pembesar ratusan tahun dahulu. Bagaimanakah anda menilai cerita ini?",
+          "steps": [
+            "Kenal pasti jenis sumber: ini tradisi lisan.",
+            "Ingat kelemahannya: cerita lisan boleh berubah apabila diceritakan semula.",
+            "Cari bukti lain: dokumen lama, rekod pejabat daerah, atau kajian bahan binaan perigi itu.",
+            "Buat kesimpulan hanya jika sumber-sumber itu bersetuju."
+          ],
+          "answer": "Cerita itu berguna sebagai petunjuk, tetapi perlu dibandingkan dengan sumber bertulis atau bukti arkeologi sebelum diterima sebagai fakta."
+        }
+      ],
+      "terms": [
+        ["sejarah", "kajian tentang peristiwa masa lalu berdasarkan bukti", "历史"],
+        ["sumber primer", "bahan asal dari zaman peristiwa itu", "第一手资料"],
+        ["sumber sekunder", "bahan yang ditulis kemudian berdasarkan sumber lain", "第二手资料"],
+        ["kronologi", "susunan peristiwa mengikut urutan masa", "年代顺序"],
+        ["tafsiran", "penjelasan terhadap bukti sejarah", "诠释"],
+        ["artifak", "objek buatan manusia daripada masa lalu", "文物"],
+        ["abad", "tempoh 100 tahun", "世纪"]
+      ],
+      "mistakes": [
+        "Menganggap buku teks sebagai sumber primer. Buku teks ditulis kemudian, jadi ia sumber sekunder.",
+        "Menyangka tahun 1511 berada dalam abad ke-15. Ingat: buang dua digit terakhir dan tambah 1, jadi abad ke-16.",
+        "Menyusun tahun SM seperti tahun Masihi. Bagi SM, nombor yang lebih besar adalah lebih awal.",
+        "Menerima tradisi lisan sebagai fakta tanpa membandingkannya dengan sumber lain.",
+        "Mencampurkan fakta dengan pendapat. Fakta boleh dibuktikan; pendapat ialah pandangan peribadi."
+      ],
+      "summary": [
+        "Sejarah mengkaji perubahan dan kesinambungan masa lalu berdasarkan bukti.",
+        "Sumber primer dihasilkan pada zaman peristiwa; sumber sekunder ditulis kemudian.",
+        "Kronologi ialah susunan peristiwa mengikut urutan masa.",
+        "Abad ialah 100 tahun; tahun 1511 berada dalam abad ke-16.",
+        "Tafsiran yang baik disokong oleh bukti dan dibandingkan dengan sumber lain."
+      ]
+    },
+    {
+      "lessonId": "j1-sejarah-ais",
+      "addedOn": "2026-12-12",
+      "hook": "Pernahkah anda terfikir bahawa pada suatu masa dahulu, orang boleh berjalan kaki dari Semenanjung Tanah Melayu ke Sumatera atau Borneo? Pelajaran ini menerangkan bagaimana Zaman Air Batu mengubah paras laut, bentuk daratan dan pergerakan manusia serta haiwan di Asia Tenggara.",
+      "sections": [
+        {
+          "heading": "Apakah Zaman Air Batu?",
+          "body": [
+            "Zaman Air Batu ialah tempoh panjang apabila suhu bumi jauh lebih sejuk daripada hari ini. Pada masa itu, glasier dan kepingan ais yang sangat besar menutupi kawasan luas di bahagian utara dan selatan bumi serta di kawasan pergunungan.",
+            "Zaman Air Batu berlaku beberapa kali dalam sejarah bumi, berselang dengan tempoh yang lebih panas. Zaman glasier yang terakhir berakhir kira-kira 12 000 tahun dahulu. Selepas itu iklim menjadi lebih panas seperti yang kita alami sekarang.",
+            "Glasier ialah jisim ais yang besar dan bergerak perlahan. Glasier terbentuk apabila salji turun bertahun-tahun, tidak cair dan akhirnya termampat menjadi ais."
+          ]
+        },
+        {
+          "heading": "Bagaimanakah ais mengubah paras laut?",
+          "body": [
+            "Ingat kitaran air: air laut menyejat, membentuk awan, kemudian turun sebagai hujan atau salji. Biasanya air ini kembali ke laut melalui sungai.",
+            "Semasa Zaman Air Batu, sebahagian besar salji yang turun kekal sebagai ais di daratan dan tidak kembali ke laut. Oleh sebab banyak air tersimpan sebagai ais, isi padu air di lautan berkurang dan paras laut menurun.",
+            "Pada kemuncak zaman glasier terakhir, paras laut dianggarkan kira-kira 120 meter lebih rendah daripada hari ini. Dasar laut yang cetek menjadi daratan kering."
+          ],
+          "note": "Rantai sebab-akibat: suhu turun → air tersimpan sebagai ais → paras laut menurun → daratan bertambah."
+        },
+        {
+          "heading": "Pentas Sunda: jambatan darat Asia Tenggara",
+          "body": [
+            "Apabila paras laut menurun, dasar laut cetek di antara Semenanjung Tanah Melayu, Sumatera, Jawa dan Borneo menjadi daratan. Daratan luas yang menghubungkan kawasan-kawasan ini dengan tanah besar Asia dinamakan Pentas Sunda.",
+            "Di sebelah timur pula terdapat Pentas Sahul, iaitu daratan yang menghubungkan Australia dengan New Guinea. Antara Pentas Sunda dengan Pentas Sahul masih terdapat laut dalam, jadi kedua-duanya tidak bersambung sepenuhnya.",
+            "Pentas Sunda menjadi laluan semula jadi. Manusia, haiwan dan tumbuhan dapat bergerak dari tanah besar Asia ke kawasan yang kini menjadi pulau. Inilah sebabnya spesies yang serupa ditemui di beberapa pulau hari ini, contohnya orang utan yang hidup di Sumatera dan Borneo."
+          ]
+        },
+        {
+          "heading": "Apabila Zaman Air Batu berakhir",
+          "body": [
+            "Apabila suhu bumi meningkat, ais dan glasier mula cair. Air cair mengalir kembali ke laut, jadi paras laut naik semula. Pentas Sunda mula ditenggelami air sejak kira-kira 18 000 tahun dahulu, dan proses ini berterusan selama ribuan tahun.",
+            "Kawasan rendah Pentas Sunda tenggelam dan membentuk laut cetek, termasuk Selat Melaka, Laut Jawa dan bahagian selatan Laut China Selatan. Sumatera, Jawa dan Borneo menjadi pulau yang terpisah daripada Semenanjung Tanah Melayu.",
+            "Manusia perlu menyesuaikan diri. Sebahagian mereka tinggal di kawasan pantai dan tepi sungai, menangkap ikan dan mengumpul hasil laut. Kemahiran membuat perahu menjadi penting untuk bergerak antara pulau."
+          ],
+          "table": {
+            "caption": "Perbandingan semasa dan selepas Zaman Air Batu",
+            "headers": ["Aspek", "Semasa Zaman Air Batu", "Selepas Zaman Air Batu"],
+            "rows": [
+              ["Suhu bumi", "Lebih sejuk", "Lebih panas"],
+              ["Ais dan glasier", "Meluas", "Cair dan berkurang"],
+              ["Paras laut", "Menurun", "Naik semula"],
+              ["Pentas Sunda", "Terdedah sebagai daratan", "Tenggelam menjadi laut cetek"],
+              ["Pergerakan", "Boleh berjalan kaki antara kawasan", "Perlu menggunakan perahu"]
+            ]
+          }
+        },
+        {
+          "heading": "Kesan kepada manusia, haiwan dan tumbuhan",
+          "body": [
+            "Perubahan iklim dan paras laut mempengaruhi cara hidup manusia awal. Mereka berpindah mengikut sumber makanan dan air."
+          ],
+          "bullets": [
+            "Migrasi: manusia dan haiwan bergerak melalui jambatan darat ke kawasan baharu.",
+            "Taburan haiwan: spesies yang serupa tinggal di pulau-pulau yang dahulunya bersambung.",
+            "Tumbuhan: hutan dan padang rumput berubah mengikut suhu dan hujan.",
+            "Petempatan: selepas paras laut naik, ramai manusia tinggal di pantai dan tepi sungai.",
+            "Bukti tenggelam: banyak tapak petempatan awal di kawasan rendah kini berada di bawah laut."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Menjelaskan perubahan paras laut",
+          "problem": "Apakah yang berlaku kepada paras laut semasa Zaman Air Batu? Berikan sebabnya.",
+          "steps": [
+            "Suhu bumi sangat rendah.",
+            "Salji yang turun tidak cair dan menjadi ais serta glasier di daratan.",
+            "Air itu tidak kembali ke laut, jadi isi padu air laut berkurang."
+          ],
+          "answer": "Paras laut menurun kerana banyak air tersimpan sebagai ais."
+        },
+        {
+          "title": "Mengenal pasti Pentas Sunda",
+          "problem": "Semasa Zaman Air Batu, daratan yang terdedah menghubungkan Semenanjung Tanah Melayu, Sumatera, Jawa dan Borneo. Apakah nama daratan itu?",
+          "steps": [
+            "Kawasan yang disebut berada di bahagian barat Asia Tenggara.",
+            "Daratan di bahagian barat yang bersambung dengan tanah besar Asia ialah Pentas Sunda.",
+            "Pentas Sahul pula berada di timur dan menghubungkan Australia dengan New Guinea, jadi ia bukan jawapannya."
+          ],
+          "answer": "Pentas Sunda."
+        },
+        {
+          "title": "Kesan apabila Zaman Air Batu berakhir",
+          "problem": "Terangkan kesan apabila Zaman Air Batu berakhir dan suhu bumi meningkat.",
+          "steps": [
+            "Suhu meningkat, jadi ais dan glasier cair.",
+            "Air cair kembali ke laut dan paras laut naik.",
+            "Kawasan rendah seperti Pentas Sunda tenggelam; Selat Melaka dan Laut Jawa terbentuk.",
+            "Sumatera, Jawa dan Borneo menjadi pulau yang terpisah."
+          ],
+          "answer": "Ais cair, paras laut naik dan sebahagian daratan tenggelam, lalu pulau-pulau terpisah daripada tanah besar."
+        },
+        {
+          "title": "Membuat inferens daripada bukti",
+          "problem": "Orang utan hanya hidup di Sumatera dan Borneo, dua pulau yang dipisahkan oleh laut. Apakah inferens yang munasabah?",
+          "steps": [
+            "Orang utan tidak boleh berenang merentasi laut yang luas.",
+            "Jadi pada masa lalu, kedua-dua pulau mungkin bersambung dengan daratan.",
+            "Ini sepadan dengan bukti bahawa Pentas Sunda terdedah semasa Zaman Air Batu."
+          ],
+          "answer": "Sumatera dan Borneo pernah bersambung melalui Pentas Sunda, jadi haiwan dapat bergerak di antara kedua-duanya."
+        }
+      ],
+      "terms": [
+        ["Zaman Air Batu", "tempoh panjang ketika suhu bumi sangat sejuk dan ais meluas", "冰河时期"],
+        ["glasier", "jisim ais besar yang bergerak perlahan", "冰川"],
+        ["paras laut", "ketinggian purata permukaan laut", "海平面"],
+        ["Pentas Sunda", "daratan yang menghubungkan Semenanjung, Sumatera, Jawa dan Borneo semasa paras laut rendah", "巽他陆棚"],
+        ["Pentas Sahul", "daratan yang menghubungkan Australia dengan New Guinea", "莎湖陆棚"],
+        ["migrasi", "perpindahan manusia atau haiwan dari satu kawasan ke kawasan lain", "迁徙"]
+      ],
+      "mistakes": [
+        "Menyangka paras laut naik semasa Zaman Air Batu. Sebenarnya paras laut menurun kerana air tersimpan sebagai ais.",
+        "Mengelirukan Pentas Sunda dengan Pentas Sahul. Sunda di barat (Semenanjung, Sumatera, Jawa, Borneo); Sahul di timur (Australia, New Guinea).",
+        "Lupa menyatakan sebab. Jawapan yang lengkap menyebut rantai sebab-akibat: ais, paras laut, daratan.",
+        "Menganggap semua daratan tenggelam selepas Zaman Air Batu. Hanya kawasan rendah yang tenggelam; kawasan tinggi menjadi pulau."
+      ],
+      "summary": [
+        "Zaman Air Batu ialah tempoh bumi sangat sejuk dengan glasier yang meluas.",
+        "Banyak air tersimpan sebagai ais, jadi paras laut menurun.",
+        "Pentas Sunda menghubungkan Semenanjung Tanah Melayu, Sumatera, Jawa dan Borneo.",
+        "Jambatan darat membolehkan migrasi manusia, haiwan dan tumbuhan.",
+        "Apabila ais cair, paras laut naik, daratan tenggelam dan pulau-pulau terpisah."
+      ]
+    },
+    {
+      "lessonId": "j1-sejarah-prasejarah",
+      "addedOn": "2026-12-12",
+      "hook": "Lama sebelum adanya tulisan, manusia di Malaysia sudah membuat alat batu, tinggal di gua dan kemudian bercucuk tanam. Dalam pelajaran ini, anda akan belajar membezakan empat zaman prasejarah dan menggunakan artifak sebagai bukti untuk membuat inferens.",
+      "sections": [
+        {
+          "heading": "Apakah Zaman Prasejarah?",
+          "body": [
+            "Zaman Prasejarah ialah zaman sebelum manusia menggunakan tulisan. Oleh sebab tiada rekod bertulis, kita bergantung kepada bukti arkeologi seperti alat batu, tembikar, rangka manusia, tulang haiwan dan sisa makanan.",
+            "Ahli arkeologi menggali tapak prasejarah lapisan demi lapisan. Biasanya lapisan tanah yang lebih dalam lebih tua. Satu tapak, terutamanya gua, boleh mengandungi lapisan daripada lebih daripada satu zaman.",
+            "Zaman Prasejarah dibahagikan kepada empat berdasarkan bahan dan teknologi alat: Zaman Paleolitik (Batu Lama), Zaman Mesolitik (Batu Pertengahan), Zaman Neolitik (Batu Baru) dan Zaman Logam."
+          ]
+        },
+        {
+          "heading": "Empat zaman prasejarah",
+          "body": [
+            "Perhatikan bagaimana alat, cara mendapatkan makanan dan tempat tinggal berubah dari satu zaman ke zaman yang lain. Perubahan ini menunjukkan manusia semakin mahir dan semakin menetap."
+          ],
+          "table": {
+            "caption": "Ciri utama zaman prasejarah dan contoh tapak di Malaysia",
+            "headers": ["Zaman", "Alat dan teknologi", "Cara hidup", "Contoh tapak di Malaysia"],
+            "rows": [
+              ["Paleolitik", "Alat batu kasar seperti batu pebel dan kapak genggam", "Memburu dan mengumpul, berpindah-randah", "Kota Tampan (Perak), Tingkayu (Sabah), Gua Niah (Sarawak)"],
+              ["Mesolitik", "Alat batu yang lebih kemas dan pelbagai bentuk", "Masih memburu dan mengumpul, sering tinggal di gua dan tempat perlindungan batu", "Gua Cha (Kelantan), Gua Madai (Sabah)"],
+              ["Neolitik", "Alat batu yang diasah licin, tembikar, beliung", "Bercucuk tanam dan menternak, petempatan tetap", "Gua Kecil (Pahang), Jenderam Hilir (Selangor)"],
+              ["Logam", "Alat gangsa dan besi, gendang gangsa, manik", "Pertanian, perdagangan dan pertukangan", "Sungai Tembeling (Pahang), Klang (Selangor)"]
+            ]
+          },
+          "note": "Neolitik = manusia mula bercucuk tanam dan menternak secara tetap."
+        },
+        {
+          "heading": "Tapak prasejarah terkenal di Malaysia",
+          "body": [
+            "Gua Niah di Sarawak terkenal kerana tengkorak manusia moden yang ditemui di situ. Tengkorak ini dianggarkan berusia kira-kira 40 000 tahun dan merupakan antara yang tertua di Asia Tenggara.",
+            "Lembah Lenggong di Perak, termasuk Kota Tampan dan Bukit Bunuh, menyimpan bukti budaya manusia dari Zaman Paleolitik hingga Zaman Logam. Pada tahun 2012, UNESCO mengiktirafnya sebagai Tapak Warisan Dunia. Di sini juga ditemui rangka Perak Man di Gua Gunung Runtuh, berusia kira-kira 10 000 hingga 11 000 tahun, yang dikebumikan bersama alat batu dan cangkerang.",
+            "Gendang gangsa ialah artifak penting Zaman Logam. Gendang gangsa jenis Dong Son pernah ditemui di beberapa tempat di Semenanjung, termasuk di Sungai Tembeling (Pahang), Selangor dan Terengganu. Gendang ini menunjukkan kemahiran melebur logam dan hubungan perdagangan dengan kawasan lain di Asia Tenggara."
+          ]
+        },
+        {
+          "heading": "Dari pemburu-pengumpul kepada petani",
+          "body": [
+            "Pada Zaman Paleolitik, manusia berpindah-randah mengikut haiwan buruan dan musim buah-buahan. Mereka tidak menyimpan makanan dalam jumlah besar.",
+            "Apabila manusia mula bercucuk tanam pada Zaman Neolitik, mereka perlu tinggal berhampiran ladang. Petempatan menjadi lebih kekal. Tembikar digunakan untuk memasak dan menyimpan makanan. Lebihan makanan membolehkan pembahagian kerja: ada yang bertani, ada yang membuat tembikar atau alat.",
+            "Pada Zaman Logam, kemahiran melebur gangsa dan besi menghasilkan alat yang lebih kuat. Barangan seperti gendang gangsa dan manik diperdagangkan, jadi hubungan antara komuniti menjadi lebih luas."
+          ]
+        },
+        {
+          "heading": "Membuat inferens daripada artifak",
+          "body": [
+            "Inferens ialah kesimpulan munasabah berdasarkan bukti. Apabila melihat sesuatu artifak, tanya diri anda soalan berikut."
+          ],
+          "bullets": [
+            "Diperbuat daripada apa? Batu kasar, batu licin, tanah liat atau logam?",
+            "Untuk apa digunakan? Memotong, memburu, memasak, menyimpan atau upacara?",
+            "Apakah yang ditunjukkan tentang cara hidup? Berpindah-randah atau menetap?",
+            "Zaman manakah yang paling sesuai? Padankan bahan dan kehalusan alat dengan jadual zaman."
+          ],
+          "note": "Alat logam seperti gendang gangsa hanya muncul pada Zaman Logam, jadi ia penanda zaman yang jelas."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Zaman bermulanya pertanian",
+          "problem": "Pada zaman manakah manusia mula bercucuk tanam dan menternak haiwan secara tetap?",
+          "steps": [
+            "Paleolitik dan Mesolitik: manusia masih memburu dan mengumpul.",
+            "Neolitik: alat batu diasah licin, ada tembikar dan petempatan tetap kerana manusia bertani.",
+            "Zaman Logam meneruskan pertanian, tetapi pertanian bermula lebih awal."
+          ],
+          "answer": "Zaman Neolitik."
+        },
+        {
+          "title": "Lokasi Gua Niah",
+          "problem": "Gua Niah, salah satu tapak prasejarah yang terkenal di Malaysia, terletak di negeri mana? Apakah penemuan pentingnya?",
+          "steps": [
+            "Ingat tapak di Malaysia Timur: Gua Niah di Sarawak, Tingkayu dan Gua Madai di Sabah.",
+            "Penemuan penting di Gua Niah ialah tengkorak manusia moden berusia kira-kira 40 000 tahun."
+          ],
+          "answer": "Sarawak. Gua Niah terkenal dengan tengkorak manusia moden yang berusia kira-kira 40 000 tahun."
+        },
+        {
+          "title": "Memadankan artifak dengan zaman",
+          "problem": "Artifak manakah paling sesuai dikaitkan dengan Zaman Logam: kapak genggam batu, tembikar tanah liat atau gendang gangsa?",
+          "steps": [
+            "Kapak genggam batu ialah alat Paleolitik.",
+            "Tembikar mula digunakan secara meluas pada Zaman Neolitik.",
+            "Gendang gangsa diperbuat daripada logam yang dilebur, teknologi Zaman Logam."
+          ],
+          "answer": "Gendang gangsa."
+        },
+        {
+          "title": "Inferens daripada penemuan tapak",
+          "problem": "Di sebuah tapak, ahli arkeologi menemui alat batu yang licin, serpihan tembikar dan kesan tiang rumah. Apakah inferens anda tentang penghuni tapak itu?",
+          "steps": [
+            "Alat batu licin dan tembikar ialah ciri Zaman Neolitik.",
+            "Kesan tiang rumah menunjukkan mereka membina rumah dan tinggal lama di situ.",
+            "Tembikar menunjukkan makanan dimasak dan disimpan, sesuai dengan cara hidup bertani."
+          ],
+          "answer": "Penghuninya mungkin masyarakat Neolitik yang bercucuk tanam dan tinggal di petempatan tetap."
+        }
+      ],
+      "terms": [
+        ["prasejarah", "zaman sebelum manusia menggunakan tulisan", "史前"],
+        ["artifak", "objek buatan manusia daripada masa lalu", "文物"],
+        ["petempatan", "tempat komuniti tinggal", "聚落"],
+        ["Paleolitik", "Zaman Batu Lama, alat batu kasar", "旧石器时代"],
+        ["Neolitik", "Zaman Batu Baru, alat batu licin dan pertanian", "新石器时代"],
+        ["gendang gangsa", "gendang logam yang menjadi artifak Zaman Logam", "铜鼓"],
+        ["inferens", "kesimpulan munasabah berdasarkan bukti", "推论"]
+      ],
+      "mistakes": [
+        "Menyangka pertanian bermula pada Zaman Paleolitik. Pertanian dan penternakan tetap bermula pada Zaman Neolitik.",
+        "Meletakkan Gua Niah di Sabah. Gua Niah terletak di Sarawak.",
+        "Mengaitkan gendang gangsa dengan zaman batu. Gangsa ialah logam, jadi ia artifak Zaman Logam.",
+        "Menyusun zaman secara salah. Urutan yang betul: Paleolitik, Mesolitik, Neolitik, Logam."
+      ],
+      "summary": [
+        "Zaman Prasejarah ialah zaman sebelum tulisan; kita bergantung kepada bukti arkeologi.",
+        "Urutannya: Paleolitik, Mesolitik, Neolitik, Logam.",
+        "Pada Zaman Neolitik, manusia mula bercucuk tanam dan membina petempatan tetap.",
+        "Gua Niah di Sarawak dan Lembah Lenggong di Perak ialah tapak prasejarah penting.",
+        "Gendang gangsa ialah artifak Zaman Logam yang menunjukkan kemahiran melebur logam dan perdagangan."
+      ]
+    },
+    {
+      "lessonId": "j1-sejarah-tamadun",
+      "addedOn": "2026-12-12",
+      "hook": "Jam yang ada 60 minit, kalendar 365 hari dan sistem perparitan bandar semuanya ada kaitan dengan tamadun awal dunia. Dalam pelajaran ini, anda akan mengenali empat tamadun awal di lembah sungai, ciri-cirinya dan sumbangannya kepada dunia hari ini.",
+      "sections": [
+        {
+          "heading": "Apakah tamadun?",
+          "body": [
+            "Tamadun ialah masyarakat yang kompleks dan maju, dengan petempatan kekal, institusi seperti kerajaan dan undang-undang, serta budaya yang tersusun. Tamadun berkembang apabila manusia menghasilkan lebihan makanan melalui pertanian.",
+            "Lebihan makanan membolehkan sebahagian orang melakukan pekerjaan lain seperti tukang, pedagang, pegawai dan jurutulis. Inilah yang dinamakan pengkhususan pekerjaan."
+          ],
+          "bullets": [
+            "Petempatan kekal dan bandar",
+            "Sistem pemerintahan dan undang-undang",
+            "Pengkhususan pekerjaan",
+            "Sistem tulisan",
+            "Kepercayaan dan agama",
+            "Teknologi, seni bina dan ilmu pengetahuan"
+          ]
+        },
+        {
+          "heading": "Mengapakah tamadun awal muncul di lembah sungai?",
+          "body": [
+            "Keempat-empat tamadun awal muncul di lembah sungai. Sungai membekalkan air untuk minuman dan pengairan. Banjir bermusim meninggalkan tanah aluvium yang subur untuk pertanian. Sungai juga menjadi jalan pengangkutan dan perdagangan.",
+            "Namun sungai juga mencabar manusia. Banjir yang besar perlu dikawal, jadi masyarakat bekerjasama membina terusan dan tebatan. Kerjasama ini memerlukan pemimpin dan pentadbiran yang tersusun."
+          ],
+          "note": "Sungai + tanah subur + lebihan makanan = asas tamadun awal."
+        },
+        {
+          "heading": "Empat tamadun awal dunia",
+          "body": [
+            "Tarikh tamadun awal ialah anggaran, jadi kita menggunakan perkataan sekitar. Yang penting ialah mengingati sungai, kawasan dan ciri utama setiap tamadun."
+          ],
+          "table": {
+            "caption": "Tamadun awal di lembah sungai",
+            "headers": ["Tamadun", "Sungai", "Kawasan hari ini", "Tulisan", "Contoh sumbangan"],
+            "rows": [
+              ["Mesopotamia", "Tigris dan Euphrates", "Iraq", "Tulisan paku (cuneiform) pada kepingan tanah liat", "Undang-undang Hammurabi, sistem nombor asas 60, ziggurat"],
+              ["Mesir Purba", "Nil", "Mesir", "Hieroglif, tulisan bergambar pada papirus dan batu", "Piramid, kalendar 365 hari, kertas papirus"],
+              ["Indus", "Indus", "Pakistan dan barat laut India", "Tulisan Indus pada meterai, belum dapat dibaca", "Bandar terancang, sistem perparitan, Kolam Mandi Besar"],
+              ["Hwang Ho", "Hwang Ho (Sungai Kuning)", "China", "Tulisan pada tulang ramalan", "Tulisan Cina awal, tuangan gangsa, kalendar"]
+            ]
+          }
+        },
+        {
+          "heading": "Mengenali setiap tamadun",
+          "body": [
+            "Mesopotamia bermaksud tanah di antara sungai, iaitu Sungai Tigris dan Sungai Euphrates. Orang Sumeria di sini antara yang terawal mencipta tulisan, lebih 5 000 tahun dahulu, dengan menekan hujung batang rumput air yang tajam pada tanah liat. Raja Hammurabi dari Babylon terkenal dengan kod undang-undangnya. Sistem nombor asas 60 mereka masih kita gunakan dalam 60 saat dan 60 minit.",
+            "Tamadun Mesir Purba berkembang di sepanjang Sungai Nil. Mesir disatukan di bawah seorang raja sekitar 3100 SM. Orang Mesir menggunakan hieroglif, iaitu tulisan bergambar, dan menulis di atas papirus. Mereka membina piramid dan menggunakan kalendar 365 hari untuk meramal banjir Sungai Nil.",
+            "Tamadun Indus mencapai kemuncaknya sekitar 2600 SM hingga 1900 SM. Bandar terkenalnya ialah Mohenjo-daro dan Harappa. Bandar-bandar ini dirancang dengan jalan berbentuk grid, rumah bata dan sistem perparitan tertutup yang maju.",
+            "Tamadun Hwang Ho berkembang di lembah Sungai Hwang Ho (Huang He) di China. Pada zaman Dinasti Shang, sekitar 1600 SM, tulisan diukir pada tulang dan tempurung kura-kura untuk tujuan ramalan. Tulisan ini ialah asas tulisan Cina."
+          ]
+        },
+        {
+          "heading": "Tamadun tidak berkembang sendirian",
+          "body": [
+            "Tamadun-tamadun awal saling berhubung melalui perdagangan dan pertukaran idea. Contohnya, meterai dari Lembah Indus telah ditemui di Mesopotamia, tanda kedua-dua kawasan berdagang.",
+            "Apabila menilai sumbangan, elakkan menganggap satu tamadun lebih hebat daripada yang lain. Setiap tamadun menyumbang idea yang kemudiannya dipelajari, diubah suai dan dikembangkan oleh masyarakat lain, termasuk di Alam Melayu."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sungai Tamadun Mesopotamia",
+          "problem": "Tamadun Mesopotamia berkembang di antara dua sungai. Apakah sungai-sungai itu?",
+          "steps": [
+            "Mesopotamia bermaksud tanah di antara sungai.",
+            "Dua sungai itu mengalir melalui Iraq hari ini.",
+            "Sungai itu ialah Tigris dan Euphrates."
+          ],
+          "answer": "Sungai Tigris dan Sungai Euphrates."
+        },
+        {
+          "title": "Tulisan Mesir Purba",
+          "problem": "Apakah nama sistem tulisan bergambar yang digunakan oleh masyarakat Mesir Purba?",
+          "steps": [
+            "Tulisan paku (cuneiform) milik Mesopotamia dan ditulis pada tanah liat.",
+            "Tulisan bergambar Mesir ditulis pada papirus dan dinding batu.",
+            "Nama tulisan bergambar itu ialah hieroglif."
+          ],
+          "answer": "Hieroglif."
+        },
+        {
+          "title": "Bandar Tamadun Indus",
+          "problem": "Mohenjo-daro dan Harappa ialah bandar yang terkenal dalam tamadun yang mana? Nyatakan satu ciri bandar tersebut.",
+          "steps": [
+            "Kedua-dua bandar terletak di lembah Sungai Indus.",
+            "Bandar ini mempunyai jalan berbentuk grid dan sistem perparitan tertutup."
+          ],
+          "answer": "Tamadun Indus. Bandarnya dirancang dengan teliti dan mempunyai sistem perparitan yang maju."
+        },
+        {
+          "title": "Menilai sumbangan",
+          "problem": "Mengapakah sistem tulisan dianggap sumbangan penting tamadun awal?",
+          "steps": [
+            "Tulisan membolehkan pemerintah mencatat cukai, undang-undang dan rekod pentadbiran.",
+            "Pedagang dapat mencatat urusan jual beli.",
+            "Ilmu dapat disimpan dan diwariskan kepada generasi seterusnya."
+          ],
+          "answer": "Tulisan membantu pentadbiran, perdagangan dan pemeliharaan ilmu, jadi ia menjadi asas perkembangan tamadun."
+        }
+      ],
+      "terms": [
+        ["tamadun", "masyarakat kompleks dengan institusi dan budaya yang tersusun", "文明"],
+        ["sumbangan", "idea atau pencapaian yang memberi kesan berpanjangan", "贡献"],
+        ["tulisan paku", "tulisan Mesopotamia yang ditekan pada tanah liat (cuneiform)", "楔形文字"],
+        ["hieroglif", "tulisan bergambar Mesir Purba", "象形文字"],
+        ["pengkhususan pekerjaan", "setiap orang melakukan jenis kerja tertentu", "专业分工"],
+        ["tanah aluvium", "tanah subur yang dibawa dan dimendapkan oleh sungai", "冲积土"]
+      ],
+      "mistakes": [
+        "Mengelirukan sungai tamadun. Mesopotamia: Tigris dan Euphrates; Mesir: Nil; Indus: Indus; China: Hwang Ho.",
+        "Menyamakan hieroglif dengan tulisan paku. Hieroglif ialah tulisan bergambar Mesir; tulisan paku milik Mesopotamia.",
+        "Mengatakan Mohenjo-daro terletak di Mesir. Mohenjo-daro dan Harappa ialah bandar Tamadun Indus.",
+        "Menganggap satu tamadun berkembang sendirian tanpa pengaruh luar. Tamadun saling berdagang dan bertukar idea."
+      ],
+      "summary": [
+        "Tamadun mempunyai bandar, pemerintahan, pengkhususan pekerjaan, tulisan dan teknologi.",
+        "Tamadun awal muncul di lembah sungai kerana air, tanah subur dan pengangkutan.",
+        "Mesopotamia di antara Sungai Tigris dan Euphrates; tulisannya tulisan paku.",
+        "Mesir Purba di Sungai Nil menggunakan hieroglif; Mohenjo-daro dan Harappa milik Tamadun Indus.",
+        "Tamadun saling berhubung melalui perdagangan dan pertukaran idea."
+      ]
+    },
+    {
+      "lessonId": "j1-sejarah-kajian-kes",
+      "addedOn": "2026-12-12",
+      "hook": "Bayangkan anda diminta menyiasat sejarah sungai, bangunan lama atau sekolah anda sendiri. Pelajaran ini menunjukkan langkah demi langkah cara membina kajian kes yang jelas, daripada persoalan kajian hingga laporan dengan rujukan.",
+      "sections": [
+        {
+          "heading": "Apakah kajian kes?",
+          "body": [
+            "Kajian kes ialah penyiasatan mendalam tentang satu topik sejarah yang khusus, contohnya satu tempat, peristiwa, tokoh atau bangunan. Dalam kajian kes, anda bertindak seperti ahli sejarah: bertanya, mencari sumber, menilai bukti dan membentangkan dapatan.",
+            "Kajian kes yang baik tidak cuba menerangkan segala-galanya. Ia memberi tumpuan kepada satu persoalan yang jelas dan menjawabnya dengan bukti."
+          ]
+        },
+        {
+          "heading": "Langkah-langkah kajian kes",
+          "body": [
+            "Ikut langkah ini mengikut urutan. Langkah pertama paling penting kerana ia menentukan arah keseluruhan kajian."
+          ],
+          "table": {
+            "caption": "Empat langkah utama kajian kes",
+            "headers": ["Langkah", "Apa yang dilakukan", "Contoh"],
+            "rows": [
+              ["1. Merancang", "Menentukan tajuk, objektif dan persoalan kajian", "Tajuk: Peranan Sungai Melaka dalam perdagangan"],
+              ["2. Mengumpul maklumat", "Mencari sumber primer dan sekunder; membuat lawatan atau temu bual", "Membaca buku rujukan, melawat muzium di Melaka"],
+              ["3. Menganalisis", "Menilai sumber, membandingkan bukti, membezakan fakta dan pendapat", "Membandingkan dua buku yang menerangkan pelabuhan Melaka"],
+              ["4. Melapor dan membentang", "Menulis laporan dengan pendahuluan, isi, kesimpulan dan rujukan", "Membentangkan dapatan kepada kelas"]
+            ]
+          },
+          "note": "Langkah pertama: tentukan tajuk, objektif dan persoalan kajian sebelum mencari maklumat."
+        },
+        {
+          "heading": "Menulis objektif dan persoalan kajian yang jelas",
+          "body": [
+            "Objektif kajian menyatakan apa yang ingin dicapai, contohnya untuk mengenal pasti peranan Sungai Melaka dalam perdagangan Kesultanan Melayu Melaka.",
+            "Persoalan kajian ialah soalan yang akan dijawab oleh kajian. Persoalan yang baik adalah khusus, mempunyai skop tempat atau masa, dan boleh dijawab dengan bukti. Persoalan yang terlalu luas, seperti meminta semua sejarah sesuatu tempat, sukar dikaji dengan baik."
+          ],
+          "bullets": [
+            "Kurang jelas: Ceritakan semua sejarah Melaka.",
+            "Lebih jelas: Bagaimanakah Sungai Melaka mempengaruhi perdagangan di Melaka?",
+            "Kurang jelas: Apakah sejarah sungai?",
+            "Lebih jelas: Bagaimanakah sungai mempengaruhi petempatan awal di Lembah Lenggong?"
+          ]
+        },
+        {
+          "heading": "Fakta, pendapat dan penilaian sumber",
+          "body": [
+            "Fakta ialah kenyataan yang boleh dibuktikan dengan sumber, contohnya Kesultanan Melayu Melaka diasaskan oleh Parameswara. Pendapat ialah pandangan atau perasaan seseorang, biasanya mengandungi perkataan seperti terbaik, paling hebat, cantik atau saya rasa.",
+            "Semasa mengumpul maklumat, catat setiap sumber: siapa penulisnya, tahun, tajuk dan penerbit. Tanya juga sama ada sumber itu primer atau sekunder, sama ada penulisnya mempunyai pengetahuan, dan sama ada maklumatnya disokong oleh sumber lain.",
+            "Jika dua sumber bercanggah, jangan pilih yang paling anda suka. Bandingkan bukti kedua-duanya dan nyatakan percanggahan itu dalam laporan."
+          ]
+        },
+        {
+          "heading": "Laporan dan rujukan",
+          "body": [
+            "Laporan kajian kes biasanya mengandungi pendahuluan (tajuk, objektif, persoalan), kaedah kajian, dapatan kajian, kesimpulan, senarai rujukan dan lampiran seperti gambar atau peta.",
+            "Rujukan ialah maklumat tentang sumber yang digunakan. Rujukan menunjukkan kejujuran dan membolehkan orang lain menyemak bukti anda. Menyalin kerja orang lain tanpa menyatakan sumber ialah plagiat dan tidak beretika.",
+            "Format rujukan yang mudah untuk buku: Nama penulis (tahun). Tajuk buku. Tempat terbit: Penerbit. Untuk temu bual, catat nama orang yang ditemu bual, tarikh dan tempat, dan minta izin mereka terlebih dahulu."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Langkah pertama kajian kes",
+          "problem": "Apakah langkah pertama yang sesuai semasa memulakan kajian kes?",
+          "steps": [
+            "Sebelum mencari sumber, kita perlu tahu apa yang ingin dikaji.",
+            "Tanpa persoalan yang jelas, maklumat yang dikumpul tidak terarah.",
+            "Jadi kita mula dengan merancang."
+          ],
+          "answer": "Menentukan tajuk, objektif dan persoalan kajian."
+        },
+        {
+          "title": "Memilih persoalan kajian terbaik",
+          "problem": "Persoalan kajian manakah paling jelas dan boleh dikaji: (a) Apakah sejarah dunia? (b) Ceritakan tentang Melaka. (c) Bagaimanakah Sungai Melaka mempengaruhi perdagangan di Melaka?",
+          "steps": [
+            "(a) terlalu luas; tidak ada skop tempat atau masa.",
+            "(b) bukan soalan yang khusus; tidak jelas aspek apa yang dikaji.",
+            "(c) khusus pada satu tempat dan satu aspek, dan boleh dijawab dengan bukti."
+          ],
+          "answer": "(c) Bagaimanakah Sungai Melaka mempengaruhi perdagangan di Melaka?"
+        },
+        {
+          "title": "Membezakan fakta dan pendapat",
+          "problem": "Yang manakah fakta? (a) Kesultanan Melayu Melaka diasaskan oleh Parameswara. (b) Melaka ialah tempat paling menarik di dunia. (c) Saya rasa pedagang suka Melaka kerana makanannya sedap.",
+          "steps": [
+            "(a) boleh dibuktikan dengan sumber sejarah.",
+            "(b) menggunakan perkataan paling menarik, iaitu pandangan peribadi.",
+            "(c) bermula dengan saya rasa, jadi ia pendapat."
+          ],
+          "answer": "(a) Kesultanan Melayu Melaka diasaskan oleh Parameswara."
+        },
+        {
+          "title": "Merancang kajian kes sekolah",
+          "problem": "Anda ingin mengkaji sejarah sekolah anda. Tulis objektif, satu persoalan kajian dan dua sumber yang sesuai.",
+          "steps": [
+            "Objektif: mengenal pasti bagaimana sekolah berkembang sejak ditubuhkan.",
+            "Persoalan kajian: Bagaimanakah bilangan murid dan bangunan sekolah berubah sejak sekolah ditubuhkan?",
+            "Sumber primer: gambar lama dan majalah sekolah, atau temu bual dengan bekas murid.",
+            "Sumber sekunder: buku atau artikel tentang sejarah sekolah."
+          ],
+          "answer": "Kajian ini jelas kerana objektifnya khusus, persoalannya boleh dijawab dengan bukti dan sumbernya boleh dibandingkan."
+        }
+      ],
+      "terms": [
+        ["kajian kes", "penyiasatan mendalam tentang satu topik khusus", "个案研究"],
+        ["persoalan kajian", "soalan yang ingin dijawab oleh kajian", "研究问题"],
+        ["objektif", "tujuan yang ingin dicapai", "目标"],
+        ["dapatan", "hasil yang diperoleh daripada kajian", "研究结果"],
+        ["rujukan", "maklumat tentang sumber yang digunakan", "参考资料"],
+        ["plagiat", "menyalin kerja orang lain tanpa menyatakan sumber", "抄袭"]
+      ],
+      "mistakes": [
+        "Terus mencari maklumat di internet tanpa persoalan kajian. Mulakan dengan tajuk, objektif dan persoalan.",
+        "Menulis persoalan yang terlalu luas. Hadkan kepada satu tempat, masa atau aspek.",
+        "Menganggap ayat yang mengandungi paling hebat atau saya rasa sebagai fakta. Itu pendapat.",
+        "Lupa mencatat sumber semasa membaca, lalu tidak dapat menulis rujukan di akhir laporan.",
+        "Menyalin ayat daripada buku tanpa menyatakan sumber. Tulis dengan perkataan sendiri dan beri rujukan."
+      ],
+      "summary": [
+        "Kajian kes bermula dengan tajuk, objektif dan persoalan kajian yang jelas.",
+        "Persoalan yang baik adalah khusus dan boleh dijawab dengan bukti.",
+        "Kumpul sumber primer dan sekunder, kemudian bandingkan bukti.",
+        "Bezakan fakta (boleh dibuktikan) daripada pendapat (pandangan peribadi).",
+        "Laporan perlu ada dapatan, kesimpulan dan senarai rujukan."
+      ]
+    }
+  ]
+}
