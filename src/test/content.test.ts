@@ -32,6 +32,18 @@ describe('daily content files', () => {
     }
   });
 
+  it('gives every 历史 and 地理 lesson a detailed lesson and at least three questions', () => {
+    for (const subjectId of ['j1-history-zh', 'j1-geography-zh']) {
+      const subject = subjects.find((entry) => entry.id === subjectId);
+      expect(subject, subjectId).toBeDefined();
+      const lessons = subject!.modules.flatMap((module) => module.lessons);
+      expect(lessons.length, subjectId).toBeGreaterThanOrEqual(15);
+      for (const lesson of lessons) {
+        expect(lesson.checks.length, lesson.id).toBeGreaterThanOrEqual(3);
+      }
+    }
+  });
+
   it('spreads correct answers across positions', () => {
     const slots = new Set(questions.map((question) => toKnowledgeCheck(question).answerId));
     expect(slots.size).toBeGreaterThanOrEqual(3);

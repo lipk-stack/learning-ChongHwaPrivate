@@ -1,7 +1,383 @@
 {
   "subjectId": "j1-history-zh",
   "modules": [],
-  "lessons": [],
+  "lessons": [
+    {
+      "id": "j1-history-time",
+      "moduleId": "j1-history-foundations",
+      "title": "时间与纪年：公元、世纪与年代",
+      "summary": "公元纪年以公元1年为起点向前后计算，世纪以一百年为单位，年代以十年为单位，学会换算和计算才能把事件准确放上时间线。",
+      "points": [
+        "没有公元0年：公元前1年的下一年就是公元1年。",
+        "跨越公元前后计算相隔年数时，两个数字相加后要减1。",
+        "世纪从末位是“01”的年份开始，年代从末位是“0”的年份开始。",
+        "画时间线要先定比例，再按比例标出每个事件。"
+      ],
+      "terms": [
+        [
+          "公元前",
+          "公元1年以前的年份，数字越大越早"
+        ],
+        [
+          "年代",
+          "以十年为一组的时间段，例如1950年代指1950年至1959年"
+        ],
+        [
+          "时间线",
+          "按先后顺序和固定比例标出事件的线条图"
+        ]
+      ],
+      "example": "从公元前221年秦统一中国到公元2026年，相隔221 + 2026 − 1 = 2246年。",
+      "activity": "puzzle",
+      "minutes": 15,
+      "syllabus": [
+        "uec-j1-hist-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-prehistory",
+      "moduleId": "j1-history-foundations",
+      "title": "人类的起源与石器时代",
+      "summary": "现代人类起源于非洲，在漫长的旧石器时代靠打制石器、采集狩猎和用火生存，约一万多年前开始的农业革命则让人类定居下来，形成村落。",
+      "points": [
+        "史前时代没有文字记录，要靠考古发现来了解。",
+        "旧石器时代：打制石器、采集狩猎、经常迁移，并学会用火。",
+        "新石器时代：磨制石器、陶器、种植和饲养，人类开始定居。",
+        "马来西亚霹雳州的玲珑谷保存了重要的史前遗址。"
+      ],
+      "terms": [
+        [
+          "旧石器时代",
+          "以打制石器和采集狩猎为特征的漫长时期"
+        ],
+        [
+          "新石器时代",
+          "以磨制石器、陶器和农业为特征的时期"
+        ],
+        [
+          "农业革命",
+          "人类从采集狩猎转向种植和饲养的重大变化"
+        ]
+      ],
+      "example": "霹雳州玲珑谷的“霹雳人”骨骸距今约一万年，是了解东南亚史前人类的重要证据。",
+      "activity": "story",
+      "minutes": 15,
+      "syllabus": [
+        "uec-j1-hist-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-mesopotamia-egypt",
+      "moduleId": "j1-history-foundations",
+      "title": "两河流域与古埃及文明",
+      "summary": "两河流域的苏美尔人在泥板上发明楔形文字，巴比伦国王汉谟拉比留下刻在石柱上的法典；古埃及人依靠尼罗河定期泛滥发展农业，由法老统治并修建金字塔。",
+      "points": [
+        "两河流域缺少石材和木材，泥土是最重要的材料。",
+        "《汉谟拉比法典》共282条，刑罚因社会身份而不同。",
+        "尼罗河每年泛滥，古埃及人据此把一年分为三季、365天。",
+        "罗塞塔石碑帮助学者在1822年破译象形文字。"
+      ],
+      "terms": [
+        [
+          "苏美尔人",
+          "最早在两河流域南部建立城市和发明文字的民族"
+        ],
+        [
+          "法老",
+          "古埃及的国王，被视为神在人间的化身"
+        ],
+        [
+          "纸莎草",
+          "尼罗河边的植物，古埃及人用它制成书写材料"
+        ]
+      ],
+      "example": "《汉谟拉比法典》约公元前1750年刻成，比吉萨大金字塔晚了约810年。",
+      "activity": "match",
+      "minutes": 16,
+      "syllabus": [
+        "uec-j1-hist-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-indus-china",
+      "moduleId": "j1-history-foundations",
+      "title": "古印度与中国早期文明",
+      "summary": "印度河流域的哈拉帕和摩亨佐-达罗以整齐的城市规划闻名，黄河流域的商朝则留下甲骨文和精美的青铜器，成为中国有文字记载历史的开端。",
+      "points": [
+        "印度河文明全盛期约在公元前2600年至公元前1900年，城市有棋盘式街道和有盖排水沟。",
+        "印度河文字至今未能破译，所以我们对它的政治和宗教了解有限。",
+        "商朝约公元前1600年至公元前1046年，甲骨文用于占卜，是已知最早成体系的汉字。",
+        "商朝青铜器多是祭祀礼器和兵器，后母戊鼎重832.84千克。"
+      ],
+      "terms": [
+        [
+          "城市规划",
+          "事先安排街道、房屋和排水等设施的布局"
+        ],
+        [
+          "甲骨文",
+          "刻在龟甲和兽骨上的商朝文字"
+        ],
+        [
+          "青铜",
+          "铜和锡等金属熔合成的合金"
+        ]
+      ],
+      "example": "摩亨佐-达罗几乎每户都有浴室，污水流进街道下有盖的排水沟。",
+      "activity": "sort",
+      "minutes": 16,
+      "syllabus": [
+        "uec-j1-hist-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-greece-rome",
+      "moduleId": "j1-history-worlds",
+      "title": "古希腊与古罗马",
+      "summary": "多山临海的地理让古希腊形成许多城邦，雅典发展出公民大会、抽签和陶片放逐等民主制度；罗马则从共和走向帝国，留下罗马法和拉丁文等深远遗产。",
+      "points": [
+        "希腊多山多岛，难以统一，形成数以百计的城邦。",
+        "雅典用抽签选出议事会成员，并用陶片放逐法防止独裁。",
+        "罗马共和每年选出两名执政官，互相牵制；公元前27年进入帝国时期。",
+        "罗马法和拉丁文影响了后来欧洲的法律和语言。"
+      ],
+      "terms": [
+        [
+          "陶片放逐法",
+          "雅典公民投票把可能威胁城邦的人放逐十年的制度"
+        ],
+        [
+          "执政官",
+          "罗马共和时期每年选出两名的最高行政长官"
+        ],
+        [
+          "罗曼语族",
+          "由拉丁文演变而来的语言，如意大利语、法语和西班牙语"
+        ]
+      ],
+      "example": "英文的July（七月）和August（八月），分别来自罗马的恺撒和奥古斯都的名字。",
+      "activity": "match",
+      "minutes": 17,
+      "syllabus": [
+        "uec-j1-hist-6"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-buddhism",
+      "moduleId": "j1-history-worlds",
+      "title": "佛教的创立与传播",
+      "summary": "佛教由乔达摩·悉达多（释迦牟尼）在古印度创立，以四谛和八正道为核心教导，后来沿南传和北传两条路线传到亚洲各地。",
+      "points": [
+        "按顺序说出与佛陀一生有关的四个地点：蓝毗尼、菩提伽耶、鹿野苑、拘尸那罗。",
+        "说明四谛、八正道、三藏和佛寺的意思。",
+        "比较南传上座部佛教与北传大乘佛教的传播路线。"
+      ],
+      "terms": [
+        [
+          "四谛",
+          "苦、集、灭、道四个基本道理",
+          "Four Noble Truths"
+        ],
+        [
+          "三藏",
+          "佛教经典的总称，分为经、律、论",
+          "Tripitaka"
+        ],
+        [
+          "上座部佛教",
+          "经斯里兰卡传到缅甸、泰国等地的佛教传统",
+          "Theravada Buddhism"
+        ]
+      ],
+      "example": "阿育王支持佛教后，他的儿子摩哂陀到斯里兰卡传教，佛教再由斯里兰卡传到缅甸和泰国。",
+      "activity": "story",
+      "minutes": 15,
+      "syllabus": [
+        "uec-j1-hist-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-christianity",
+      "moduleId": "j1-history-worlds",
+      "title": "基督教的创立与传播",
+      "summary": "基督教以耶稣的生平和教导为基础，公元1世纪在巴勒斯坦地区出现，经使徒传遍罗马帝国，后来分成天主教、东正教和新教，并在16世纪随葡萄牙人来到马六甲。",
+      "points": [
+        "说出耶稣活动的地区和基督教的基本信仰。",
+        "用时间线排列313年、380年、1054年和1517年四件大事。",
+        "说明葡萄牙人和荷兰人怎样把基督教带到马六甲。"
+      ],
+      "terms": [
+        [
+          "使徒",
+          "耶稣挑选、负责传播教导的门徒",
+          "apostle"
+        ],
+        [
+          "《新约》",
+          "《圣经》中记载耶稣生平和早期教会的部分",
+          "New Testament"
+        ],
+        [
+          "宗教改革",
+          "16世纪由马丁·路德引起、产生新教的运动",
+          "Reformation"
+        ]
+      ],
+      "example": "1054年东西教会分裂后，以罗马为中心的称为天主教，以君士坦丁堡为中心的称为东正教。",
+      "activity": "story",
+      "minutes": 15,
+      "syllabus": [
+        "uec-j1-hist-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-islam",
+      "moduleId": "j1-history-worlds",
+      "title": "伊斯兰教的创立与传播",
+      "summary": "伊斯兰教由先知穆罕默德在7世纪的阿拉伯半岛传播，以《古兰经》为经典、五功为基本功课，后来经由商人和港口王国传到马来群岛。",
+      "points": [
+        "说出610年、622年、630年和632年在伊斯兰教早期历史中的意义。",
+        "列出五功并说明清真寺的作用。",
+        "用巴赛、登嘉楼石碑和马六甲说明伊斯兰教怎样传到马来世界。"
+      ],
+      "terms": [
+        [
+          "五功",
+          "穆斯林的五项基本功课：念、礼、斋、课、朝",
+          "Five Pillars of Islam"
+        ],
+        [
+          "希吉拉",
+          "622年先知穆罕默德从麦加迁往麦地那，伊斯兰历以此纪元",
+          "Hijrah"
+        ],
+        [
+          "爪夷文",
+          "用阿拉伯字母书写的马来文",
+          "Jawi"
+        ]
+      ],
+      "example": "登嘉楼石碑用爪夷文刻成，是马来世界目前所知最早的爪夷文书写证据。",
+      "activity": "story",
+      "minutes": 15,
+      "syllabus": [
+        "uec-j1-hist-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-malacca-government",
+      "moduleId": "j1-history-worlds",
+      "title": "马六甲王朝的政治制度与法律",
+      "summary": "马六甲王朝以苏丹为最高统治者，由盘陀诃罗等四大臣分工管理国家，并以《马六甲法典》和《马六甲海事法》维持陆上和海上的秩序。",
+      "points": [
+        "说明苏丹的地位和权力。",
+        "配对四大臣（盘陀诃罗、财政大臣、天猛公、海军将领）与他们的职责。",
+        "比较《马六甲法典》和《马六甲海事法》管理的范围。"
+      ],
+      "terms": [
+        [
+          "盘陀诃罗",
+          "地位仅次于苏丹的首席大臣",
+          "Bendahara"
+        ],
+        [
+          "天猛公",
+          "负责治安、逮捕犯人和管理监狱的大臣",
+          "Temenggung"
+        ],
+        [
+          "纳科达",
+          "船长，在航行时拥有很大权力",
+          "nakhoda"
+        ]
+      ],
+      "example": "根据《马六甲海事法》，船长在航行时就像船上的“国王”，船员都要服从他。",
+      "activity": "match",
+      "minutes": 15,
+      "syllabus": [
+        "uec-j1-hist-4"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-qin-han",
+      "moduleId": "j1-history-worlds",
+      "title": "秦汉统一与中央集权",
+      "summary": "秦始皇在公元前221年统一中国后，用郡县制和一系列统一措施加强中央集权；汉朝延续并调整这些制度，汉武帝独尊儒术，并派张骞出使西域，为丝绸之路的开通打下基础。",
+      "points": [
+        "说明秦朝统一文字、货币、度量衡和修长城的目的。",
+        "比较秦朝和汉朝巩固统一的方法。",
+        "说出张骞出使西域的原因和丝绸之路的影响。"
+      ],
+      "terms": [
+        [
+          "小篆",
+          "秦朝推行的规范字体",
+          "small seal script"
+        ],
+        [
+          "独尊儒术",
+          "汉武帝采纳董仲舒的建议，以儒家为正统思想",
+          "promoting Confucianism as orthodoxy"
+        ],
+        [
+          "西域",
+          "汉代对玉门关、阳关以西地区的总称",
+          "Western Regions"
+        ]
+      ],
+      "example": "统一使用圆形方孔的半两钱后，各地商人做买卖不必再换算不同的货币。",
+      "activity": "puzzle",
+      "minutes": 16,
+      "syllabus": [
+        "uec-j1-hist-5"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-china-heritage",
+      "moduleId": "j1-history-worlds",
+      "title": "中国古代的四大发明与科技文化",
+      "summary": "造纸术、印刷术、火药和指南针在中国出现和改进，后来经中亚和阿拉伯世界传到欧洲，深刻改变了知识的传播、战争的方式和远洋航海。",
+      "points": [
+        "说出每项发明出现或改进的朝代和相关人物或文献。",
+        "说明四大发明怎样向外传播，以及怎样评价不同的说法。",
+        "分析四大发明对世界的影响，并认识张衡和祖冲之的成就。"
+      ],
+      "terms": [
+        [
+          "雕版印刷",
+          "把整页文字刻在木板上再印刷的方法",
+          "woodblock printing"
+        ],
+        [
+          "活字印刷",
+          "把单个字制成活字，排版印刷后可以拆下重复使用",
+          "movable-type printing"
+        ],
+        [
+          "司南",
+          "战国时期利用磁石指示南方的器具",
+          "sinan"
+        ]
+      ],
+      "example": "868年印制的《金刚经》是现存世界上最早有明确日期的印刷书籍。",
+      "activity": "sort",
+      "minutes": 16,
+      "syllabus": [
+        "uec-j1-hist-5"
+      ],
+      "addedOn": "2026-12-12"
+    }
+  ],
   "questions": [
     {
       "id": "j1-history-method-q1",
@@ -324,6 +700,996 @@
       "difficulty": 2,
       "syllabus": [
         "uec-j1-hist-6"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-time-q1",
+      "lessonId": "j1-history-time",
+      "prompt": "下列哪一个年份比公元前100年更早？",
+      "choices": [
+        "公元前250年",
+        "公元前50年",
+        "公元100年",
+        "公元前1年"
+      ],
+      "answer": 0,
+      "explanation": "公元前的数字越大越早，250比100大，所以公元前250年更早。公元前50年和公元前1年的数字较小，比公元前100年晚；公元100年更晚。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-time-q2",
+      "lessonId": "j1-history-time",
+      "prompt": "“1950年代”指的是哪一段时间？",
+      "choices": [
+        "1901年至2000年",
+        "1941年至1950年",
+        "1950年至1959年",
+        "1951年至1960年"
+      ],
+      "answer": 2,
+      "explanation": "年代以十年为一组，从末位是“0”的年份开始，所以1950年代是1950年至1959年。1951年至1960年是把世纪“从01开始”的规则错用在年代上；1901年至2000年是整个20世纪。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-time-q3",
+      "lessonId": "j1-history-time",
+      "prompt": "秦始皇于公元前221年统一中国。从那一年到公元2026年，相隔多少年？",
+      "choices": [
+        "1805年",
+        "2247年",
+        "2205年",
+        "2246年"
+      ],
+      "answer": 3,
+      "explanation": "一个在公元前，一个在公元，要两数相加再减1：221 + 2026 − 1 = 2246年。选2247年是忘了减1；选1805年是直接用2026减221。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-time-q4",
+      "lessonId": "j1-history-time",
+      "prompt": "古代奥运会的记载始于公元前776年。这一年属于哪一个世纪？",
+      "choices": [
+        "公元前7世纪",
+        "公元前8世纪",
+        "公元前77世纪",
+        "公元8世纪"
+      ],
+      "answer": 1,
+      "explanation": "公元前8世纪包括公元前800年至公元前701年，公元前776年在这个范围内。选公元前7世纪是只看百位数字7而忘了加1；漏掉“公元前”就会错选公元8世纪。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-time-q5",
+      "lessonId": "j1-history-time",
+      "prompt": "一条时间线从1400年画到2000年，1厘米代表50年。1957年应该标在离起点约多少厘米的地方？",
+      "choices": [
+        "约5.6厘米",
+        "约19.6厘米",
+        "约11.1厘米",
+        "约39.1厘米"
+      ],
+      "answer": 2,
+      "explanation": "先算离起点多少年：1957 − 1400 = 557年，再除以比例：557 ÷ 50 ≈ 11.1厘米。约39.1厘米是忘了先减去起点1400年（1957 ÷ 50）；约5.6厘米是把比例错当成1厘米代表100年。",
+      "difficulty": 3,
+      "syllabus": [
+        "uec-j1-hist-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-prehistory-q1",
+      "lessonId": "j1-history-prehistory",
+      "prompt": "根据目前的化石证据，现代人类（智人）最早出现在哪一个大洲？",
+      "choices": [
+        "非洲",
+        "亚洲",
+        "欧洲",
+        "澳洲"
+      ],
+      "answer": 0,
+      "explanation": "目前已知最早的智人化石出土于非洲摩洛哥，距今约30万年，人类后来才从非洲扩散到其他大洲。亚洲虽然也有古人类化石，但不是智人最早出现的地方。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-prehistory-q2",
+      "lessonId": "j1-history-prehistory",
+      "prompt": "下列哪一项是新石器时代的特征？",
+      "choices": [
+        "只用打制石器",
+        "靠采集和狩猎为生，经常迁移",
+        "使用磨制石器，并种植农作物",
+        "还没有学会用火"
+      ],
+      "answer": 2,
+      "explanation": "磨制石器、陶器和农业是新石器时代的特征。只用打制石器和采集狩猎、经常迁移是旧石器时代的情况；人类在旧石器时代已经会用火。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-prehistory-q3",
+      "lessonId": "j1-history-prehistory",
+      "prompt": "农业出现后，人类的生活方式最主要的改变是什么？",
+      "choices": [
+        "从经常迁移变成定居村落",
+        "从使用工具变成不使用工具",
+        "从吃熟食变成吃生食",
+        "从住房屋变成住山洞"
+      ],
+      "answer": 0,
+      "explanation": "农业需要长期照顾农田和储存粮食，人们因此定居、形成村落。其他选项都把变化的方向说反了：人类越来越依赖工具，也更多地吃熟食和住房屋。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-prehistory-q4",
+      "lessonId": "j1-history-prehistory",
+      "prompt": "霹雳州的玲珑谷于2012年被列为世界遗产，主要原因是什么？",
+      "choices": [
+        "它是马六甲王朝的首都",
+        "它保存了多处重要的史前考古遗址",
+        "它是马来西亚最早的锡矿场",
+        "那里有葡萄牙人建造的古堡"
+      ],
+      "answer": 1,
+      "explanation": "玲珑谷出土了大量石器和人类遗骸，包括约一万年前的“霹雳人”，因此以考古遗址列为世界遗产。马六甲王朝和葡萄牙古堡都在马六甲，而且年代晚得多。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-prehistory-q5",
+      "lessonId": "j1-history-prehistory",
+      "prompt": "考古学家在一个山洞里找到许多打制石器、动物骨头和火烧过的痕迹，却没有陶器、农具或房屋遗迹。最合理的推论是什么？",
+      "choices": [
+        "这里的人已经种稻并建立村落",
+        "这里的人已经会写字",
+        "这里是一座古代城市",
+        "这里的人过着采集狩猎、经常迁移的生活"
+      ],
+      "answer": 3,
+      "explanation": "打制石器、动物骨头和用火痕迹符合旧石器时代采集狩猎的生活；没有陶器、农具和房屋，说明还没有发展农业和定居。选“已经种稻并建立村落”忽略了缺少农具和房屋这项关键证据。",
+      "difficulty": 3,
+      "syllabus": [
+        "uec-j1-hist-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-mesopotamia-egypt-q1",
+      "lessonId": "j1-history-mesopotamia-egypt",
+      "prompt": "两河流域的楔形文字最初主要写在什么材料上？",
+      "choices": [
+        "泥板",
+        "纸莎草",
+        "竹简",
+        "羊皮纸"
+      ],
+      "answer": 0,
+      "explanation": "两河流域泥土丰富，书吏用笔压在湿泥板上写字。纸莎草是古埃及的书写材料，竹简属于古代中国，都不是两河流域的主要材料。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-mesopotamia-egypt-q2",
+      "lessonId": "j1-history-mesopotamia-egypt",
+      "prompt": "吉萨大金字塔是为什么目的而修建的？",
+      "choices": [
+        "储存粮食的仓库",
+        "观测星象的天文台",
+        "法老胡夫的陵墓",
+        "举行集会的广场"
+      ],
+      "answer": 2,
+      "explanation": "古埃及人相信来生，吉萨大金字塔是法老胡夫的陵墓。它不是粮仓或天文台，常见的误解是以为金字塔用来储存粮食。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-mesopotamia-egypt-q3",
+      "lessonId": "j1-history-mesopotamia-egypt",
+      "prompt": "关于《汉谟拉比法典》，下列哪一项正确？",
+      "choices": [
+        "它由古埃及法老颁布",
+        "刑罚会因社会身份不同而不同",
+        "它写在纸莎草上，已经失传",
+        "它规定所有人受到完全相同的惩罚"
+      ],
+      "answer": 1,
+      "explanation": "法典把人分为贵族、平民和奴隶，伤害不同身份的人处罚不同。它由古巴比伦国王汉谟拉比颁布，刻在玄武岩石柱上，今天保存在卢浮宫，没有失传。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-mesopotamia-egypt-q4",
+      "lessonId": "j1-history-mesopotamia-egypt",
+      "prompt": "罗塞塔石碑为什么能帮助学者破译古埃及象形文字？",
+      "choices": [
+        "石碑上附有象形文字的字典",
+        "石碑是商博良亲手刻的",
+        "石碑上的象形文字比别处的更大更清楚",
+        "同一篇内容还用学者读得懂的古希腊文刻着"
+      ],
+      "answer": 3,
+      "explanation": "石碑用象形文字、世俗体和古希腊文刻着同一篇内容，学者借助读得懂的古希腊文来对照破译。石碑上没有字典，而且商博良是破译者，不是刻碑的人。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-mesopotamia-egypt-q5",
+      "lessonId": "j1-history-mesopotamia-egypt",
+      "prompt": "吉萨大金字塔约公元前2560年建成，《汉谟拉比法典》约公元前1750年刻成。下列哪一项正确？",
+      "choices": [
+        "法典比金字塔早约810年",
+        "金字塔比法典早约810年",
+        "金字塔比法典早约4310年",
+        "两者在同一个世纪"
+      ],
+      "answer": 1,
+      "explanation": "两个都是公元前年份，用大数减小数：2560 − 1750 = 810年；公元前数字越大越早，所以金字塔较早。选“早约4310年”是把两个公元前年份错误地相加；“法典较早”是把公元前的早晚弄反了。",
+      "difficulty": 3,
+      "syllabus": [
+        "uec-j1-hist-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-indus-china-q1",
+      "lessonId": "j1-history-indus-china",
+      "prompt": "商朝的甲骨文主要刻在什么上面？",
+      "choices": [
+        "竹简和木片",
+        "龟甲和兽骨",
+        "泥板",
+        "纸莎草"
+      ],
+      "answer": 1,
+      "explanation": "甲骨文刻在龟的腹甲和牛等动物的骨头上，用来占卜。泥板是两河流域楔形文字的材料，纸莎草属于古埃及，竹简是后来才普遍使用的。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-indus-china-q2",
+      "lessonId": "j1-history-indus-china",
+      "prompt": "摩亨佐-达罗古城遗址今天位于哪一个国家？",
+      "choices": [
+        "巴基斯坦",
+        "印度",
+        "伊拉克",
+        "埃及"
+      ],
+      "answer": 0,
+      "explanation": "摩亨佐-达罗在巴基斯坦的信德省，哈拉帕也在巴基斯坦。常见错误是因为名称叫“古印度”而选印度；伊拉克是两河流域，埃及是尼罗河流域。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-indus-china-q3",
+      "lessonId": "j1-history-indus-china",
+      "prompt": "下列哪一项最能说明印度河流域的城市经过统一规划？",
+      "choices": [
+        "城里出土了许多陶器",
+        "城市靠近河流",
+        "街道呈棋盘式，砖块大小一致，并有有盖的排水沟",
+        "居民会种植农作物"
+      ],
+      "answer": 2,
+      "explanation": "棋盘式街道、统一的砖块和连接全城的排水沟，都需要事先设计和统一管理。靠近河流、有陶器和种植农作物在许多村落都有，不能证明城市经过规划。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-indus-china-q4",
+      "lessonId": "j1-history-indus-china",
+      "prompt": "商朝的青铜器主要用来做什么？",
+      "choices": [
+        "普通农民耕田的农具",
+        "祭祀用的礼器和兵器",
+        "交易用的钱币",
+        "建造房屋的材料"
+      ],
+      "answer": 1,
+      "explanation": "商朝青铜珍贵，只有贵族拥有，主要铸成盛放食物和酒的祭祀礼器以及兵器。以为青铜用来做普通农具是常见误解。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-indus-china-q5",
+      "lessonId": "j1-history-indus-china",
+      "prompt": "历史学家对印度河文明的国王和宗教了解得比商朝少，最主要的原因是什么？",
+      "choices": [
+        "印度河文明没有留下任何遗物",
+        "印度河的城市规模比商朝的城市小",
+        "印度河文明比商朝晚出现",
+        "印度河的文字至今未能破译"
+      ],
+      "answer": 3,
+      "explanation": "商朝有大量已能读懂的甲骨文可以和《史记》对照，印度河文字却仍未破译，政治和宗教细节难以确定。印度河文明留下了城市、印章等大量遗物，而且比商朝更早出现。",
+      "difficulty": 3,
+      "syllabus": [
+        "uec-j1-hist-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-greece-rome-q1",
+      "lessonId": "j1-history-greece-rome",
+      "prompt": "古代奥林匹克运动会在哪里举行？",
+      "choices": [
+        "雅典",
+        "奥林匹亚",
+        "罗马",
+        "斯巴达"
+      ],
+      "answer": 1,
+      "explanation": "古代奥运会在希腊南部的奥林匹亚举行，那里是祭祀宙斯的圣地。选雅典是把1896年第一届现代奥运会的地点和古代奥运会混淆了。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-6"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-greece-rome-q2",
+      "lessonId": "j1-history-greece-rome",
+      "prompt": "罗马共和时期，掌握最高行政权的是谁？",
+      "choices": [
+        "每年选出的两名执政官",
+        "终身在位的皇帝",
+        "由抽签产生的五百人议事会",
+        "世袭的国王"
+      ],
+      "answer": 0,
+      "explanation": "罗马共和每年选出两名执政官，任期一年，可以互相否决。皇帝是公元前27年以后帝国时期的领导人；五百人议事会属于雅典，不是罗马。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-6"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-greece-rome-q3",
+      "lessonId": "j1-history-greece-rome",
+      "prompt": "雅典设立陶片放逐法，主要目的是什么？",
+      "choices": [
+        "惩罚偷窃的罪犯",
+        "选出新的执政官",
+        "防止有人权力过大而成为独裁者",
+        "决定城邦是否参加奥运会"
+      ],
+      "answer": 2,
+      "explanation": "陶片放逐法让公民投票，把可能威胁城邦的人放逐十年，以预防独裁。被放逐者保留公民身份和财产，所以它不是惩罚罪犯的刑罚；执政官则属于罗马。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-6"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-greece-rome-q4",
+      "lessonId": "j1-history-greece-rome",
+      "prompt": "下列哪一种语言不是由拉丁文演变而来的？",
+      "choices": [
+        "法语",
+        "西班牙语",
+        "罗马尼亚语",
+        "马来语"
+      ],
+      "answer": 3,
+      "explanation": "法语、西班牙语和罗马尼亚语都属于由拉丁文演变而来的罗曼语族。马来文虽然使用拉丁字母（Rumi），但马来语本身不是从拉丁文演变来的，不要把“用拉丁字母”和“由拉丁文演变”混为一谈。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-6"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-greece-rome-q5",
+      "lessonId": "j1-history-greece-rome",
+      "prompt": "某年雅典举行陶片放逐投票，共投出5500块陶片，其中2000块写着同一个人的名字。结果会怎样？",
+      "choices": [
+        "投票无效，这个人不必离开雅典",
+        "这个人被放逐十年",
+        "这个人被没收全部财产",
+        "这个人失去公民身份"
+      ],
+      "answer": 0,
+      "explanation": "陶片总数至少要有6000块投票才有效，5500块不够，所以投票无效。即使投票有效，被放逐者也只是离开十年，仍保留财产和公民身份，所以没收财产和失去公民身份两项都不对。",
+      "difficulty": 3,
+      "syllabus": [
+        "uec-j1-hist-6"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-buddhism-q1",
+      "lessonId": "j1-history-buddhism",
+      "prompt": "佛陀在哪里的菩提树下觉悟？",
+      "choices": [
+        "鹿野苑",
+        "菩提伽耶",
+        "蓝毗尼",
+        "拘尸那罗"
+      ],
+      "answer": 1,
+      "explanation": "佛陀在菩提伽耶的菩提树下觉悟。鹿野苑是他第一次讲道的地方，最容易混淆；蓝毗尼是出生地，拘尸那罗是去世的地方。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-buddhism-q2",
+      "lessonId": "j1-history-buddhism",
+      "prompt": "佛教经典“三藏”包括哪三部分？",
+      "choices": [
+        "佛、法、僧",
+        "苦、集、灭",
+        "戒、定、慧",
+        "经、律、论"
+      ],
+      "answer": 3,
+      "explanation": "三藏是经藏、律藏和论藏。佛、法、僧是佛教徒尊敬的“三宝”，不是经典，这是最常见的陷阱；苦、集、灭只是四谛的一部分。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-buddhism-q3",
+      "lessonId": "j1-history-buddhism",
+      "prompt": "泰国和缅甸的佛教主要属于哪一个传统？它最早经哪里传来？",
+      "choices": [
+        "上座部佛教，经斯里兰卡传来",
+        "大乘佛教，经中国传来",
+        "上座部佛教，经日本传来",
+        "大乘佛教，经朝鲜半岛传来"
+      ],
+      "answer": 0,
+      "explanation": "南传佛教经斯里兰卡传到缅甸、泰国等东南亚大陆国家，以上座部佛教为主。经中国传播的是北传大乘佛教，传到朝鲜半岛和日本，不是泰国和缅甸。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-buddhism-q4",
+      "lessonId": "j1-history-buddhism",
+      "prompt": "四谛中的“道谛”指的是什么？",
+      "choices": [
+        "人生有种种的苦",
+        "苦来自贪欲和执著",
+        "止息苦的方法，也就是八正道",
+        "苦是可以止息的"
+      ],
+      "answer": 2,
+      "explanation": "道谛说明止息苦的方法，就是八正道。“苦是可以止息的”是灭谛，与道谛意思接近，容易选错；另外两项分别是苦谛和集谛。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-buddhism-q5",
+      "lessonId": "j1-history-buddhism",
+      "prompt": "唐朝僧人义净在7世纪从海路前往印度，途中在室利佛逝学习，并建议中国僧人先在那里学习。这件事最能说明什么？",
+      "choices": [
+        "佛教最早产生于苏门答腊",
+        "东南亚的海上王国曾是重要的佛教学习中心",
+        "佛教只能经陆上丝绸之路传播",
+        "义净是佛教的创立者"
+      ],
+      "answer": 1,
+      "explanation": "义净记载室利佛逝有一千多名僧人研究佛学，说明东南亚是海上佛教交流的重要一站。佛教产生于古印度，不是苏门答腊；这件事恰好说明海路也能传播佛教。",
+      "difficulty": 3,
+      "syllabus": [
+        "uec-j1-hist-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-christianity-q1",
+      "lessonId": "j1-history-christianity",
+      "prompt": "基督教的经典《圣经》由哪两部分组成？",
+      "choices": [
+        "经藏和律藏",
+        "《古兰经》和圣训",
+        "《旧约》和《新约》",
+        "《论语》和《孟子》"
+      ],
+      "answer": 2,
+      "explanation": "《圣经》分为《旧约》和《新约》，《新约》记载耶稣的生平和使徒书信。经藏和律藏属于佛教的三藏，《古兰经》是伊斯兰教的经典。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-christianity-q2",
+      "lessonId": "j1-history-christianity",
+      "prompt": "1517年马丁·路德写下《九十五条论纲》，引发了什么运动？",
+      "choices": [
+        "宗教改革",
+        "文艺复兴",
+        "东西教会分裂",
+        "《米兰敕令》"
+      ],
+      "answer": 0,
+      "explanation": "马丁·路德引发宗教改革，产生新教。东西教会分裂发生在1054年，比宗教改革早约460年，不要混淆。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-christianity-q3",
+      "lessonId": "j1-history-christianity",
+      "prompt": "1054年东西教会分裂后，以君士坦丁堡为中心的一方称为什么？",
+      "choices": [
+        "天主教",
+        "新教",
+        "犹太教",
+        "东正教"
+      ],
+      "answer": 3,
+      "explanation": "以君士坦丁堡为中心的东部教会称为东正教。以罗马为中心的称为天主教，这是最容易选错的一项；新教要到1517年宗教改革后才出现。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-christianity-q4",
+      "lessonId": "j1-history-christianity",
+      "prompt": "下列哪一组事件按时间先后排列正确？",
+      "choices": [
+        "基督教成为罗马国教→《米兰敕令》→宗教改革",
+        "《米兰敕令》→基督教成为罗马国教→东西教会分裂",
+        "东西教会分裂→《米兰敕令》→宗教改革",
+        "宗教改革→东西教会分裂→基督教成为罗马国教"
+      ],
+      "answer": 1,
+      "explanation": "正确顺序是313年《米兰敕令》、380年成为国教、1054年东西教会分裂。第一项把380年放在313年前面，是先后颠倒的陷阱。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-christianity-q5",
+      "lessonId": "j1-history-christianity",
+      "prompt": "马六甲圣保罗山上的教堂先后由哪两个欧洲势力使用？他们分别信奉基督教的哪一派别？",
+      "choices": [
+        "先是葡萄牙人，信奉天主教；后是荷兰人，信奉新教",
+        "先是荷兰人，信奉天主教；后是葡萄牙人，信奉新教",
+        "先是英国人，信奉东正教；后是荷兰人，信奉天主教",
+        "先是葡萄牙人，信奉新教；后是荷兰人，信奉东正教"
+      ],
+      "answer": 0,
+      "explanation": "葡萄牙人1511年攻占马六甲，带来天主教，1521年在山上建小教堂；荷兰人1641年取得马六甲，信奉新教，把它改名为圣保罗教堂。第二项把两国的先后和派别都弄反了。",
+      "difficulty": 3,
+      "syllabus": [
+        "uec-j1-hist-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-islam-q1",
+      "lessonId": "j1-history-islam",
+      "prompt": "穆斯林礼拜和聚会的主要场所是什么？",
+      "choices": [
+        "清真寺",
+        "教堂",
+        "佛寺",
+        "孔庙"
+      ],
+      "answer": 0,
+      "explanation": "穆斯林在清真寺礼拜、学习和聚会。教堂是基督教的礼拜场所，佛寺属于佛教，都不是伊斯兰教的场所。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-islam-q2",
+      "lessonId": "j1-history-islam",
+      "prompt": "伊斯兰历以哪一年作为纪元的开始？",
+      "choices": [
+        "570年",
+        "610年",
+        "622年",
+        "632年"
+      ],
+      "answer": 2,
+      "explanation": "622年先知穆罕默德从麦加迁往麦地那，称为希吉拉，伊斯兰历以这一年为纪元。610年是第一次启示的年份，最容易被误选。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-islam-q3",
+      "lessonId": "j1-history-islam",
+      "prompt": "五功中的“斋”指的是什么？",
+      "choices": [
+        "每天礼拜五次",
+        "在斋月期间白天斋戒",
+        "缴纳天课帮助有需要的人",
+        "到麦加朝觐"
+      ],
+      "answer": 1,
+      "explanation": "“斋”是在斋月期间白天斋戒。每天礼拜五次是“礼”，缴纳天课是“课”，到麦加朝觐是“朝”，要按名称对应清楚。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-islam-q4",
+      "lessonId": "j1-history-islam",
+      "prompt": "登嘉楼石碑为什么在历史上很重要？",
+      "choices": [
+        "它是马来半岛最早的汉文石碑",
+        "它记录了葡萄牙人攻占马六甲的经过",
+        "它刻有《马六甲法典》的全文",
+        "它用爪夷文刻成，是马来世界目前所知最早的爪夷文书写证据，也说明伊斯兰教已经传入"
+      ],
+      "answer": 3,
+      "explanation": "登嘉楼石碑用爪夷文刻成，内容提到伊斯兰教的规定，属于14世纪。它比葡萄牙攻占马六甲（1511年）早得多，也不是汉文石碑或法典全文。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-islam-q5",
+      "lessonId": "j1-history-islam",
+      "prompt": "下列哪一项最能说明伊斯兰教主要是通过和平的贸易网络传入马来群岛？",
+      "choices": [
+        "8世纪初伊斯兰教传到伊比利亚半岛",
+        "622年先知穆罕默德迁往麦地那",
+        "穆斯林商人在港口居住、与当地人通婚，港口统治者皈依后周边地区也随着接受",
+        "630年麦加归顺"
+      ],
+      "answer": 2,
+      "explanation": "商人定居、通婚和港口统治者皈依，正是伊斯兰教传入马来群岛的主要方式。其他三项都是真实的事件，但发生在阿拉伯半岛或欧洲，不能说明马来群岛的情况。",
+      "difficulty": 3,
+      "syllabus": [
+        "uec-j1-hist-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-malacca-government-q1",
+      "lessonId": "j1-history-malacca-government",
+      "prompt": "马六甲王朝中，地位仅次于苏丹、担任首席大臣的是谁？",
+      "choices": [
+        "海军将领",
+        "天猛公",
+        "沙班达尔",
+        "盘陀诃罗"
+      ],
+      "answer": 3,
+      "explanation": "盘陀诃罗（Bendahara）是首席大臣，也是苏丹的顾问。海军将领和天猛公是四大臣中的其他职位，沙班达尔是港务官，地位都比盘陀诃罗低。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-4"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-malacca-government-q2",
+      "lessonId": "j1-history-malacca-government",
+      "prompt": "负责维持国内治安、逮捕犯人和管理监狱的大臣是谁？",
+      "choices": [
+        "盘陀诃罗",
+        "天猛公",
+        "财政大臣",
+        "海军将领"
+      ],
+      "answer": 1,
+      "explanation": "天猛公（Temenggung）负责陆上治安、逮捕犯人和管理监狱。海军将领管的是海军和海上航道，两者最容易对调。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-4"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-malacca-government-q3",
+      "lessonId": "j1-history-malacca-government",
+      "prompt": "《马六甲海事法》主要管理哪方面的事务？",
+      "choices": [
+        "王位由谁继承",
+        "苏丹宫廷的礼仪",
+        "船只航行时船长和船员的职权、船上犯罪和贸易事务",
+        "陆上土地的买卖"
+      ],
+      "answer": 2,
+      "explanation": "《马六甲海事法》管理海上航行的船只，包括船长职权、船员职责、船上犯罪和贸易税务。陆上的事务由《马六甲法典》规定。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-4"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-malacca-government-q4",
+      "lessonId": "j1-history-malacca-government",
+      "prompt": "敦霹雳在1456年至1498年担任盘陀诃罗，他先后辅助了几位苏丹？",
+      "choices": [
+        "4位",
+        "2位",
+        "1位",
+        "8位"
+      ],
+      "answer": 0,
+      "explanation": "敦霹雳先后辅助苏丹慕扎法沙、曼苏沙、阿劳丁利亚沙和马末沙，共4位。8是四大臣之下第二级官员的人数，不要混淆。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-4"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-malacca-government-q5",
+      "lessonId": "j1-history-malacca-government",
+      "prompt": "一艘商船驶往马六甲途中，有船员在船上偷窃；船靠岸后，又有人在市场斗殴。下列哪一项处理方式最符合马六甲的制度？",
+      "choices": [
+        "两件事都由海军将领按《马六甲法典》处理",
+        "两件事都由财政大臣按《马六甲海事法》处理",
+        "船上偷窃由天猛公处理，市场斗殴由船长处理",
+        "船上偷窃由船长按《马六甲海事法》处理，市场斗殴由天猛公按《马六甲法典》处理"
+      ],
+      "answer": 3,
+      "explanation": "航行中船上的事由船长按《马六甲海事法》处理；陆上市场的治安由天猛公负责，依据《马六甲法典》。第三项把陆上和海上的负责人对调了。",
+      "difficulty": 3,
+      "syllabus": [
+        "uec-j1-hist-4"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-qin-han-q1",
+      "lessonId": "j1-history-qin-han",
+      "prompt": "秦朝在哪一年统一全国？",
+      "choices": [
+        "公元前202年",
+        "公元前221年",
+        "公元前138年",
+        "公元前207年"
+      ],
+      "answer": 1,
+      "explanation": "秦朝在公元前221年统一全国。公元前207年是秦朝灭亡的年份，公元前202年是刘邦建立汉朝，都很容易混淆。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-5"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-qin-han-q2",
+      "lessonId": "j1-history-qin-han",
+      "prompt": "秦始皇统一文字时，推行哪一种字体作为规范字体？",
+      "choices": [
+        "小篆",
+        "楷书",
+        "行书",
+        "甲骨文"
+      ],
+      "answer": 0,
+      "explanation": "秦朝以秦国文字为基础，推行小篆作为规范字体。甲骨文是商朝的文字，比秦朝早得多。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-5"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-qin-han-q3",
+      "lessonId": "j1-history-qin-han",
+      "prompt": "汉武帝派张骞出使西域，最初的目的是什么？",
+      "choices": [
+        "购买大量丝绸",
+        "把佛教带回中国",
+        "寻找通往东南亚的海上航线",
+        "联合大月氏共同对抗匈奴"
+      ],
+      "answer": 3,
+      "explanation": "张骞最初的任务是联合大月氏对抗匈奴。丝绸贸易是之后往来增多才发展起来的结果，不是出使的最初目的。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-5"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-qin-han-q4",
+      "lessonId": "j1-history-qin-han",
+      "prompt": "秦朝郡县制的主要特点是什么？",
+      "choices": [
+        "诸侯世代管理自己的封地",
+        "郡县长官由当地贵族推选",
+        "郡县长官由皇帝任免，不能世袭",
+        "通过考试选拔郡县长官"
+      ],
+      "answer": 2,
+      "explanation": "郡县制的特点是长官由皇帝任免、不能世袭，权力集中在中央。诸侯世代管理封地是分封制，正是秦朝废除的制度；考试选官是隋朝以后的科举。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-5"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-qin-han-q5",
+      "lessonId": "j1-history-qin-han",
+      "prompt": "下列哪一项正确配对了秦朝的措施和汉武帝的措施？",
+      "choices": [
+        "秦朝：独尊儒术；汉武帝：统一度量衡",
+        "秦朝：统一文字和货币；汉武帝：设立太学，以五经为教材",
+        "秦朝：设立太学；汉武帝：推行小篆",
+        "秦朝：派张骞出使西域；汉武帝：推行分封制"
+      ],
+      "answer": 1,
+      "explanation": "统一文字和货币是秦始皇的措施；设立太学、以五经为教材是汉武帝的措施。第一项把两人的措施对调了，派张骞出使西域的也是汉武帝而不是秦朝。",
+      "difficulty": 3,
+      "syllabus": [
+        "uec-j1-hist-5"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-china-heritage-q1",
+      "lessonId": "j1-history-china-heritage",
+      "prompt": "东汉时期改进造纸方法、造出“蔡侯纸”的人是谁？",
+      "choices": [
+        "毕昇",
+        "张衡",
+        "蔡伦",
+        "沈括"
+      ],
+      "answer": 2,
+      "explanation": "蔡伦约在105年改进造纸方法。毕昇发明活字印刷，沈括是记载活字印刷的作者，都和造纸术无关。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-5"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-china-heritage-q2",
+      "lessonId": "j1-history-china-heritage",
+      "prompt": "北宋庆历年间发明胶泥活字印刷的人是谁？",
+      "choices": [
+        "蔡伦",
+        "祖冲之",
+        "沈括",
+        "毕昇"
+      ],
+      "answer": 3,
+      "explanation": "胶泥活字是平民毕昇发明的。沈括在《梦溪笔谈》中记载了这件事，但他不是发明者，这是最容易选错的一项。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-5"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-china-heritage-q3",
+      "lessonId": "j1-history-china-heritage",
+      "prompt": "现存世界上最早有明确日期的印刷书籍是哪一本？",
+      "choices": [
+        "868年印制的《金刚经》",
+        "沈括的《梦溪笔谈》",
+        "1044年编成的《武经总要》",
+        "朱彧的《萍洲可谈》"
+      ],
+      "answer": 0,
+      "explanation": "敦煌藏经洞发现的《金刚经》印于868年，是现存最早有明确日期的印刷书籍。《武经总要》以记载火药配方著名，不是最早的印刷书。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-5"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-china-heritage-q4",
+      "lessonId": "j1-history-china-heritage",
+      "prompt": "活字印刷比雕版印刷优胜的地方是什么？",
+      "choices": [
+        "完全不需要使用纸张",
+        "单个字可以拆下重复使用，印新书不必重新刻整块板",
+        "可以印出彩色照片",
+        "完全不需要人手操作"
+      ],
+      "answer": 1,
+      "explanation": "活字是一个个独立的字，印完可以拆下重新排版。雕版每印一本新书都要重刻整块木板。活字印刷仍然要用纸和人手排版。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-5"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-china-heritage-q5",
+      "lessonId": "j1-history-china-heritage",
+      "prompt": "过去流行的说法认为造纸术是751年怛罗斯之战后由战俘传到撒马尔罕的，但考古发现撒马尔罕在751年前几十年已经使用纸张。最合理的结论是什么？",
+      "choices": [
+        "这证明造纸术是阿拉伯人发明的",
+        "这证明怛罗斯之战从未发生",
+        "“战俘传入”的说法值得怀疑，造纸术很可能更早已传到中亚",
+        "这说明纸张最早出现在欧洲"
+      ],
+      "answer": 2,
+      "explanation": "考古证据早于751年，只能说明纸张在战役前已传到撒马尔罕，因此“战俘传入”的说法值得怀疑。它并不能否定战役本身，也不能说明造纸术来自阿拉伯或欧洲。",
+      "difficulty": 3,
+      "syllabus": [
+        "uec-j1-hist-5"
       ],
       "addedOn": "2026-12-12"
     }
