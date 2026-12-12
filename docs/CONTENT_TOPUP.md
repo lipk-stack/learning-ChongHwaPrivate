@@ -6,7 +6,7 @@ Junior One lessons, detailed lesson text, quiz questions and game rounds live in
 Every lesson opens on its detailed lesson (a "guide") before its questions, so **a new lesson always ships with its
 guide the same day**, and the validator refuses a lesson without one.
 
-Hosting: Cloudflare Pages project `chph-tutor` (https://chph-tutor.pages.dev) is connected to this repository and
+Hosting: Cloudflare Pages project `highschool-tutor` (https://highschool-tutor.pages.dev) is connected to this repository and
 builds `main` with `npm run build` into `dist` (Node 22). A commit to `main` that passes the checks goes live in a
 few minutes; other branches get a preview address. The old Netlify site (`netlify.toml`) still builds `main` too
 until it is retired.
@@ -166,6 +166,6 @@ option must be valid arithmetic that does not equal 24 (the validator computes t
    a top-up commit may only change content files.
 8. `git commit -m "content: daily top-up YYYY-MM-DD (N questions, M lessons)"` and `git push origin main`.
    If the push is rejected because `main` moved, `git pull --rebase` and repeat from step 5.
-9. Cloudflare Pages (`chph-tutor`) rebuilds `main` and publishes it at https://chph-tutor.pages.dev, usually within
+9. Cloudflare Pages (`highschool-tutor`) rebuilds `main` and publishes it at https://highschool-tutor.pages.dev, usually within
    a few minutes. The app shows the new items after the next load (PWA cache refreshes automatically). If the
    build fails there, the live site keeps the last good version; the checks in step 5 run the same build.
