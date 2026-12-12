@@ -36,17 +36,16 @@ export function Onboarding() {
     <div className="onboarding-backdrop" role="dialog" aria-modal="true" aria-labelledby="onboarding-title">
       <section className="onboarding-panel">
         <div className="onboarding-visual" aria-hidden="true">
-          <div className="onboarding-symbol"><Sparkles /></div>
-          <p>初一每一课，每天都有新题。</p>
-          <div className="notebook-lines" />
+          <span className="brand-mark large">知</span>
+          <p><Sparkles /> 先读懂课文，再练几道题。</p>
         </div>
         <div className="onboarding-content">
-          <div className="onboarding-progress" aria-label={`设置进度 ${step + 1}/3`}>
+          <div className="dots" role="img" aria-label={`设置进度 ${step + 1}/3`}>
             {[0, 1, 2].map((index) => <span key={index} className={index <= step ? 'active' : ''} />)}
           </div>
           {step === 0 ? (
             <>
-              <p className="section-label">你的学习空间</p>
+              <p className="eyebrow">你的学习空间</p>
               <h1 id="onboarding-title">欢迎来到知行伴学</h1>
               <p>这是为隆中华初一课程准备的私人学习空间，也保留小六衔接复习。先告诉我该怎么称呼你。</p>
               <label className="field-label" htmlFor="student-name">你的名字或昵称</label>
@@ -59,29 +58,30 @@ export function Onboarding() {
                 autoComplete="nickname"
                 autoFocus
               />
-              <div className="setup-facts">
-                <span><Check /> 吉隆坡校本部</span>
-                <span><Check /> 统考与 KSSM 双轨对照</span>
-                <span><Check /> 华文、BM、English、数学、科学</span>
+              <div className="check-list facts-list">
+                <span><Check aria-hidden="true" /> 吉隆坡校本部</span>
+                <span><Check aria-hidden="true" /> 统考与 KSSM 双轨对照</span>
+                <span><Check aria-hidden="true" /> 华文、BM、English、数学、科学</span>
               </div>
             </>
           ) : null}
           {step === 1 ? (
             <>
-              <p className="section-label">让学习更像你</p>
+              <p className="eyebrow">让学习更像你</p>
               <h1 id="onboarding-title">怎样学最有劲？</h1>
               <p>我们会把你喜欢的方式融入任务。每一课仍然以真正掌握为目标。</p>
-              <div className="interest-grid">
+              <div className="option-grid">
                 {interests.map(({ value, label, icon: Icon }) => (
                   <button
                     key={value}
                     type="button"
-                    className={selectedInterests.includes(value) ? 'interest-option selected' : 'interest-option'}
+                    className={selectedInterests.includes(value) ? 'option-card selected' : 'option-card'}
+                    aria-pressed={selectedInterests.includes(value)}
                     onClick={() => toggleInterest(value)}
                   >
-                    <Icon />
+                    <Icon aria-hidden="true" />
                     <span>{label}</span>
-                    {selectedInterests.includes(value) ? <Check className="selection-check" /> : null}
+                    {selectedInterests.includes(value) ? <Check className="option-check" aria-hidden="true" /> : null}
                   </button>
                 ))}
               </div>
@@ -100,14 +100,15 @@ export function Onboarding() {
           ) : null}
           {step === 2 ? (
             <>
-              <p className="section-label">家长与隐私</p>
+              <p className="eyebrow">家长与隐私</p>
               <h1 id="onboarding-title">设一个家长 PIN</h1>
               <p>家长区可以查看进度、备份资料和管理聊天记录。PIN 只保存在这台设备。</p>
               <label className="field-label" htmlFor="parent-pin">4–6 位数字 PIN</label>
-              <div className="pin-field">
+              <div className="input-with-icon">
                 <LockKeyhole aria-hidden="true" />
                 <input
                   id="parent-pin"
+                className="text-input large"
                   value={parentPin}
                   inputMode="numeric"
                   pattern="[0-9]*"
@@ -116,7 +117,7 @@ export function Onboarding() {
                   placeholder="可稍后设置"
                 />
               </div>
-              <div className="privacy-note">
+              <div className="note-card">
                 <LockKeyhole aria-hidden="true" />
                 <div>
                   <strong>免费、离线优先</strong>
@@ -129,11 +130,11 @@ export function Onboarding() {
             {step > 0 ? <button className="button ghost" type="button" onClick={() => setStep(step - 1)}>上一步</button> : <span />}
             {step < 2 ? (
               <button className="button primary" type="button" onClick={() => setStep(step + 1)}>
-                继续 <ArrowRight />
+                继续 <ArrowRight aria-hidden="true" />
               </button>
             ) : (
               <button className="button primary" type="button" onClick={finish}>
-                开始学习 <ArrowRight />
+                开始学习 <ArrowRight aria-hidden="true" />
               </button>
             )}
           </div>

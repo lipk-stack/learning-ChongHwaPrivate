@@ -1,0 +1,701 @@
+{
+  "subjectId": "j1-rbt",
+  "guides": [
+    {
+      "lessonId": "j1-rbt-intro",
+      "addedOn": "2026-12-12",
+      "hook": "Beg sekolah, botol air dan kerusi di kelas anda semuanya direka oleh seseorang untuk menyelesaikan masalah. Dalam pelajaran ini anda akan belajar apa itu reka bentuk dan teknologi, membezakan keperluan dengan kehendak, dan menulis pernyataan masalah yang berfokus pada pengguna.",
+      "sections": [
+        {
+          "heading": "Apakah reka bentuk dan teknologi?",
+          "body": [
+            "Reka bentuk ialah proses merancang sesuatu produk atau sistem untuk menyelesaikan masalah atau memenuhi keperluan manusia. Teknologi pula ialah penggunaan pengetahuan, bahan dan alatan untuk menghasilkan penyelesaian itu.",
+            "Seorang pereka bentuk tidak hanya memikirkan rupa yang cantik. Dia perlu mengimbangkan beberapa perkara serentak: fungsi produk, pengguna, bahan, keselamatan, kos dan kesan kepada alam sekitar.",
+            "Contohnya, bekas alat tulis yang cantik tetapi mudah terbalik di atas meja tidak menyelesaikan masalah murid. Reka bentuk yang baik bermula dengan memahami masalah sebenar."
+          ]
+        },
+        {
+          "heading": "Keperluan dan kehendak",
+          "body": [
+            "Keperluan ialah sesuatu yang mesti ada supaya produk dapat berfungsi atau supaya pengguna dapat hidup dan bekerja dengan baik. Kehendak ialah sesuatu yang diingini untuk menambah keselesaan atau daya tarikan, tetapi produk masih boleh berfungsi tanpanya.",
+            "Pereka bentuk mesti memenuhi keperluan dahulu. Kehendak boleh ditambah jika masa, bahan dan kos mengizinkan."
+          ],
+          "table": {
+            "caption": "Contoh bagi bekas alat tulis",
+            "headers": ["Ciri", "Keperluan atau kehendak?", "Sebab"],
+            "rows": [
+              ["Tapak yang lebar supaya tidak mudah terbalik", "Keperluan", "Inilah masalah yang hendak diselesaikan."],
+              ["Ruang yang muat pen, pensel dan pembaris", "Keperluan", "Tanpanya produk tidak berfungsi."],
+              ["Tepi yang licin dan tidak tajam", "Keperluan", "Keselamatan pengguna."],
+              ["Warna kegemaran pengguna", "Kehendak", "Menambah daya tarikan sahaja."],
+              ["Lampu LED kecil", "Kehendak", "Bukan syarat untuk menyimpan alat tulis."]
+            ]
+          },
+          "note": "Bezakan keperluan dengan kehendak sebelum mula melakar idea."
+        },
+        {
+          "heading": "Menulis pernyataan masalah",
+          "body": [
+            "Pernyataan masalah ialah ayat ringkas yang menerangkan siapa pengguna, apa yang mereka perlukan dan mengapa. Pernyataan yang baik berfokus pada pengguna, bukan pada produk yang sudah anda bayangkan.",
+            "Satu pola yang mudah ialah: [Pengguna] memerlukan [sesuatu] yang [syarat penting] kerana [sebab]. Contohnya: 'Murid memerlukan bekas alat tulis yang tidak mudah terbalik kerana meja di kelas sering bergoyang.'"
+          ],
+          "bullets": [
+            "Nyatakan pengguna dengan jelas: murid, warga emas, peniaga kecil.",
+            "Nyatakan masalah sebenar, bukan penyelesaian.",
+            "Masukkan syarat yang boleh diuji kemudian, seperti 'tidak mudah terbalik'."
+          ]
+        },
+        {
+          "heading": "Kriteria reka bentuk",
+          "body": [
+            "Kriteria ialah syarat yang digunakan untuk menilai sama ada sesuatu reka bentuk berjaya. Kriteria ditulis selepas pernyataan masalah dan digunakan semula semasa menguji prototaip.",
+            "Kriteria yang baik boleh diukur atau diperiksa, contohnya 'tidak terbalik apabila meja digoncang perlahan' lebih jelas daripada 'kukuh'."
+          ],
+          "table": {
+            "caption": "Aspek kriteria",
+            "headers": ["Aspek", "Soalan yang ditanya"],
+            "rows": [
+              ["Fungsi", "Adakah produk melakukan tugasnya?"],
+              ["Pengguna", "Adakah produk sesuai dengan saiz, umur dan kebolehan pengguna?"],
+              ["Bahan", "Adakah bahan cukup kuat dan mudah didapati?"],
+              ["Keselamatan", "Adakah tepi tajam, bahagian kecil atau bahan beracun?"],
+              ["Kos", "Adakah kos berpatutan untuk pengguna?"],
+              ["Alam sekitar", "Bolehkah bahan dikitar semula atau digunakan semula?"]
+            ]
+          }
+        }
+      ],
+      "examples": [
+        {
+          "title": "Mengasingkan keperluan dan kehendak",
+          "problem": "Anda mereka botol air untuk murid sekolah rendah. Kelaskan: (a) penutup yang tidak bocor, (b) gambar kartun, (c) saiz yang muat dalam poket sisi beg.",
+          "steps": [
+            "Tanya: bolehkah botol berfungsi tanpa ciri ini?",
+            "Tanpa penutup yang tidak bocor, buku dalam beg akan basah. Jadi (a) keperluan.",
+            "Botol masih berfungsi tanpa gambar kartun. Jadi (b) kehendak.",
+            "Botol yang tidak muat dalam poket sisi menyusahkan murid membawanya. Jadi (c) keperluan."
+          ],
+          "answer": "Keperluan: (a) dan (c). Kehendak: (b)."
+        },
+        {
+          "title": "Membaiki pernyataan masalah",
+          "problem": "Pernyataan asal: 'Saya mahu membuat kotak kayu yang cantik.' Tulis semula supaya berfokus pada pengguna.",
+          "steps": [
+            "Pernyataan asal berfokus pada produk dan citarasa pereka, bukan pengguna.",
+            "Kenal pasti pengguna dan masalahnya: guru kelas yang sering kehilangan pen papan putih dan pemadam di atas meja.",
+            "Gunakan pola: pengguna + memerlukan + syarat + sebab."
+          ],
+          "answer": "Guru kelas memerlukan bekas yang dapat menyimpan pen papan putih dan pemadam di satu tempat kerana alatan itu sering hilang di atas meja guru."
+        },
+        {
+          "title": "Menulis kriteria yang boleh diuji",
+          "problem": "Tulis tiga kriteria bagi bekas alat tulis yang tidak mudah terbalik.",
+          "steps": [
+            "Fungsi: boleh memuatkan sekurang-kurangnya 10 batang pen dan pensel.",
+            "Kestabilan: tidak terbalik apabila sebatang pen dicabut dengan pantas.",
+            "Keselamatan: semua tepi dilicinkan dan tiada serpihan."
+          ],
+          "answer": "Muat 10 batang alat tulis; tidak terbalik semasa pen dicabut; semua tepi licin dan selamat."
+        }
+      ],
+      "terms": [
+        ["reka bentuk", "proses merancang produk atau sistem untuk menyelesaikan masalah", "设计"],
+        ["teknologi", "penggunaan pengetahuan, bahan dan alatan untuk menghasilkan penyelesaian", "科技"],
+        ["keperluan", "perkara yang mesti ada supaya produk berfungsi", "需要"],
+        ["kehendak", "perkara yang diingini tetapi tidak wajib", "想要"],
+        ["fungsi", "tugas yang perlu dilakukan oleh produk", "功能"],
+        ["kriteria", "syarat yang digunakan untuk menilai reka bentuk", "标准"]
+      ],
+      "mistakes": [
+        "Menulis pernyataan masalah yang sudah menyebut penyelesaian, seperti 'Saya mahu membuat rak kayu'. Nyatakan masalah pengguna dahulu.",
+        "Menganggap semua ciri menarik sebagai keperluan. Tanya: bolehkah produk berfungsi tanpanya?",
+        "Menulis kriteria yang kabur seperti 'cantik' atau 'bagus' yang tidak boleh diuji.",
+        "Melupakan keselamatan dan kesan kepada alam sekitar semasa memilih bahan."
+      ],
+      "summary": [
+        "Reka bentuk menyelesaikan keperluan manusia.",
+        "Pereka mengimbangkan fungsi, pengguna, bahan, keselamatan, kos dan alam sekitar.",
+        "Bezakan keperluan (mesti ada) dengan kehendak (tambahan).",
+        "Pernyataan masalah berfokus pada pengguna: siapa, perlu apa, mengapa.",
+        "Kriteria ialah syarat yang boleh diuji untuk menilai reka bentuk."
+      ]
+    },
+    {
+      "lessonId": "j1-rbt-project",
+      "addedOn": "2026-12-12",
+      "hook": "Projek RBT anda perlu siap sebelum tarikh akhir dan tidak melebihi bajet. Dalam pelajaran ini anda akan belajar memecahkan projek kepada tugas, membina jadual kerja yang realistik, mengenal pasti risiko dan mengira kos pengeluaran.",
+      "sections": [
+        {
+          "heading": "Apakah pengurusan projek?",
+          "body": [
+            "Projek ialah kerja yang mempunyai matlamat jelas, tarikh mula dan tarikh tamat. Pengurusan projek bermaksud merancang, melaksana dan memantau projek supaya matlamat itu tercapai dalam masa dan kos yang ditetapkan.",
+            "Projek dipecahkan kepada lima perkara: tugas, masa, sumber, risiko dan kos. Apabila setiap perkara dirancang, kemajuan projek dapat dipantau dan masalah dapat dikesan lebih awal."
+          ]
+        },
+        {
+          "heading": "Membina jadual kerja",
+          "body": [
+            "Jadual kerja ialah susunan tugas mengikut tempoh masa. Mulakan dengan menyenaraikan semua tugas, kemudian susun mengikut urutan. Sesetengah tugas mesti menunggu tugas lain siap; contohnya, anda tidak boleh mengecat sebelum memotong dan memasang bahan.",
+            "Jadual yang realistik memberi masa yang cukup untuk setiap tugas, termasuk masa untuk menguji dan membaiki. Carta Gantt sering digunakan untuk menunjukkan tugas dalam bentuk palang mengikut minggu."
+          ],
+          "table": {
+            "caption": "Jadual kerja projek bekas alat tulis (6 minggu)",
+            "headers": ["Tugas", "Minggu", "Bergantung pada"],
+            "rows": [
+              ["Kenal pasti masalah dan kumpul maklumat", "1", "-"],
+              ["Lakar idea dan pilih idea terbaik", "2", "Kumpul maklumat"],
+              ["Sediakan senarai bahan dan kira kos", "3", "Idea terpilih"],
+              ["Ukur, potong dan pasang prototaip", "4", "Senarai bahan"],
+              ["Uji, baiki dan buat kemasan", "5", "Prototaip siap"],
+              ["Lengkapkan folio dan persembahan", "6", "Ujian selesai"]
+            ]
+          },
+          "note": "Sentiasa tinggalkan masa untuk menguji dan membaiki. Jadual tanpa masa ujian tidak realistik."
+        },
+        {
+          "heading": "Sumber dan risiko",
+          "body": [
+            "Sumber ialah semua yang diperlukan untuk menyiapkan projek: manusia (ahli kumpulan), bahan, peralatan, masa dan wang.",
+            "Risiko ialah perkara yang mungkin berlaku dan menjejaskan projek. Pengurus projek yang baik meramal risiko dan menyediakan langkah mengatasinya sebelum masalah berlaku."
+          ],
+          "bullets": [
+            "Bahan habis di kedai: beli lebih awal atau senaraikan bahan gantian.",
+            "Ahli kumpulan tidak hadir: agihkan tugas dengan jelas dan kongsi nota.",
+            "Prototaip rosak semasa diuji: sediakan masa dan bahan untuk membaiki.",
+            "Alatan tidak cukup: tempah giliran di bengkel lebih awal."
+          ]
+        },
+        {
+          "heading": "Mengira kos pengeluaran",
+          "body": [
+            "Kos pengeluaran ialah jumlah kos untuk menghasilkan produk. Ia terdiri daripada tiga bahagian utama: kos bahan, kos upah dan kos sampingan.",
+            "Kos seunit dikira dengan membahagikan jumlah kos pengeluaran dengan bilangan unit yang dihasilkan. Jika produk hendak dijual, harga jualan ialah kos seunit ditambah keuntungan."
+          ],
+          "table": {
+            "caption": "Jenis kos",
+            "headers": ["Jenis kos", "Maksud", "Contoh"],
+            "rows": [
+              ["Kos bahan", "Harga bahan yang menjadi sebahagian produk", "papan, skru, gam, cat"],
+              ["Kos upah", "Bayaran untuk tenaga kerja", "upah tukang memotong dan memasang"],
+              ["Kos sampingan", "Kos lain yang menyokong pengeluaran", "elektrik, pengangkutan, pembungkusan"]
+            ]
+          },
+          "note": "Kos seunit = jumlah kos pengeluaran ÷ bilangan unit yang dihasilkan."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Mengira kos seunit",
+          "problem": "Kelab RBT menghasilkan 20 unit bekas alat tulis. Kos bahan RM 64, kos upah RM 40 dan kos sampingan RM 16. Berapakah kos seunit?",
+          "steps": [
+            "Jumlah kos pengeluaran = RM 64 + RM 40 + RM 16 = RM 120.",
+            "Kos seunit = RM 120 ÷ 20 = RM 6."
+          ],
+          "answer": "Kos seunit ialah RM 6.00."
+        },
+        {
+          "title": "Menentukan harga jualan",
+          "problem": "Kelab itu mahu untung 25% daripada kos seunit RM 6. Berapakah harga jualan seunit?",
+          "steps": [
+            "Untung = 25% × RM 6 = RM 1.50.",
+            "Harga jualan = RM 6 + RM 1.50 = RM 7.50."
+          ],
+          "answer": "Harga jualan seunit ialah RM 7.50."
+        },
+        {
+          "title": "Kos bahan seunit kepada kos keseluruhan",
+          "problem": "Satu unit rak buku mini memerlukan kayu RM 3.50, cat RM 1.20 dan gam RM 0.80. Sebanyak 15 unit dihasilkan dengan kos upah RM 45 dan kos sampingan RM 15. Kira jumlah kos dan kos seunit.",
+          "steps": [
+            "Kos bahan seunit = RM 3.50 + RM 1.20 + RM 0.80 = RM 5.50.",
+            "Kos bahan 15 unit = RM 5.50 × 15 = RM 82.50.",
+            "Jumlah kos pengeluaran = RM 82.50 + RM 45 + RM 15 = RM 142.50.",
+            "Kos seunit = RM 142.50 ÷ 15 = RM 9.50."
+          ],
+          "answer": "Jumlah kos RM 142.50; kos seunit RM 9.50."
+        },
+        {
+          "title": "Menyemak jadual yang tidak realistik",
+          "problem": "Sebuah kumpulan merancang untuk memotong bahan, memasang, mengecat dan menguji prototaip dalam satu hari pada minggu terakhir. Apakah masalahnya?",
+          "steps": [
+            "Cat memerlukan masa untuk kering sebelum produk boleh diuji.",
+            "Tiada masa untuk membaiki jika prototaip gagal diuji.",
+            "Semua kerja bertumpu pada minggu terakhir, jadi risiko lewat sangat tinggi."
+          ],
+          "answer": "Jadual itu tidak realistik. Tugas perlu diagihkan beberapa minggu dengan masa untuk mengering, menguji dan membaiki."
+        }
+      ],
+      "terms": [
+        ["jadual kerja", "susunan tugas mengikut tempoh masa", "工作进度表"],
+        ["carta Gantt", "carta palang yang menunjukkan tugas mengikut masa", "甘特图"],
+        ["sumber", "manusia, bahan, peralatan, masa dan wang yang diperlukan", "资源"],
+        ["risiko", "perkara yang mungkin berlaku dan menjejaskan projek", "风险"],
+        ["kos pengeluaran", "jumlah kos menghasilkan produk", "生产成本"],
+        ["kos seunit", "kos untuk menghasilkan satu unit produk", "单位成本"]
+      ],
+      "mistakes": [
+        "Hanya mengira kos bahan dan melupakan kos upah serta kos sampingan.",
+        "Membahagikan kos bahan sahaja dengan bilangan unit, bukan jumlah kos pengeluaran.",
+        "Membina jadual yang terlalu padat tanpa masa untuk menguji dan membaiki.",
+        "Tidak memikirkan risiko sehingga projek tergendala apabila bahan habis atau ahli tidak hadir."
+      ],
+      "summary": [
+        "Pecahkan projek kepada tugas, masa, sumber, risiko dan kos.",
+        "Bina jadual kerja yang realistik, termasuk masa menguji dan membaiki.",
+        "Kos pengeluaran = kos bahan + kos upah + kos sampingan.",
+        "Kos seunit = jumlah kos pengeluaran ÷ bilangan unit.",
+        "Ramal risiko dan sediakan langkah mengatasinya lebih awal."
+      ]
+    },
+    {
+      "lessonId": "j1-rbt-process",
+      "addedOn": "2026-12-12",
+      "hook": "Jarang sekali reka bentuk pertama terus sempurna; pereka bentuk biasanya mencuba, gagal dan membaiki berkali-kali. Dalam pelajaran ini anda akan belajar proses reka bentuk sebagai kitaran: menjana lebih daripada satu idea, menguji prototaip terhadap kriteria dan merekod sebab setiap perubahan.",
+      "sections": [
+        {
+          "heading": "Proses reka bentuk ialah kitaran",
+          "body": [
+            "Proses reka bentuk bukan garis lurus yang dilalui sekali sahaja. Selepas prototaip diuji, keputusan ujian membawa kita kembali ke peringkat awal untuk menambah baik idea. Kitaran menguji dan menambah baik ini dipanggil iterasi.",
+            "Setiap pusingan kitaran menjadikan produk lebih hampir kepada kriteria yang ditetapkan."
+          ],
+          "table": {
+            "caption": "Peringkat proses reka bentuk",
+            "headers": ["Peringkat", "Apa yang dilakukan", "Contoh: pemegang telefon di meja"],
+            "rows": [
+              ["Kenal pasti masalah", "Tulis pernyataan masalah dan kriteria", "Murid perlukan pemegang telefon yang stabil untuk kelas dalam talian."],
+              ["Penyelidikan", "Kumpul maklumat tentang pengguna, produk sedia ada dan bahan", "Ukur saiz beberapa telefon; tinjau pemegang di kedai."],
+              ["Jana idea", "Lakar beberapa idea yang berbeza", "Tiga lakaran: bentuk A, bentuk L dan tapak bertingkat."],
+              ["Pilih idea", "Bandingkan idea dengan kriteria", "Guna matriks penilaian."],
+              ["Bina prototaip", "Hasilkan model awal untuk diuji", "Bina daripada kadbod tebal."],
+              ["Uji dan nilai", "Uji prototaip terhadap kriteria", "Letak telefon dan ketuk meja perlahan."],
+              ["Tambah baik", "Ubah reka bentuk berdasarkan ujian, kemudian uji semula", "Lebarkan tapak kerana pemegang tumbang."]
+            ]
+          }
+        },
+        {
+          "heading": "Jana lebih daripada satu idea",
+          "body": [
+            "Idea pertama jarang menjadi idea terbaik. Dengan menjana beberapa idea yang berbeza, anda mempunyai pilihan untuk dibandingkan dan boleh menggabungkan kekuatan beberapa idea.",
+            "Cara menjana idea termasuk sumbang saran bersama kumpulan, melihat produk sedia ada, memerhati alam semula jadi dan melakar dengan pantas tanpa terlalu memikirkan kekemasan."
+          ],
+          "note": "Jana sekurang-kurangnya tiga idea yang benar-benar berbeza, bukan satu idea dengan warna berbeza."
+        },
+        {
+          "heading": "Memilih idea dengan matriks penilaian",
+          "body": [
+            "Matriks penilaian ialah jadual yang memberi skor kepada setiap idea bagi setiap kriteria, contohnya skor 1 (lemah) hingga 5 (sangat baik). Jumlah skor membantu anda memilih idea dengan adil, bukan sekadar mengikut idea yang paling disukai.",
+            "Jika dua idea mendapat skor yang hampir sama, lihat kriteria yang paling penting, biasanya fungsi dan keselamatan."
+          ]
+        },
+        {
+          "heading": "Prototaip, ujian dan rekod perubahan",
+          "body": [
+            "Prototaip ialah model awal yang dibina untuk diuji. Ia boleh dibuat daripada bahan murah seperti kadbod atau polistirena supaya mudah diubah.",
+            "Ujian mesti dilakukan terhadap kriteria. Jika kriterianya 'tidak tumbang apabila meja diketuk', maka ujiannya ialah mengetuk meja dan memerhati.",
+            "Setiap kali reka bentuk diubah, rekod apa yang diubah dan mengapa dalam folio atau buku log. Rekod ini menunjukkan pemikiran anda dan membantu anda tidak mengulang kesilapan yang sama."
+          ],
+          "bullets": [
+            "Tarikh ujian",
+            "Kriteria yang diuji dan keputusannya",
+            "Masalah yang ditemui",
+            "Perubahan yang dibuat dan sebabnya"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Membaca matriks penilaian",
+          "problem": "Tiga idea pemegang telefon diberi skor 1 hingga 5 bagi empat kriteria (kestabilan, kos, mudah dibina, rupa). Idea A: 4, 3, 5, 2. Idea B: 3, 5, 4, 4. Idea C: 5, 2, 3, 3. Idea manakah mendapat jumlah skor tertinggi?",
+          "steps": [
+            "Idea A: 4 + 3 + 5 + 2 = 14.",
+            "Idea B: 3 + 5 + 4 + 4 = 16.",
+            "Idea C: 5 + 2 + 3 + 3 = 13.",
+            "Bandingkan jumlah: 16 ialah yang tertinggi."
+          ],
+          "answer": "Idea B mendapat skor tertinggi (16). Perhatikan juga bahawa Idea C paling stabil, jadi ciri tapaknya boleh digabungkan ke dalam Idea B."
+        },
+        {
+          "title": "Prototaip yang gagal diuji",
+          "problem": "Pemegang beg pada prototaip patah apabila diisi dengan buku. Apakah langkah seterusnya?",
+          "steps": [
+            "Kenal pasti punca: bahan terlalu lemah atau sambungan kurang kukuh.",
+            "Ubah satu perkara, contohnya gantikan bahan atau tambah kekuatan sambungan.",
+            "Uji semula dengan beban buku yang sama supaya keputusan dapat dibandingkan.",
+            "Rekod perubahan dan sebabnya dalam folio."
+          ],
+          "answer": "Ubah bahan atau bentuk sambungan, uji semula dengan beban yang sama, dan rekod sebab perubahan."
+        },
+        {
+          "title": "Mengapa menjana lebih daripada satu idea?",
+          "problem": "Seorang murid hanya melakar satu idea dan terus membina prototaip. Apakah kelemahannya?",
+          "steps": [
+            "Tiada idea lain untuk dibandingkan, jadi dia tidak tahu sama ada idea itu yang terbaik.",
+            "Jika prototaip gagal, dia perlu bermula semula dari awal tanpa idea simpanan."
+          ],
+          "answer": "Dia kehilangan peluang membandingkan dan menggabungkan idea; jana sekurang-kurangnya tiga idea sebelum memilih."
+        }
+      ],
+      "terms": [
+        ["prototaip", "model awal yang dibina untuk diuji", "原型"],
+        ["iterasi", "kitaran menguji dan menambah baik", "迭代"],
+        ["sumbang saran", "kaedah menjana banyak idea secara berkumpulan", "头脑风暴"],
+        ["matriks penilaian", "jadual skor untuk membandingkan idea dengan kriteria", "评估矩阵"],
+        ["folio", "rekod lengkap proses reka bentuk dari awal hingga akhir", "作品集"]
+      ],
+      "mistakes": [
+        "Menganggap proses reka bentuk selesai selepas prototaip pertama dibina.",
+        "Menjana hanya satu idea atau beberapa idea yang hampir sama.",
+        "Menguji prototaip secara rambang tanpa merujuk kriteria.",
+        "Mengubah reka bentuk tanpa merekod apa yang diubah dan mengapa.",
+        "Mengubah terlalu banyak perkara serentak sehingga tidak tahu perubahan mana yang berkesan."
+      ],
+      "summary": [
+        "Proses reka bentuk ialah kitaran: penyelidikan, idea, lakaran, prototaip, ujian dan penambahbaikan.",
+        "Jana lebih daripada satu idea dan bandingkan dengan matriks penilaian.",
+        "Uji prototaip terhadap kriteria.",
+        "Rekod setiap perubahan reka bentuk beserta sebabnya.",
+        "Setiap iterasi membawa produk lebih hampir kepada kriteria."
+      ]
+    },
+    {
+      "lessonId": "j1-rbt-sketch",
+      "addedOn": "2026-12-12",
+      "hook": "Sebelum membina apa-apa, pereka bentuk melukis idea supaya orang lain dapat melihat dan memahaminya. Dalam pelajaran ini anda akan belajar lakaran piktorial oblik dan isometrik, elemen reka bentuk, serta cara melabel dan memberi ukuran.",
+      "sections": [
+        {
+          "heading": "Mengapa melakar?",
+          "body": [
+            "Lakaran ialah lukisan bebas yang dibuat dengan cepat untuk menyampaikan idea. Lakaran reka bentuk menyampaikan bentuk produk, ukuran, bahan dan cara penggunaannya.",
+            "Lakaran piktorial menunjukkan objek dalam tiga dimensi (3D), iaitu panjang, lebar dan tinggi, supaya kelihatan seperti objek sebenar. Dua jenis yang paling biasa ialah lakaran oblik dan lakaran isometrik."
+          ]
+        },
+        {
+          "heading": "Lakaran oblik dan isometrik",
+          "body": [
+            "Dalam lakaran oblik, permukaan hadapan dilukis rata dengan bentuk sebenar, manakala garisan yang menunjukkan kedalaman dilukis condong, biasanya pada 45°. Ukuran kedalaman sering dipendekkan kepada separuh supaya objek nampak lebih semula jadi.",
+            "Dalam lakaran isometrik, objek dilukis dari satu bucu. Garisan tegak kekal tegak, manakala garisan panjang dan lebar dicondongkan 30° dari garisan mendatar. Ketiga-tiga paksi bersudut sama, iaitu 120° antara satu sama lain. Semua ukuran dilukis mengikut ukuran sebenar atau skala yang sama.",
+            "Kertas grid titik isometrik membantu anda melukis sudut 30° dengan tepat tanpa protraktor."
+          ],
+          "table": {
+            "caption": "Perbandingan lakaran oblik dan isometrik",
+            "headers": ["Ciri", "Lakaran oblik", "Lakaran isometrik"],
+            "rows": [
+              ["Permukaan hadapan", "Rata, bentuk sebenar", "Dilihat dari bucu, condong"],
+              ["Sudut garisan condong", "Biasanya 45°", "30° dari garisan mendatar"],
+              ["Ukuran kedalaman", "Boleh dipendekkan separuh", "Ukuran sebenar"],
+              ["Sesuai untuk", "Objek dengan bentuk hadapan yang penting, seperti bulatan", "Menunjukkan tiga sisi objek dengan seimbang"]
+            ]
+          },
+          "note": "Pilih satu jenis lakaran untuk satu objek dan gunakan dengan konsisten. Jangan campurkan sudut 45° dan 30° dalam lakaran yang sama."
+        },
+        {
+          "heading": "Elemen reka bentuk",
+          "body": [
+            "Elemen reka bentuk ialah unsur visual yang membentuk sesuatu produk. Pereka menggunakan elemen ini untuk menjadikan produk menarik, mudah difahami dan sesuai dengan pengguna."
+          ],
+          "table": {
+            "caption": "Elemen reka bentuk",
+            "headers": ["Elemen", "Maksud", "Contoh dalam produk"],
+            "rows": [
+              ["Garisan", "Kesan yang menghubungkan dua titik; lurus, melengkung atau zig-zag", "garisan melengkung pada pemegang supaya nampak lembut"],
+              ["Rupa", "Bentuk dua dimensi yang terhasil apabila garisan bertemu", "bulatan, segi empat, segi tiga pada logo"],
+              ["Bentuk", "Objek tiga dimensi yang mempunyai isi padu", "kotak, silinder, kon"],
+              ["Warna", "Kesan cahaya yang dilihat oleh mata", "merah untuk butang kecemasan"],
+              ["Ruang", "Kawasan di dalam atau di sekeliling objek", "ruang kosong untuk jari memegang"],
+              ["Tekstur", "Sifat permukaan, sama ada kasar atau licin", "permukaan kasar supaya tidak licin dipegang"]
+            ]
+          }
+        },
+        {
+          "heading": "Label dan ukuran",
+          "body": [
+            "Lakaran yang cantik tetapi tanpa ukuran tidak cukup untuk membina prototaip yang tepat. Tambah label dan ukuran penting supaya orang lain boleh membina produk itu berdasarkan lakaran anda.",
+            "Gunakan anak panah dan garisan nipis untuk menunjukkan ukuran. Tulis unit dengan jelas, biasanya milimeter (mm) atau sentimeter (cm)."
+          ],
+          "bullets": [
+            "Label nama bahagian: tapak, pemegang, penutup.",
+            "Label bahan: papan lapis 6 mm, akrilik, fabrik kanvas.",
+            "Ukuran utama: panjang, lebar, tinggi.",
+            "Nota cara penggunaan atau cara pemasangan jika perlu."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Melakar kotak secara isometrik",
+          "problem": "Lakarkan kotak berukuran panjang 60 mm, lebar 40 mm dan tinggi 30 mm secara isometrik.",
+          "steps": [
+            "Lukis satu garisan tegak setinggi 30 mm untuk bucu hadapan.",
+            "Dari hujung bawah bucu itu, lukis garisan 60 mm condong 30° ke kanan dan garisan 40 mm condong 30° ke kiri.",
+            "Lukis garisan tegak 30 mm pada hujung kedua-dua garisan condong.",
+            "Sambungkan bahagian atas dengan garisan yang selari dengan garisan bawah untuk melengkapkan permukaan atas.",
+            "Tambah label dan ukuran 60 mm, 40 mm dan 30 mm."
+          ],
+          "answer": "Kotak isometrik dengan bucu hadapan tegak, dua sisi condong 30° dan tiga ukuran dilabel."
+        },
+        {
+          "title": "Kedalaman dalam lakaran oblik",
+          "problem": "Anda melakar kotak yang dalamnya 60 mm secara oblik dengan kedalaman dipendekkan separuh. Berapa panjang garisan condong 45° yang perlu dilukis?",
+          "steps": [
+            "Kedalaman sebenar = 60 mm.",
+            "Dipendekkan separuh: 60 mm ÷ 2 = 30 mm.",
+            "Ukuran yang ditulis pada label tetap 60 mm kerana itulah saiz sebenar."
+          ],
+          "answer": "Lukis garisan condong sepanjang 30 mm, tetapi labelkan ukuran sebagai 60 mm."
+        },
+        {
+          "title": "Menilai lakaran",
+          "problem": "Lakaran rak buku seorang murid sangat cantik dan berwarna, tetapi tiada ukuran dan sebahagian garisan dilukis pada 45° manakala sebahagian lagi pada 30°. Berikan dua cadangan penambahbaikan.",
+          "steps": [
+            "Tanpa ukuran, rak tidak boleh dibina dengan tepat.",
+            "Campuran sudut 45° dan 30° menjadikan lakaran mengelirukan."
+          ],
+          "answer": "Tambah label dan ukuran penting, dan gunakan satu jenis lakaran (oblik atau isometrik) dengan konsisten."
+        }
+      ],
+      "terms": [
+        ["lakaran piktorial", "lakaran yang menunjukkan objek dalam tiga dimensi", "立体草图"],
+        ["lakaran isometrik", "lakaran 3D menggunakan paksi bersudut sama dengan garisan condong 30°", "等角草图"],
+        ["lakaran oblik", "lakaran 3D dengan permukaan hadapan rata dan garisan kedalaman condong, biasanya 45°", "斜视草图"],
+        ["elemen reka bentuk", "unsur visual yang membentuk sesuatu produk", "设计元素"],
+        ["tekstur", "sifat permukaan, sama ada kasar atau licin", "质感"]
+      ],
+      "mistakes": [
+        "Mencampurkan lakaran oblik dan isometrik dalam satu lukisan.",
+        "Melukis garisan tegak secara condong dalam lakaran isometrik. Garisan tegak mesti kekal tegak.",
+        "Tidak menulis ukuran dan unit, menyebabkan prototaip tidak tepat.",
+        "Menulis ukuran yang dipendekkan (contohnya 30 mm) sebagai label dalam lakaran oblik. Label mesti menunjukkan ukuran sebenar."
+      ],
+      "summary": [
+        "Lakaran menyampaikan bentuk, ukuran, bahan dan cara penggunaan.",
+        "Lakaran oblik: permukaan hadapan rata, kedalaman condong 45°.",
+        "Lakaran isometrik: garisan tegak kekal tegak, garisan lain condong 30°.",
+        "Gunakan satu jenis lakaran dengan konsisten.",
+        "Elemen reka bentuk: garisan, rupa, bentuk, warna, ruang dan tekstur.",
+        "Tambah label dan ukuran penting."
+      ]
+    },
+    {
+      "lessonId": "j1-rbt-object-fashion",
+      "addedOn": "2026-12-12",
+      "hook": "Sebuah beg kecil yang jahitannya terbuka atau kotak yang tepinya tajam tidak akan digunakan lama. Dalam pelajaran ini anda akan belajar memilih bahan berdasarkan sifat dan fungsi, mengukur dengan tepat, membuat sambungan dan kemasan, serta menilai keselesaan produk.",
+      "sections": [
+        {
+          "heading": "Memilih bahan berdasarkan sifat dan fungsi",
+          "body": [
+            "Setiap bahan mempunyai sifat tertentu, seperti kuat, ringan, lentur, kalis air atau mudah dipotong. Bahan dipilih berdasarkan sifat yang sesuai dengan fungsi produk, bukan kerana warnanya atau kerana bahan itu kebetulan ada di rumah.",
+            "Contohnya, bekas pensel yang akan dibawa ke mana-mana perlu ringan dan tahan lasak, manakala rak buku perlu kuat menampung berat."
+          ],
+          "table": {
+            "caption": "Bahan, sifat dan kegunaan",
+            "headers": ["Bahan", "Sifat utama", "Contoh kegunaan"],
+            "rows": [
+              ["Kayu atau papan lapis", "kuat, mudah dipotong dan dipaku", "rak buku, kotak simpanan"],
+              ["Kadbod", "ringan, murah, mudah dibentuk", "prototaip, bekas ringan"],
+              ["Plastik atau akrilik", "kalis air, tahan lama", "bekas air, penutup"],
+              ["Logam (aluminium)", "kuat, ringan berbanding keluli, tidak mudah berkarat", "bingkai, pemegang"],
+              ["Fabrik kanvas", "tebal, kuat, tahan lasak", "beg, sarung"],
+              ["Fabrik kapas", "lembut, menyerap peluh, selesa", "pakaian, sarung kusyen"]
+            ]
+          }
+        },
+        {
+          "heading": "Ukur dua kali, potong sekali",
+          "body": [
+            "Bahan yang sudah dipotong tidak boleh dicantumkan semula dengan sempurna. Oleh itu, ukur dua kali sebelum memotong untuk mengelakkan pembaziran bahan dan masa.",
+            "Gunakan pembaris besi atau pita ukur, tanda dengan pensel atau kapur jahit, dan semak semula ukuran dengan lakaran sebelum memotong."
+          ],
+          "note": "Ukur dua kali sebelum memotong. Kesilapan ukuran ialah punca utama bahan terbazir."
+        },
+        {
+          "heading": "Sambungan dan kemasan",
+          "body": [
+            "Sambungan ialah cara menyatukan dua bahagian. Kayu boleh disambung dengan paku, skru atau gam kayu. Fabrik disambung dengan jahitan, butang atau zip. Sambungan yang lemah menyebabkan produk mudah rosak.",
+            "Kemasan ialah rawatan akhir pada permukaan produk. Kemasan melindungi bahan dan menjadikan produk selamat serta menarik. Contohnya, kayu dilicinkan dengan kertas pasir sebelum dicat atau divarnis, manakala tepi fabrik dijahit supaya tidak terburai."
+          ]
+        },
+        {
+          "heading": "Ergonomik dan keselamatan",
+          "body": [
+            "Ergonomik ialah kesesuaian produk dengan tubuh dan cara penggunaan manusia. Produk ergonomik selesa dipegang atau dipakai, tidak memenatkan dan sesuai dengan saiz pengguna.",
+            "Untuk menilai keselesaan, minta pengguna sebenar mencuba produk. Contohnya, tali beg yang terlalu nipis akan menekan bahu, jadi tali yang lebih lebar lebih selesa."
+          ],
+          "bullets": [
+            "Gunakan gunting, pisau dan jarum dengan berhati-hati dan simpan selepas digunakan.",
+            "Pakai cermin mata keselamatan apabila menggergaji atau menggerudi.",
+            "Licinkan semua tepi yang tajam.",
+            "Jangan main-main ketika menggunakan mesin jahit."
+          ]
+        },
+        {
+          "heading": "Projek fesyen: pola dan elaun jahitan",
+          "body": [
+            "Dalam projek fesyen, seperti beg kecil atau sarung telefon, kain dipotong mengikut pola. Pola ialah templat kertas yang menunjukkan bentuk dan saiz kepingan kain.",
+            "Pola mesti mempunyai elaun jahitan, iaitu ruang tambahan di sekeliling tepi untuk dijahit. Tanpa elaun jahitan, ukuran akhir produk akan menjadi lebih kecil daripada yang dirancang."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Mengira saiz kain dengan elaun jahitan",
+          "problem": "Ukuran akhir sebuah beg kecil ialah 20 cm × 25 cm. Elaun jahitan ialah 1.5 cm pada setiap sisi. Berapakah saiz kain yang perlu dipotong bagi satu keping?",
+          "steps": [
+            "Setiap ukuran mempunyai dua sisi, jadi tambah 1.5 cm × 2 = 3 cm.",
+            "Lebar: 20 cm + 3 cm = 23 cm.",
+            "Panjang: 25 cm + 3 cm = 28 cm."
+          ],
+          "answer": "Potong kain berukuran 23 cm × 28 cm bagi setiap keping."
+        },
+        {
+          "title": "Memilih bahan untuk fungsi",
+          "problem": "Anda mereka beg untuk membawa kasut sukan yang berlumpur. Antara fabrik kapas dan fabrik kanvas yang bersalut kalis air, yang manakah lebih sesuai?",
+          "steps": [
+            "Fungsi: membawa kasut yang berat dan kotor.",
+            "Kapas lembut dan menyerap air, jadi mudah kotor dan basah.",
+            "Kanvas kuat dan tahan lasak; salutan kalis air menghalang lumpur meresap."
+          ],
+          "answer": "Fabrik kanvas bersalut kalis air lebih sesuai kerana kuat, tahan lasak dan kalis air."
+        },
+        {
+          "title": "Menilai ergonomik",
+          "problem": "Pengguna mengadu pemegang kotak alat terasa sakit apabila dibawa lama. Cadangkan penambahbaikan.",
+          "steps": [
+            "Kenal pasti punca: pemegang mungkin terlalu nipis atau bertepi tajam.",
+            "Lebarkan atau bulatkan bahagian yang dipegang supaya tekanan tersebar.",
+            "Licinkan tepi dan uji semula dengan pengguna."
+          ],
+          "answer": "Lebarkan dan bulatkan pemegang serta licinkan tepinya, kemudian minta pengguna mencuba semula."
+        }
+      ],
+      "terms": [
+        ["ergonomik", "kesesuaian produk dengan tubuh dan penggunaan manusia", "人体工学"],
+        ["kemasan", "rawatan akhir pada permukaan produk", "表面处理"],
+        ["sambungan", "cara menyatukan dua bahagian produk", "接合"],
+        ["pola", "templat yang menunjukkan bentuk dan saiz kepingan kain", "纸样"],
+        ["elaun jahitan", "ruang tambahan di tepi kain untuk dijahit", "缝份"]
+      ],
+      "mistakes": [
+        "Memilih bahan kerana warnanya tanpa memikirkan sifat dan fungsinya.",
+        "Memotong selepas mengukur sekali sahaja, lalu bahan terbazir.",
+        "Melupakan elaun jahitan sehingga beg siap lebih kecil daripada yang dirancang.",
+        "Menambah elaun jahitan pada satu sisi sahaja; ingat setiap ukuran ada dua sisi.",
+        "Mengabaikan kemasan sehingga tepi tajam atau fabrik terburai."
+      ],
+      "summary": [
+        "Pilih bahan berdasarkan sifat dan fungsi.",
+        "Ukur dua kali sebelum memotong.",
+        "Sambungan yang kukuh dan kemasan yang baik menjadikan produk tahan dan selamat.",
+        "Nilai keselesaan dan kemasan dengan pengguna sebenar.",
+        "Pola fesyen mesti mempunyai elaun jahitan."
+      ]
+    },
+    {
+      "lessonId": "j1-rbt-fertigation",
+      "addedOn": "2026-12-12",
+      "hook": "Banyak ladang cili dan tomato di Malaysia memberi air dan baja kepada setiap pokok secara automatik melalui tiub kecil. Dalam pelajaran ini anda akan belajar komponen sistem fertigasi, cara larutan mengalir kepada tanaman, dan cara menyelenggara sistem supaya setiap pokok menerima larutan yang sekata.",
+      "sections": [
+        {
+          "heading": "Apakah fertigasi?",
+          "body": [
+            "Fertigasi berasal daripada gabungan dua perkataan: fertilizer (baja) dan irrigation (pengairan). Fertigasi ialah kaedah memberi baja yang dilarutkan dalam air melalui sistem pengairan terkawal terus kepada akar tanaman.",
+            "Kebaikannya ialah baja dan air digunakan dengan jimat, setiap pokok menerima jumlah yang hampir sama, dan kerja menyiram dapat dijimatkan. Tanaman yang biasa ditanam secara fertigasi termasuk cili, tomato, timun dan terung."
+          ]
+        },
+        {
+          "heading": "Komponen sistem fertigasi",
+          "body": [
+            "Sistem fertigasi terdiri daripada beberapa komponen yang bekerja bersama. Larutan baja disimpan dalam tangki, ditolak oleh pam, ditapis, dialirkan melalui paip dan akhirnya dititiskan kepada setiap pokok."
+          ],
+          "table": {
+            "caption": "Komponen utama dan fungsinya",
+            "headers": ["Komponen", "Fungsi"],
+            "rows": [
+              ["Tangki", "Menyimpan larutan baja yang telah dibancuh"],
+              ["Pam", "Menolak larutan dari tangki ke seluruh sistem"],
+              ["Penapis", "Menapis kotoran supaya penitis tidak tersumbat"],
+              ["Paip utama dan paip sisi", "Mengalirkan larutan ke setiap barisan tanaman"],
+              ["Tiub mikro dan penitis", "Menyalurkan larutan setitik demi setitik kepada setiap pokok"],
+              ["Medium tanaman", "Tempat akar tumbuh, contohnya sabut kelapa (cocopeat) dalam polibeg"],
+              ["Pemasa", "Menghidupkan dan mematikan pam mengikut jadual"]
+            ]
+          },
+          "note": "Lima komponen yang mesti dikenal: tangki, pam, paip, penitis dan medium."
+        },
+        {
+          "heading": "Merancang aliran dan jadual",
+          "body": [
+            "Larutan mesti mengalir dengan sekata ke semua pokok. Jika kadar aliran tidak sekata, sesetengah tanaman menerima larutan berlebihan manakala yang lain tidak mencukupi. Pokok di hujung paip yang panjang paling mudah menerima kurang larutan.",
+            "Jadual pengairan menentukan berapa kali sehari dan berapa lama pam dihidupkan. Jumlah larutan sehari bagi setiap pokok bergantung pada kadar aliran penitis dan jumlah masa pam beroperasi.",
+            "Baja fertigasi biasanya disediakan dalam dua larutan pekat yang berasingan, dikenali sebagai stok A dan stok B. Kedua-duanya disimpan berasingan kerana sesetengah unsur dalam baja akan bertindak balas dan membentuk mendakan jika dicampur dalam keadaan pekat. Stok A dan stok B hanya dicampurkan selepas dicairkan dengan air di dalam tangki."
+          ]
+        },
+        {
+          "heading": "Penyelenggaraan sistem",
+          "body": [
+            "Sistem fertigasi perlu diperiksa dengan kerap. Dua masalah yang paling biasa ialah kebocoran dan sumbatan. Kebocoran membazirkan larutan, manakala sumbatan menyebabkan pokok tidak menerima larutan.",
+            "Kepekatan larutan baja boleh diperiksa dengan meter EC, dan keasidan larutan diperiksa dengan meter pH, supaya tanaman menerima larutan yang sesuai."
+          ],
+          "bullets": [
+            "Periksa setiap penitis: adakah larutan menitis?",
+            "Periksa sambungan paip untuk kebocoran.",
+            "Bersihkan penapis dan penitis yang tersumbat.",
+            "Pastikan tangki bertutup supaya tiada kotoran atau lumut.",
+            "Semak pemasa dan pam berfungsi mengikut jadual."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Mengira larutan sehari",
+          "problem": "Setiap penitis mengalirkan 2 liter sejam. Pam dihidupkan 6 kali sehari, 5 minit setiap kali. Terdapat 40 pokok. Berapa liter larutan diperlukan sehari, dan berapa hari tangki 200 liter boleh bertahan?",
+          "steps": [
+            "Jumlah masa sehari = 6 × 5 minit = 30 minit = 0.5 jam.",
+            "Larutan bagi satu pokok = 2 liter sejam × 0.5 jam = 1 liter sehari.",
+            "Bagi 40 pokok = 40 × 1 liter = 40 liter sehari.",
+            "Tangki 200 liter ÷ 40 liter sehari = 5 hari."
+          ],
+          "answer": "40 liter sehari; tangki 200 liter cukup untuk 5 hari."
+        },
+        {
+          "title": "Mengesan punca aliran tidak sekata",
+          "problem": "Pokok cili di hujung barisan kelihatan layu, manakala pokok di hadapan sihat. Apakah kemungkinan puncanya dan apa yang perlu diperiksa?",
+          "steps": [
+            "Pokok layu bermaksud ia tidak menerima larutan yang mencukupi.",
+            "Periksa penitis pokok-pokok itu: mungkin tersumbat oleh kotoran.",
+            "Periksa paip sisi: mungkin ada kebocoran sebelum larutan sampai ke hujung.",
+            "Periksa dan bersihkan penapis supaya aliran kembali kuat."
+          ],
+          "answer": "Kemungkinan penitis tersumbat atau paip bocor. Periksa penitis, sambungan paip dan penapis, kemudian bersihkan atau baiki."
+        },
+        {
+          "title": "Mengenal pasti komponen",
+          "problem": "Komponen manakah yang memastikan penitis tidak tersumbat oleh kotoran dari tangki?",
+          "steps": [
+            "Kotoran datang dari tangki bersama larutan.",
+            "Komponen yang diletakkan selepas pam untuk menahan kotoran ialah penapis."
+          ],
+          "answer": "Penapis."
+        }
+      ],
+      "terms": [
+        ["fertigasi", "pemberian baja melalui sistem pengairan", "水肥一体化"],
+        ["penitis", "komponen yang menyalurkan larutan kepada tanaman setitik demi setitik", "滴头"],
+        ["medium tanaman", "bahan tempat akar tumbuh, seperti sabut kelapa", "栽培介质"],
+        ["kadar aliran", "isi padu larutan yang mengalir dalam satu tempoh masa", "流量"],
+        ["sumbatan", "halangan dalam paip atau penitis yang menyekat aliran", "堵塞"]
+      ],
+      "mistakes": [
+        "Mencampurkan stok A dan stok B dalam keadaan pekat. Cairkan dahulu dalam air tangki.",
+        "Tidak memasang atau tidak membersihkan penapis, menyebabkan penitis tersumbat.",
+        "Menganggap semua pokok menerima larutan yang sama tanpa memeriksa penitis di hujung barisan.",
+        "Mengira masa pam dalam minit tetapi kadar aliran dalam liter sejam tanpa menukar unit."
+      ],
+      "summary": [
+        "Fertigasi memberi air dan baja melalui sistem pengairan terkawal.",
+        "Komponen utama: tangki, pam, penapis, paip, penitis dan medium.",
+        "Aliran mesti sekata supaya setiap tanaman menerima larutan yang cukup.",
+        "Jadual pengairan menentukan jumlah larutan setiap hari.",
+        "Periksa kebocoran dan sumbatan dengan kerap."
+      ]
+    }
+  ]
+}

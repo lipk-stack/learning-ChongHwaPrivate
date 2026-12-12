@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { AppShell } from './components/AppShell';
 import { Onboarding } from './components/Onboarding';
 import { AppProvider, useApp } from './state/AppContext';
@@ -37,9 +38,15 @@ function CurrentView() {
 function TutorApplication() {
   const { profile, route } = useApp();
 
+  // Each screen starts at the top, as a new page would.
+  useEffect(() => {
+    document.documentElement.scrollTop = 0;
+    document.body.scrollTop = 0;
+  }, [route]);
+
   return (
     <>
-      <AppShell showRail={route === 'lesson'}>
+      <AppShell>
         <CurrentView />
       </AppShell>
       {!profile.setupComplete ? <Onboarding /> : null}

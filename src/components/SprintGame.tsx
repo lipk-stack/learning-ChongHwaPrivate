@@ -63,45 +63,48 @@ export function SprintGame({ game, onExit, onFinish }: SprintGameProps) {
 
   if (done) {
     return (
-      <section className="result-panel sprint-result">
-        <span className="result-icon"><Trophy /></span>
-        <p className="section-label">{game.title}</p>
+      <section className="card result-card">
+        <span className="result-icon"><Trophy aria-hidden="true" /></span>
+        <p className="eyebrow">{game.title}</p>
         <h1>{score} 分</h1>
         <p>答得越快，分数越高。再玩一次会换一组题。</p>
         <div className="result-actions">
-          <button className="button secondary" type="button" onClick={onExit}><ArrowLeft /> 回到练习</button>
-          <button className="button primary" type="button" onClick={restart}><RotateCcw /> 再玩一次</button>
+          <button className="button secondary" type="button" onClick={onExit}><ArrowLeft aria-hidden="true" /> 回到练习</button>
+          <button className="button primary" type="button" onClick={restart}><RotateCcw aria-hidden="true" /> 再玩一次</button>
         </div>
       </section>
     );
   }
 
   return (
-    <section className="quiz-card sprint-card">
-      <header className="quiz-header">
-        <div><span>{game.icon} {game.title}</span><strong>第 {index + 1} / {rounds.length} 轮 · {score} 分</strong></div>
-        <div className={left <= 5 ? 'quiz-timer urgent' : 'quiz-timer'}><Timer /> {left}s</div>
-      </header>
-      <div className="quiz-progress"><span style={{ width: `${(left / ROUND_SECONDS) * 100}%` }} /></div>
-      {index === 0 && !revealed ? <p className="sprint-howto">{game.howto}</p> : null}
-      <h1>{round.prompt}</h1>
-      {round.chips?.length ? <div className="sprint-chips">{round.chips.map((chip, position) => <span key={`${chip}-${position}`}>{chip}</span>)}</div> : null}
-      {round.hint && revealed ? <p className="sprint-hint">{round.hint}</p> : null}
-      <div className="quiz-choices">
+    <section className="quiz sprint">
+      <div className="quiz-head">
+        <div className="quiz-head-row">
+          <p className="eyebrow"><span aria-hidden="true">{game.icon}</span> {game.title} · 第 {index + 1} / {rounds.length} 轮 · {score} 分</p>
+          <span className={left <= 5 ? 'timer urgent' : 'timer'}><Timer aria-hidden="true" /> {left}s</span>
+        </div>
+        <div className="quiz-progress timer-bar" aria-hidden="true"><span style={{ width: `${(left / ROUND_SECONDS) * 100}%` }} /></div>
+      </div>
+      {index === 0 && !revealed ? <p className="muted">{game.howto}</p> : null}
+      <h1 className="quiz-prompt">{round.prompt}</h1>
+      {round.chips?.length ? <div className="chip-row">{round.chips.map((chip, position) => <span className="chip chip-big" key={`${chip}-${position}`}>{chip}</span>)}</div> : null}
+      {round.hint && revealed ? <p className="callout-inline">{round.hint}</p> : null}
+      <div className="choice-list">
         {round.options.map((option, position) => {
           const state = revealed && option === round.answer ? 'correct' : picked === option ? 'incorrect' : '';
           return (
-            <button type="button" key={option} className={state} onClick={() => pick(option)} disabled={revealed}>
-              <span>{String.fromCharCode(65 + position)}</span><p>{option}</p>
-              {revealed && option === round.answer ? <CheckCircle2 /> : null}
-              {picked === option && option !== round.answer ? <XCircle /> : null}
+            <button type="button" key={option} className={`choice ${state}`} onClick={() => pick(option)} disabled={revealed}>
+              <span className="choice-letter">{String.fromCharCode(65 + position)}</span>
+              <span className="choice-text">{option}</span>
+              {revealed && option === round.answer ? <CheckCircle2 className="choice-icon" aria-hidden="true" /> : null}
+              {picked === option && option !== round.answer ? <XCircle className="choice-icon" aria-hidden="true" /> : null}
             </button>
           );
         })}
       </div>
-      <div className="quiz-footer">
-        <span>{!revealed ? '选一个答案' : timedOut ? '时间到了' : picked === round.answer ? '答对了' : '这题看一下正确答案'}</span>
-        <div className="sprint-actions">
+      <div className="quiz-actions">
+        <span className="muted small" role="status">{!revealed ? '选一个答案' : timedOut ? '时间到了' : picked === round.answer ? '答对了' : '这题看一下正确答案'}</span>
+        <div className="button-row">
           <button className="button ghost" type="button" onClick={onExit}>离开</button>
           <button className="button primary" type="button" disabled={!revealed} onClick={next}>{index + 1 < rounds.length ? '下一轮' : '看结果'}</button>
         </div>

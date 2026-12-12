@@ -1,0 +1,2203 @@
+{
+  "subjectId": "j1-mathematics-en",
+  "guides": [
+    {
+      "lessonId": "j1-math-en-integers",
+      "addedOn": "2026-12-12",
+      "hook": "Lift buttons that say B1 and B2, bank balances that go into the red and freezer temperatures below zero all use negative numbers. By the end of this lesson you will be able to order integers, find differences and calculate with positive and negative numbers in the correct order.",
+      "sections": [
+        {
+          "heading": "What is an integer?",
+          "body": [
+            "An integer is a whole number that can be positive, negative or zero. The numbers …, −3, −2, −1, 0, 1, 2, 3, … are all integers. Numbers such as 2.5 or ¾ are not integers because they are not whole.",
+            "Positive numbers are greater than zero and negative numbers are less than zero. Zero itself is neither positive nor negative.",
+            "Integers are part of a bigger family called rational numbers, which also includes fractions and decimals. In this lesson we focus on the integers."
+          ],
+          "bullets": [
+            "Temperature: 5 °C below zero is −5 °C.",
+            "Lift floors: basement level 2 can be written as −2.",
+            "Money: owing RM30 can be written as −30.",
+            "Height: 10 m below sea level is −10 m."
+          ]
+        },
+        {
+          "heading": "Comparing and ordering on a number line",
+          "body": [
+            "Picture a number line with zero in the middle, positive numbers to the right and negative numbers to the left. A number further to the right is always greater.",
+            "This is why −3 > −7: −3 lies to the right of −7. It can feel strange because 7 is bigger than 3, but owing RM3 is better than owing RM7.",
+            "Ascending order means from smallest to largest (left to right on the number line). Descending order means from largest to smallest.",
+            "The absolute value of a number is its distance from zero, so it is never negative. We write |−9| = 9 and |9| = 9. Two numbers such as −9 and 9 have the same absolute value but lie on opposite sides of zero."
+          ],
+          "note": "On a number line, further right means greater. Any positive number is greater than any negative number."
+        },
+        {
+          "heading": "Adding and subtracting integers",
+          "body": [
+            "Think of adding a positive number as moving right and adding a negative number as moving left. For example, −3 + 8 = 5: start at −3 and move 8 steps right.",
+            "Subtracting a number is the same as adding its opposite. So 6 − (−4) = 6 + 4 = 10, and −2 − 5 = −2 + (−5) = −7.",
+            "Subtraction also tells you the difference, or change, between two values. To find the difference between a high value and a low value, take the higher one minus the lower one. The difference between 27 °C and −18 °C is 27 − (−18) = 27 + 18 = 45 °C."
+          ]
+        },
+        {
+          "heading": "Multiplying and dividing integers",
+          "body": [
+            "For multiplication and division, work out the size of the answer first, then decide the sign using the table below.",
+            "When there are several operations, use the order of operations: brackets first, then × and ÷ working from left to right, then + and − working from left to right."
+          ],
+          "table": {
+            "caption": "Sign rules for × and ÷",
+            "headers": [
+              "Signs of the two numbers",
+              "Sign of the answer",
+              "Example"
+            ],
+            "rows": [
+              [
+                "positive and positive",
+                "positive",
+                "6 × 3 = 18"
+              ],
+              [
+                "negative and negative",
+                "positive",
+                "(−6) × (−3) = 18"
+              ],
+              [
+                "positive and negative",
+                "negative",
+                "6 × (−3) = −18"
+              ],
+              [
+                "negative and positive",
+                "negative",
+                "(−18) ÷ 3 = −6"
+              ]
+            ]
+          },
+          "note": "Same signs give a positive answer; different signs give a negative answer."
+        }
+      ],
+      "examples": [
+        {
+          "title": "Putting integers in order",
+          "problem": "Arrange −5, 3, −1, 0 and −8 in ascending order.",
+          "steps": [
+            "Ascending means smallest first.",
+            "The negative numbers come first. The one furthest from zero on the left is the smallest: −8, then −5, then −1.",
+            "Then comes 0, and then the positive number 3."
+          ],
+          "answer": "−8, −5, −1, 0, 3"
+        },
+        {
+          "title": "Lift floors",
+          "problem": "Kumar is at basement level 3 (−3) of a KL shopping mall. He goes up 8 floors. Which floor is he on now?",
+          "steps": [
+            "Going up means adding: −3 + 8.",
+            "Start at −3 on the number line and move 8 steps to the right.",
+            "−3 + 8 = 5."
+          ],
+          "answer": "He is on floor 5."
+        },
+        {
+          "title": "Difference in temperature",
+          "problem": "Frozen fish is stored at −22 °C. The fish market hall is at 30 °C. What is the difference between the two temperatures?",
+          "steps": [
+            "Difference = higher temperature − lower temperature.",
+            "30 − (−22) = 30 + 22.",
+            "30 + 22 = 52."
+          ],
+          "answer": "The difference is 52 °C."
+        },
+        {
+          "title": "Order of operations with negatives",
+          "problem": "Evaluate (−24) ÷ 4 × (−3) − (−7).",
+          "steps": [
+            "Do × and ÷ from left to right first: (−24) ÷ 4 = −6 (different signs, so negative).",
+            "Then −6 × (−3) = 18 (same signs, so positive).",
+            "Now the subtraction: 18 − (−7) = 18 + 7 = 25."
+          ],
+          "answer": "25"
+        }
+      ],
+      "terms": [
+        [
+          "integer",
+          "a whole number that is positive, negative or zero",
+          "整数"
+        ],
+        [
+          "negative number",
+          "a number less than zero",
+          "负数"
+        ],
+        [
+          "absolute value",
+          "the distance of a number from zero on a number line",
+          "绝对值"
+        ],
+        [
+          "ascending order",
+          "arranged from smallest to largest",
+          "升序"
+        ],
+        [
+          "descending order",
+          "arranged from largest to smallest",
+          "降序"
+        ]
+      ],
+      "mistakes": [
+        "Thinking −7 is greater than −3 because 7 > 3. Check the number line: −3 is further right, so −3 > −7.",
+        "Writing the difference between 27 °C and −18 °C as 9 °C. Subtract the lower value: 27 − (−18) = 45.",
+        "Forgetting that two negatives multiplied or divided give a positive answer.",
+        "Doing + or − before × or ÷. Always work out × and ÷ first, from left to right."
+      ],
+      "summary": [
+        "Integers are whole numbers: positive, negative or zero.",
+        "On a number line, the number further to the right is greater.",
+        "Subtracting a negative is the same as adding a positive.",
+        "For × and ÷, same signs give positive and different signs give negative.",
+        "Follow the order of operations: brackets, then × and ÷, then + and −."
+      ]
+    },
+    {
+      "lessonId": "j1-math-en-algebra",
+      "addedOn": "2026-12-12",
+      "hook": "If a nasi lemak costs RM p and you buy 3, you pay 3p, whatever the price turns out to be. In this lesson you will turn words into algebraic expressions, simplify them and find their value.",
+      "sections": [
+        {
+          "heading": "Variables and expressions",
+          "body": [
+            "A variable is a letter that stands for a number we do not know yet or a number that can change, such as n for the number of pupils in a class. Always say what your variable means before you use it, for example \"Let n be the number of pupils\".",
+            "An algebraic expression joins numbers and variables using operations, such as 2n − 5 or 4x + 3y. An expression has no equals sign.",
+            "Each part separated by + or − is called a term. In 4x + 3y, the terms are 4x and 3y. The number in front of a variable is its coefficient, so the coefficient of x in 4x is 4."
+          ],
+          "bullets": [
+            "3 × n is written 3n (the number goes first and the × sign is left out).",
+            "n × n is written n², and n × n × n is written n³.",
+            "a ÷ 4 is usually written as the fraction a/4.",
+            "1 × x is written simply as x."
+          ]
+        },
+        {
+          "heading": "Translating words into algebra",
+          "body": [
+            "Many word phrases have a matching operation. Read slowly and keep the order of the words in mind, especially for subtraction and division, where order changes the answer.",
+            "\"Seven less than m\" means start with m and take away 7, so it is m − 7. But \"m less than 7\" means 7 − m. These two are different."
+          ],
+          "table": {
+            "caption": "Common phrases (let the number be n)",
+            "headers": [
+              "Words",
+              "Expression"
+            ],
+            "rows": [
+              [
+                "5 more than n",
+                "n + 5"
+              ],
+              [
+                "5 less than n",
+                "n − 5"
+              ],
+              [
+                "n less than 5",
+                "5 − n"
+              ],
+              [
+                "twice n, or the product of 2 and n",
+                "2n"
+              ],
+              [
+                "n divided by 3",
+                "n/3"
+              ],
+              [
+                "the square of n",
+                "n²"
+              ],
+              [
+                "5 less than twice n",
+                "2n − 5"
+              ],
+              [
+                "3 times the sum of n and 4",
+                "3(n + 4)"
+              ]
+            ]
+          },
+          "note": "\"Less than\" flips the order: \"a less than b\" is b − a."
+        },
+        {
+          "heading": "Simplifying by collecting like terms",
+          "body": [
+            "Like terms have exactly the same variable with the same power, such as 4x and −x, or 3y and 5y. Unlike terms, such as 4x and 3y, or x and x², cannot be combined.",
+            "To simplify, group the like terms together (keeping the sign in front of each term), then add or subtract their coefficients. For example, 4x + 3y − x + 5y = (4x − x) + (3y + 5y) = 3x + 8y."
+          ]
+        },
+        {
+          "heading": "Finding the value of an expression",
+          "body": [
+            "To evaluate an expression, replace each variable with its given value, put negative values inside brackets, and then follow the order of operations.",
+            "Powers come before multiplication. With a = −2, a² = (−2)² = 4, which is positive, so 3a² = 3 × 4 = 12.",
+            "Brackets around negative numbers stop sign mistakes. Write 2ab as 2 × (−2) × 5, not 2 × −2 × 5 squeezed together."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Writing an expression",
+          "problem": "Aiman has RM x. He buys 3 pens that cost RM y each. Write an expression for the money he has left.",
+          "steps": [
+            "The pens cost 3 × y = 3y ringgit altogether.",
+            "Money left = money he had − money spent.",
+            "So the expression is x − 3y."
+          ],
+          "answer": "x − 3y (in RM)"
+        },
+        {
+          "title": "Order matters",
+          "problem": "Write expressions for (a) \"seven less than m\" and (b) \"m less than seven\".",
+          "steps": [
+            "(a) Start with m and take away 7: m − 7.",
+            "(b) Start with 7 and take away m: 7 − m."
+          ],
+          "answer": "(a) m − 7   (b) 7 − m"
+        },
+        {
+          "title": "Collecting like terms",
+          "problem": "Simplify 6p − 2q + 3p + 5q − q.",
+          "steps": [
+            "Group the p terms: 6p + 3p = 9p.",
+            "Group the q terms: −2q + 5q − q = 2q.",
+            "Put them together."
+          ],
+          "answer": "9p + 2q"
+        },
+        {
+          "title": "Substituting negative values",
+          "problem": "Find the value of 2x² − 3xy when x = −3 and y = 4.",
+          "steps": [
+            "Substitute with brackets: 2(−3)² − 3(−3)(4).",
+            "Power first: (−3)² = 9, so 2 × 9 = 18.",
+            "Next: 3 × (−3) × 4 = −36.",
+            "18 − (−36) = 18 + 36 = 54."
+          ],
+          "answer": "54"
+        }
+      ],
+      "terms": [
+        [
+          "variable",
+          "a letter that represents a number",
+          "变量"
+        ],
+        [
+          "algebraic expression",
+          "numbers and variables joined by operations, with no equals sign",
+          "代数式"
+        ],
+        [
+          "term",
+          "one part of an expression separated by + or −",
+          "项"
+        ],
+        [
+          "coefficient",
+          "the number multiplying a variable",
+          "系数"
+        ],
+        [
+          "like terms",
+          "terms with the same variables raised to the same powers",
+          "同类项"
+        ]
+      ],
+      "mistakes": [
+        "Writing \"seven less than m\" as 7 − m. The amount you take away comes second: m − 7.",
+        "Adding unlike terms, such as 3x + 2y = 5xy. Only like terms can be combined.",
+        "Losing the sign in front of a term when grouping. In 4x + 3y − x, the x term is −x.",
+        "Working out −2² instead of (−2)². Put substituted negative numbers in brackets so the square is positive.",
+        "Using a variable without saying what it stands for."
+      ],
+      "summary": [
+        "A variable is a letter that stands for a number.",
+        "Translate words carefully and keep the order for subtraction and division.",
+        "Only like terms can be added or subtracted.",
+        "Substitute values in brackets, then follow the order of operations."
+      ]
+    },
+    {
+      "lessonId": "j1-math-en-geometry",
+      "addedOn": "2026-12-12",
+      "hook": "Look at a ladder against a wall, the crossing lines of a badminton court or the railings on a staircase, and you will see angles everywhere. In this lesson you will learn the main angle facts and use them, step by step, to find unknown angles.",
+      "sections": [
+        {
+          "heading": "Types of angles",
+          "body": [
+            "An angle measures the amount of turn between two lines that meet at a point called the vertex. Angles are measured in degrees (°). A full turn is 360°.",
+            "Knowing the type of angle helps you check whether an answer is reasonable. If a diagram shows an acute angle, an answer of 130° must be wrong."
+          ],
+          "table": {
+            "caption": "Naming angles by size",
+            "headers": [
+              "Type",
+              "Size"
+            ],
+            "rows": [
+              [
+                "acute angle",
+                "more than 0° and less than 90°"
+              ],
+              [
+                "right angle",
+                "exactly 90°"
+              ],
+              [
+                "obtuse angle",
+                "more than 90° and less than 180°"
+              ],
+              [
+                "straight angle",
+                "exactly 180°"
+              ],
+              [
+                "reflex angle",
+                "more than 180° and less than 360°"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Angle facts at a point and on a line",
+          "body": [
+            "Two angles are complementary if they add up to 90°. The complement of 37° is 90° − 37° = 53°.",
+            "Two angles are supplementary if they add up to 180°. The supplement of 128° is 180° − 128° = 52°.",
+            "Angles on a straight line add up to 180°, and angles around a point add up to 360°.",
+            "When two straight lines cross, the angles opposite each other are equal. These are called vertically opposite angles."
+          ],
+          "note": "Straight line: 180°. Around a point: 360°. Vertically opposite angles are equal."
+        },
+        {
+          "heading": "Parallel lines and a transversal",
+          "body": [
+            "Parallel lines never meet; they are often marked with matching arrows. A transversal is a line that crosses two or more lines.",
+            "When a transversal crosses two parallel lines, it makes eight angles, and three pairs give us useful facts."
+          ],
+          "bullets": [
+            "Corresponding angles are equal. They sit in matching positions at each crossing (an F shape).",
+            "Alternate angles are equal. They lie between the parallel lines on opposite sides of the transversal (a Z shape).",
+            "Interior angles (also called co-interior angles) add up to 180°. They lie between the parallel lines on the same side of the transversal (a C or U shape)."
+          ]
+        },
+        {
+          "heading": "Reasoning step by step",
+          "body": [
+            "In a geometry problem, mark every angle you know on the diagram first. Then find one new angle at a time.",
+            "Write the reason beside each step, such as \"angles on a straight line\" or \"alternate angles\". This shows your thinking and helps you spot mistakes.",
+            "When the unknown angles are written with x, add them up using the right angle fact, form an equation and solve it."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Complementary angles",
+          "problem": "Two angles are complementary. One of them is 28°. Find the other angle.",
+          "steps": [
+            "Complementary angles add up to 90°.",
+            "Other angle = 90° − 28° = 62°."
+          ],
+          "answer": "62°"
+        },
+        {
+          "title": "Angles on a straight line",
+          "problem": "Three angles lie on a straight line: x, 3x and 40°. Find x.",
+          "steps": [
+            "Angles on a straight line add up to 180°: x + 3x + 40° = 180°.",
+            "Collect like terms: 4x + 40° = 180°.",
+            "4x = 140°, so x = 35°.",
+            "Check: 35° + 105° + 40° = 180°."
+          ],
+          "answer": "x = 35°"
+        },
+        {
+          "title": "Angles around a point",
+          "problem": "Three angles around a point are 110°, 2y and 3y. Find y.",
+          "steps": [
+            "Angles around a point add up to 360°: 110° + 2y + 3y = 360°.",
+            "5y = 360° − 110° = 250°.",
+            "y = 250° ÷ 5 = 50°."
+          ],
+          "answer": "y = 50°"
+        },
+        {
+          "title": "Interior angles between parallel lines",
+          "problem": "Lines AB and CD are parallel and a transversal crosses both. The interior angle at AB is 75°. Find the interior angle on the same side of the transversal at CD.",
+          "steps": [
+            "Interior angles on the same side between parallel lines add up to 180°.",
+            "Angle at CD = 180° − 75° = 105° (interior angles)."
+          ],
+          "answer": "105°"
+        }
+      ],
+      "terms": [
+        [
+          "complementary angles",
+          "two angles that add up to 90°",
+          "余角"
+        ],
+        [
+          "supplementary angles",
+          "two angles that add up to 180°",
+          "补角"
+        ],
+        [
+          "vertically opposite angles",
+          "the equal angles opposite each other where two lines cross",
+          "对顶角"
+        ],
+        [
+          "transversal",
+          "a line that crosses two or more other lines",
+          "截线"
+        ],
+        [
+          "alternate angles",
+          "equal angles on opposite sides of a transversal, between parallel lines",
+          "内错角"
+        ],
+        [
+          "corresponding angles",
+          "equal angles in matching positions where a transversal crosses parallel lines",
+          "同位角"
+        ]
+      ],
+      "mistakes": [
+        "Mixing up complementary (90°) and supplementary (180°). Tip: C comes before S, and 90 comes before 180.",
+        "Saying interior angles between parallel lines are equal. They add up to 180°; it is alternate and corresponding angles that are equal.",
+        "Using parallel-line facts when the lines are not marked or stated as parallel.",
+        "Giving x as the answer when the question asks for an angle such as 3x. Read what the question wants."
+      ],
+      "summary": [
+        "Complementary angles add up to 90° and supplementary angles add up to 180°.",
+        "Angles on a straight line total 180° and angles around a point total 360°.",
+        "Vertically opposite angles are equal.",
+        "With parallel lines: corresponding and alternate angles are equal; interior angles add up to 180°.",
+        "Give a reason for every step."
+      ]
+    },
+    {
+      "lessonId": "j1-math-en-factors",
+      "addedOn": "2026-12-12",
+      "hook": "Packing equal goodie bags for Sports Day or working out when two buses leave together again are both problems about factors and multiples. In this lesson you will find prime factors, the HCF and the LCM, and know which one to use.",
+      "sections": [
+        {
+          "heading": "Factors, multiples and prime numbers",
+          "body": [
+            "A factor of a number divides it exactly with no remainder. The factors of 12 are 1, 2, 3, 4, 6 and 12.",
+            "A multiple of a number is that number times a whole number. The multiples of 12 are 12, 24, 36, 48, and so on, without end.",
+            "A prime number has exactly two factors: 1 and itself. The primes less than 60 are 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53 and 59. The number 1 is not prime because it has only one factor, and 2 is the only even prime.",
+            "To test whether a number is prime, try dividing it by the primes 2, 3, 5, 7, … until the prime multiplied by itself is bigger than the number. For 59, none of 2, 3, 5 or 7 divides it, and 11 × 11 = 121 is more than 59, so 59 is prime."
+          ]
+        },
+        {
+          "heading": "Quick divisibility tests",
+          "body": [
+            "These tests let you find factors quickly without long division."
+          ],
+          "table": {
+            "headers": [
+              "Divisible by",
+              "Test",
+              "Example"
+            ],
+            "rows": [
+              [
+                "2",
+                "the last digit is even",
+                "348"
+              ],
+              [
+                "3",
+                "the sum of the digits is divisible by 3",
+                "471: 4 + 7 + 1 = 12"
+              ],
+              [
+                "4",
+                "the last two digits form a number divisible by 4",
+                "1 316: 16 ÷ 4 = 4"
+              ],
+              [
+                "5",
+                "the last digit is 0 or 5",
+                "2 345"
+              ],
+              [
+                "6",
+                "divisible by both 2 and 3",
+                "114"
+              ],
+              [
+                "9",
+                "the sum of the digits is divisible by 9",
+                "729: 7 + 2 + 9 = 18"
+              ],
+              [
+                "10",
+                "the last digit is 0",
+                "560"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Prime factorisation",
+          "body": [
+            "Every whole number greater than 1 can be written as a product of prime numbers. This is its prime factorisation.",
+            "Using a factor tree, split the number into two factors, then keep splitting until every branch ends in a prime. Using repeated division, keep dividing by the smallest prime that works until you reach 1.",
+            "Write repeated primes with index notation. For example, 24 = 2 × 2 × 2 × 3 = 2³ × 3, and 36 = 2² × 3²."
+          ]
+        },
+        {
+          "heading": "HCF and LCM",
+          "body": [
+            "The highest common factor (HCF) is the largest number that divides all the given numbers exactly. From the prime factorisations, take each prime that appears in every number, using its lowest power.",
+            "The lowest common multiple (LCM) is the smallest number that is a multiple of all the given numbers. Take every prime that appears in any of the numbers, using its highest power.",
+            "For 24 = 2³ × 3 and 36 = 2² × 3²: HCF = 2² × 3 = 12 and LCM = 2³ × 3² = 72."
+          ],
+          "bullets": [
+            "Use the HCF when you split things into the greatest number of equal groups or cut lengths into the largest equal pieces.",
+            "Use the LCM when you want to know when repeating events happen together again."
+          ],
+          "note": "Sharing or cutting into equal groups: HCF. Events meeting again: LCM."
+        }
+      ],
+      "examples": [
+        {
+          "title": "HCF and LCM by prime factors",
+          "problem": "Find the HCF and LCM of 60 and 84.",
+          "steps": [
+            "60 = 2² × 3 × 5 and 84 = 2² × 3 × 7.",
+            "HCF: primes common to both with the lowest power: 2² × 3 = 12.",
+            "LCM: every prime with the highest power: 2² × 3 × 5 × 7 = 420."
+          ],
+          "answer": "HCF = 12, LCM = 420"
+        },
+        {
+          "title": "Equal goodie bags",
+          "problem": "A class has 36 apples and 54 oranges. They want to pack identical bags using all the fruit. What is the greatest number of bags, and what goes in each?",
+          "steps": [
+            "Equal groups with nothing left over: use the HCF.",
+            "36 = 2² × 3² and 54 = 2 × 3³, so HCF = 2 × 3² = 18.",
+            "Each bag gets 36 ÷ 18 = 2 apples and 54 ÷ 18 = 3 oranges."
+          ],
+          "answer": "18 bags, each with 2 apples and 3 oranges."
+        },
+        {
+          "title": "When do the buses meet again?",
+          "problem": "At a bus hub, one bus leaves every 15 minutes and another leaves every 20 minutes. Both leave together at 6:30 a.m. When do they next leave together?",
+          "steps": [
+            "Events happening together again: use the LCM.",
+            "15 = 3 × 5 and 20 = 2² × 5, so LCM = 2² × 3 × 5 = 60.",
+            "60 minutes after 6:30 a.m. is 7:30 a.m."
+          ],
+          "answer": "7:30 a.m."
+        }
+      ],
+      "terms": [
+        [
+          "factor",
+          "a whole number that divides another number exactly",
+          "因数"
+        ],
+        [
+          "multiple",
+          "the result of multiplying a number by a whole number",
+          "倍数"
+        ],
+        [
+          "prime number",
+          "a whole number with exactly two factors, 1 and itself",
+          "质数"
+        ],
+        [
+          "highest common factor (HCF)",
+          "the largest number that divides each given number exactly",
+          "最大公因数"
+        ],
+        [
+          "lowest common multiple (LCM)",
+          "the smallest number that is a multiple of each given number",
+          "最小公倍数"
+        ],
+        [
+          "prime factorisation",
+          "writing a number as a product of prime numbers",
+          "质因数分解"
+        ]
+      ],
+      "mistakes": [
+        "Calling 1 a prime number. A prime needs exactly two factors, and 1 has only one.",
+        "Assuming every odd number is prime. 9, 15, 21, 27, 33, 39, 49, 51 and 57 are odd but not prime.",
+        "Using the HCF for a 'when together again' question. Timing questions need the LCM.",
+        "Choosing the highest powers for the HCF. The HCF uses the lowest powers of the common primes; the LCM uses the highest powers.",
+        "Forgetting to add the LCM to the starting time in timing problems."
+      ],
+      "summary": [
+        "A factor divides a number exactly; a multiple is the number times a whole number.",
+        "A prime has exactly two factors, so 1 is not prime and 2 is the only even prime.",
+        "Prime factorisation writes a number as a product of primes, for example 24 = 2³ × 3.",
+        "HCF: lowest powers of common primes. LCM: highest powers of all primes.",
+        "HCF for equal sharing; LCM for events that repeat together."
+      ]
+    },
+    {
+      "lessonId": "j1-math-en-squares",
+      "addedOn": "2026-12-12",
+      "hook": "Square floor tiles, cube-shaped boxes and the area of a badminton court all use squares and cubes. In this lesson you will square and cube numbers, find square roots and cube roots, and handle negative numbers, decimals and fractions correctly.",
+      "sections": [
+        {
+          "heading": "Squares and square roots",
+          "body": [
+            "To square a number, multiply it by itself: 7² = 7 × 7 = 49. The name comes from the area of a square: a square of side 7 cm has an area of 49 cm².",
+            "A perfect square is the square of a whole number, such as 1, 4, 9, 16, 25, 36, 49, 64, 81 and 100.",
+            "Finding a square root undoes squaring. The symbol √ means the positive square root, so √49 = 7. Both 7 and −7 square to 49, but √49 on its own means 7.",
+            "If a square has an area of 0.49 m², each side is √0.49 = 0.7 m, because 0.7 × 0.7 = 0.49."
+          ]
+        },
+        {
+          "heading": "Cubes and cube roots",
+          "body": [
+            "To cube a number, use it three times in a multiplication: 4³ = 4 × 4 × 4 = 64. A cube with edges of 4 cm has a volume of 64 cm³.",
+            "Finding a cube root undoes cubing: ∛64 = 4.",
+            "Unlike square roots, cube roots of negative numbers exist. A cube root keeps the sign: ∛(−27) = −3, because (−3) × (−3) × (−3) = −27."
+          ],
+          "table": {
+            "caption": "Squares and cubes to learn by heart",
+            "headers": [
+              "n",
+              "n²",
+              "n³"
+            ],
+            "rows": [
+              [
+                "1",
+                "1",
+                "1"
+              ],
+              [
+                "2",
+                "4",
+                "8"
+              ],
+              [
+                "3",
+                "9",
+                "27"
+              ],
+              [
+                "4",
+                "16",
+                "64"
+              ],
+              [
+                "5",
+                "25",
+                "125"
+              ],
+              [
+                "6",
+                "36",
+                "216"
+              ],
+              [
+                "7",
+                "49",
+                "343"
+              ],
+              [
+                "8",
+                "64",
+                "512"
+              ],
+              [
+                "9",
+                "81",
+                "729"
+              ],
+              [
+                "10",
+                "100",
+                "1000"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Negative numbers, brackets and signs",
+          "body": [
+            "Squaring a negative number gives a positive answer: (−6)² = (−6) × (−6) = 36.",
+            "Watch the brackets. −6² means −(6²) = −36, because the square is done before the minus sign is applied.",
+            "Cubing a negative number gives a negative answer: (−4)³ = (−4) × (−4) × (−4) = −64.",
+            "In mixed calculations, roots and powers come before × and ÷, which come before + and −."
+          ],
+          "note": "Square of a negative: positive. Cube of a negative: negative. Brackets decide what gets squared."
+        },
+        {
+          "heading": "Decimals, fractions and estimating",
+          "body": [
+            "For fractions, take the root of the top and the bottom separately: √(16/25) = 4/5 and ∛(27/125) = 3/5.",
+            "For decimals, think of the matching whole numbers. Since 12² = 144, √1.44 = 1.2. Since 3³ = 27, ∛0.027 = 0.3. Count decimal places to check: 1.2 × 1.2 has two decimal places, matching 1.44.",
+            "To estimate a root that is not exact, find the perfect squares on either side. 50 lies between 49 and 64, so √50 lies between 7 and 8, and is very close to 7."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Side of a square tile",
+          "problem": "A square tile has an area of 0.64 m². How long is each side?",
+          "steps": [
+            "Side = √(area) = √0.64.",
+            "8 × 8 = 64, so 0.8 × 0.8 = 0.64.",
+            "So √0.64 = 0.8."
+          ],
+          "answer": "0.8 m"
+        },
+        {
+          "title": "Cube root of a negative number",
+          "problem": "Find ∛(−64) and (−2)³.",
+          "steps": [
+            "4³ = 64, so (−4)³ = −64. Therefore ∛(−64) = −4.",
+            "(−2)³ = (−2) × (−2) × (−2) = 4 × (−2) = −8."
+          ],
+          "answer": "∛(−64) = −4 and (−2)³ = −8"
+        },
+        {
+          "title": "Mixed calculation",
+          "problem": "Calculate √81 + ∛(−27) × 2².",
+          "steps": [
+            "Roots and powers first: √81 = 9, ∛(−27) = −3, 2² = 4.",
+            "Multiplication next: (−3) × 4 = −12.",
+            "Addition last: 9 + (−12) = −3."
+          ],
+          "answer": "−3"
+        },
+        {
+          "title": "Roots of a fraction",
+          "problem": "Find √(9/16) × ∛125.",
+          "steps": [
+            "√(9/16) = √9 / √16 = 3/4.",
+            "∛125 = 5 because 5 × 5 × 5 = 125.",
+            "3/4 × 5 = 15/4 = 3¾."
+          ],
+          "answer": "3¾"
+        }
+      ],
+      "terms": [
+        [
+          "square",
+          "a number multiplied by itself",
+          "平方"
+        ],
+        [
+          "square root",
+          "the positive number that, multiplied by itself, gives the original number",
+          "平方根"
+        ],
+        [
+          "perfect square",
+          "a number that is the square of a whole number",
+          "完全平方数"
+        ],
+        [
+          "cube",
+          "a number used three times in a multiplication",
+          "立方"
+        ],
+        [
+          "cube root",
+          "the number that, used three times in a multiplication, gives the original number",
+          "立方根"
+        ]
+      ],
+      "mistakes": [
+        "Writing 5² = 10. Squaring means 5 × 5 = 25, not 5 × 2.",
+        "Treating −6² as 36. Without brackets, only 6 is squared: −6² = −36. (−6)² = 36.",
+        "Saying a negative number has no cube root. ∛(−8) = −2.",
+        "Getting decimal places wrong: √0.49 is 0.7, not 0.07. Check by squaring your answer.",
+        "Doing addition before roots or multiplication in a mixed calculation."
+      ],
+      "summary": [
+        "n² = n × n and n³ = n × n × n.",
+        "√ gives the positive square root; ∛ keeps the sign of the number.",
+        "(−a)² is positive and (−a)³ is negative; brackets matter.",
+        "For fractions, take the root of the top and bottom separately.",
+        "Check a root by squaring or cubing your answer."
+      ]
+    },
+    {
+      "lessonId": "j1-math-en-ratio",
+      "addedOn": "2026-12-12",
+      "hook": "Mixing a drink with syrup and water, comparing prices at the pasar malam or sharing prize money all use ratios and rates. In this lesson you will simplify ratios, work with rates and use the unitary method to solve proportion problems.",
+      "sections": [
+        {
+          "heading": "What is a ratio?",
+          "body": [
+            "A ratio compares two or more quantities of the same kind, such as number of boys to number of girls. It is written with a colon, for example 2 : 3, and read as \"2 to 3\".",
+            "Order matters. If a class has 12 boys and 18 girls, the ratio of boys to girls is 12 : 18, but the ratio of girls to boys is 18 : 12.",
+            "To simplify a ratio, divide every part by their HCF. 12 : 18 has HCF 6, so it becomes 2 : 3. A ratio in its lowest terms has no common factor other than 1.",
+            "Both quantities must be in the same unit first. To compare 45 minutes with 2 hours, change 2 hours to 120 minutes: 45 : 120 = 3 : 8. The simplified ratio has no units."
+          ],
+          "table": {
+            "caption": "Simplifying ratios",
+            "headers": [
+              "Ratio",
+              "Divide by",
+              "Lowest terms"
+            ],
+            "rows": [
+              [
+                "12 : 18",
+                "6",
+                "2 : 3"
+              ],
+              [
+                "18 : 24",
+                "6",
+                "3 : 4"
+              ],
+              [
+                "24 : 36",
+                "12",
+                "2 : 3"
+              ],
+              [
+                "45 min : 2 h = 45 : 120",
+                "15",
+                "3 : 8"
+              ],
+              [
+                "20 : 30 : 50",
+                "10",
+                "2 : 3 : 5"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Rates",
+          "body": [
+            "A rate compares two quantities measured in different units, so it always has a unit, such as km/h, RM per kg or litres per minute.",
+            "Speed is a rate: 180 km in 3 hours is 180 ÷ 3 = 60 km/h. Price per kilogram is a rate: 2 kg of rambutans for RM9.60 is RM9.60 ÷ 2 = RM4.80 per kg.",
+            "Rates help you compare deals. The lower price per unit is the better buy."
+          ]
+        },
+        {
+          "heading": "Proportion and the unitary method",
+          "body": [
+            "A proportion says two ratios are equal, such as 2 : 5 = 6 : 15. You can find a missing value by seeing how one part was multiplied: 2 × 3 = 6, so 5 × 3 = 15.",
+            "The unitary method has two steps. First find the value of one unit (divide). Then multiply to find the value of the number of units you need.",
+            "For example, if 5 exercise books cost RM42.50, one book costs RM42.50 ÷ 5 = RM8.50, so 8 books cost 8 × RM8.50 = RM68."
+          ],
+          "note": "Unitary method: find one first, then scale up."
+        },
+        {
+          "heading": "Sharing in a given ratio",
+          "body": [
+            "To share an amount in a ratio, add the parts to get the total number of parts, find the value of one part, then multiply for each person.",
+            "A ratio also gives fractions of the whole. If Amir and Ben share in the ratio 3 : 5, Amir gets 3/8 of the total and Ben gets 5/8. As a percentage, Amir gets 3/8 × 100% = 37.5%."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Sharing between two people",
+          "problem": "Share RM450 between Hana and Kevin in the ratio 4 : 5.",
+          "steps": [
+            "Total parts = 4 + 5 = 9.",
+            "One part = RM450 ÷ 9 = RM50.",
+            "Hana: 4 × RM50 = RM200. Kevin: 5 × RM50 = RM250."
+          ],
+          "answer": "Hana gets RM200 and Kevin gets RM250 (check: 200 + 250 = 450)."
+        },
+        {
+          "title": "Sharing among three people",
+          "problem": "Three friends share RM720 in the ratio 3 : 4 : 5. How much more does the person with the largest share get than the person with the smallest share?",
+          "steps": [
+            "Total parts = 3 + 4 + 5 = 12, so one part = RM720 ÷ 12 = RM60.",
+            "Shares: 3 × 60 = RM180, 4 × 60 = RM240, 5 × 60 = RM300.",
+            "Difference = RM300 − RM180 = RM120. A shortcut: (5 − 3) parts = 2 × RM60 = RM120."
+          ],
+          "answer": "RM120 more"
+        },
+        {
+          "title": "Petrol and distance",
+          "problem": "A car uses 8 litres of petrol to travel 96 km. At the same rate, how far can it travel on 20 litres?",
+          "steps": [
+            "Find one unit: 96 km ÷ 8 litres = 12 km per litre.",
+            "Scale up: 12 × 20 = 240 km."
+          ],
+          "answer": "240 km"
+        },
+        {
+          "title": "Finding a missing term",
+          "problem": "Find x if 3 : 7 = 12 : x.",
+          "steps": [
+            "3 has been multiplied by 4 to give 12.",
+            "So x = 7 × 4 = 28."
+          ],
+          "answer": "x = 28"
+        }
+      ],
+      "terms": [
+        [
+          "ratio",
+          "a comparison of two or more quantities of the same kind",
+          "比"
+        ],
+        [
+          "rate",
+          "a comparison of two quantities measured in different units",
+          "率"
+        ],
+        [
+          "proportion",
+          "a statement that two ratios are equal",
+          "比例"
+        ],
+        [
+          "lowest terms",
+          "a ratio whose parts have no common factor except 1",
+          "最简比"
+        ],
+        [
+          "unitary method",
+          "finding the value of one unit first, then multiplying",
+          "归一法"
+        ]
+      ],
+      "mistakes": [
+        "Writing the ratio in the wrong order. \"Boys to girls\" means boys first.",
+        "Simplifying without changing to the same units, such as writing 45 min : 2 h as 45 : 2.",
+        "Dividing the total by one part of the ratio instead of by the total number of parts.",
+        "Leaving out the unit of a rate. A rate such as 60 km/h must keep its unit.",
+        "Stopping too early when simplifying. 18 : 24 = 9 : 12 is not in lowest terms; keep going to 3 : 4."
+      ],
+      "summary": [
+        "A ratio compares quantities of the same kind, and order matters.",
+        "Simplify by dividing by the HCF, after changing to the same units.",
+        "A rate compares different kinds of quantity and has a unit.",
+        "Unitary method: find one unit, then scale up.",
+        "To share in a ratio, add the parts, find one part, then multiply."
+      ]
+    },
+    {
+      "lessonId": "j1-math-en-linear-equations",
+      "addedOn": "2026-12-12",
+      "hook": "If a Grab ride costs a fixed charge plus a price per km, you can work out how far you travelled from the fare you paid. In this lesson you will solve linear equations step by step and use them to answer real problems.",
+      "sections": [
+        {
+          "heading": "What is a linear equation?",
+          "body": [
+            "An equation says that two expressions are equal, such as 5x − 7 = 18. It always has an equals sign.",
+            "A linear equation in one variable has only one unknown, and that unknown is to the power 1. So 3x + 4 = 19 is linear, but x² = 9 is not.",
+            "The solution is the value of the variable that makes the equation true. For 5x − 7 = 18, the solution is x = 5, because 5 × 5 − 7 = 18."
+          ]
+        },
+        {
+          "heading": "The balance method",
+          "body": [
+            "Think of an equation as a balance scale. Whatever you do to one side, you must do to the other side, so it stays balanced.",
+            "Undo the operations around the variable in reverse order. Usually you deal with + and − first, then × and ÷.",
+            "Always check your solution by substituting it into the original equation."
+          ],
+          "table": {
+            "caption": "Undoing operations",
+            "headers": [
+              "If the equation has",
+              "Do this to both sides",
+              "Example"
+            ],
+            "rows": [
+              [
+                "+ a number",
+                "subtract that number",
+                "x + 6 = 10 gives x = 4"
+              ],
+              [
+                "− a number",
+                "add that number",
+                "x − 3 = 8 gives x = 11"
+              ],
+              [
+                "× a number",
+                "divide by that number",
+                "4x = 28 gives x = 7"
+              ],
+              [
+                "÷ a number",
+                "multiply by that number",
+                "x/4 = 4 gives x = 16"
+              ]
+            ]
+          },
+          "note": "Same operation, both sides, every time."
+        },
+        {
+          "heading": "Equations with brackets and unknowns on both sides",
+          "body": [
+            "If there are brackets, expand them first: multiply the number outside by every term inside. When the number outside is negative, every sign inside changes: −2(x + 3) = −2x − 6.",
+            "Next, collect like terms on each side. If x appears on both sides, subtract the smaller x term from both sides so the unknown is on one side only.",
+            "Then use the balance method to get the variable on its own."
+          ]
+        },
+        {
+          "heading": "Solving word problems",
+          "body": [
+            "Read the problem and choose a letter for the unknown, saying what it stands for. Write an equation from the information, solve it, then answer in words with the correct unit.",
+            "Fixed charges are added once, while charges \"per km\" or \"per item\" are multiplied by the unknown."
+          ],
+          "bullets": [
+            "Let the unknown be a letter, with a unit.",
+            "Write the equation.",
+            "Solve using the balance method.",
+            "Check and write a sentence answer."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Two-step equation",
+          "problem": "Solve 3x + 4 = 19.",
+          "steps": [
+            "Subtract 4 from both sides: 3x = 15.",
+            "Divide both sides by 3: x = 5.",
+            "Check: 3 × 5 + 4 = 19."
+          ],
+          "answer": "x = 5"
+        },
+        {
+          "title": "A negative coefficient",
+          "problem": "Solve 7 − 2x = 15.",
+          "steps": [
+            "Subtract 7 from both sides: −2x = 8.",
+            "Divide both sides by −2: x = −4.",
+            "Check: 7 − 2(−4) = 7 + 8 = 15."
+          ],
+          "answer": "x = −4"
+        },
+        {
+          "title": "Expanding brackets",
+          "problem": "Solve 5(x − 1) − 2(x + 3) = 4.",
+          "steps": [
+            "Expand: 5x − 5 − 2x − 6 = 4 (the −2 changes the sign of both terms inside).",
+            "Collect like terms: 3x − 11 = 4.",
+            "Add 11 to both sides: 3x = 15, so x = 5.",
+            "Check: 5(4) − 2(8) = 20 − 16 = 4."
+          ],
+          "answer": "x = 5"
+        },
+        {
+          "title": "A taxi fare",
+          "problem": "An e-hailing ride in Ipoh costs RM5 plus RM1.20 per km. Wei Jie paid RM17. How far did he travel?",
+          "steps": [
+            "Let d be the distance in km.",
+            "Equation: 5 + 1.2d = 17.",
+            "Subtract 5: 1.2d = 12.",
+            "Divide by 1.2: d = 10.",
+            "Check: 5 + 1.2 × 10 = 17."
+          ],
+          "answer": "He travelled 10 km."
+        },
+        {
+          "title": "Ages",
+          "problem": "Siti's mother is 3 times as old as Siti. The sum of their ages is 48. How old is Siti?",
+          "steps": [
+            "Let Siti's age be s years, so her mother is 3s years.",
+            "s + 3s = 48, so 4s = 48.",
+            "s = 12. Her mother is 36. Check: 12 + 36 = 48."
+          ],
+          "answer": "Siti is 12 years old."
+        }
+      ],
+      "terms": [
+        [
+          "equation",
+          "a statement that two expressions are equal",
+          "方程"
+        ],
+        [
+          "linear equation",
+          "an equation in which the highest power of the variable is 1",
+          "一元一次方程"
+        ],
+        [
+          "solution",
+          "the value of the variable that makes the equation true",
+          "解"
+        ],
+        [
+          "expand",
+          "multiply out brackets",
+          "展开"
+        ]
+      ],
+      "mistakes": [
+        "Doing an operation to only one side of the equation.",
+        "Expanding −2(x + 3) as −2x + 6. A negative outside changes every sign inside: −2x − 6.",
+        "Dividing by 2 instead of −2 when the term is −2x, which gives the wrong sign.",
+        "Forgetting the fixed charge in a word problem, or multiplying it by the unknown.",
+        "Not checking. Substituting your answer back in catches most mistakes."
+      ],
+      "summary": [
+        "A linear equation has one unknown to the power 1.",
+        "Keep the balance: do the same operation to both sides.",
+        "Expand brackets and collect like terms first.",
+        "In word problems, define the variable, write the equation, solve and check.",
+        "Give the answer in a sentence with units."
+      ]
+    },
+    {
+      "lessonId": "j1-math-en-inequalities",
+      "addedOn": "2026-12-12",
+      "hook": "Signs like \"maximum 13 passengers\" in a van or \"minimum age 12\" for a ride describe inequalities. In this lesson you will write inequalities from words, show them on a number line and solve them, including when the sign must flip.",
+      "sections": [
+        {
+          "heading": "Inequality symbols and words",
+          "body": [
+            "An inequality compares two quantities that may not be equal. A linear inequality such as x > 3 usually has many solutions: 3.5, 4, 10 and so on. All the values that make it true form the solution set.",
+            "Word problems use special phrases. Match each phrase to its symbol carefully."
+          ],
+          "table": {
+            "headers": [
+              "Symbol",
+              "Meaning",
+              "Phrases",
+              "Number line"
+            ],
+            "rows": [
+              [
+                "x > 3",
+                "x is greater than 3",
+                "more than, exceeds",
+                "open circle at 3, arrow right"
+              ],
+              [
+                "x < 3",
+                "x is less than 3",
+                "less than, below",
+                "open circle at 3, arrow left"
+              ],
+              [
+                "x ≥ 3",
+                "x is greater than or equal to 3",
+                "at least, minimum, not less than",
+                "filled circle at 3, arrow right"
+              ],
+              [
+                "x ≤ 3",
+                "x is less than or equal to 3",
+                "at most, maximum, not more than",
+                "filled circle at 3, arrow left"
+              ]
+            ]
+          },
+          "note": "Open circle: the number is not included. Filled circle: the number is included."
+        },
+        {
+          "heading": "Rules for solving",
+          "body": [
+            "Solve an inequality like an equation, using the balance idea, with one important difference.",
+            "Adding or subtracting the same number on both sides keeps the sign. Multiplying or dividing both sides by the same positive number also keeps the sign.",
+            "Multiplying or dividing both sides by a negative number reverses the sign. You can see why with numbers: 3 < 5 is true, but after multiplying both sides by −2 we get −6 and −10, and −6 > −10."
+          ],
+          "bullets": [
+            "x + 7 > 12 gives x > 5 (subtract 7).",
+            "4x ≤ 20 gives x ≤ 5 (divide by 4).",
+            "−3x ≤ 12 gives x ≥ −4 (divide by −3 and flip the sign)."
+          ],
+          "note": "× or ÷ by a negative number: flip the inequality sign."
+        },
+        {
+          "heading": "Word problems and whole-number answers",
+          "body": [
+            "Many real situations only allow whole numbers, such as numbers of pens or people. Solve the inequality first, then pick the whole numbers that fit.",
+            "If the solution is p ≤ 11.7, the greatest whole number is 11, not 12, because 12 would break the rule. Do not round up in an \"at most\" situation.",
+            "Sometimes two inequalities must both be true, such as x > −3 and x ≤ 2. The common values are the integers −2, −1, 0, 1 and 2."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Writing an inequality",
+          "problem": "A van can carry at most 13 passengers. Let p be the number of passengers. Write an inequality.",
+          "steps": [
+            "\"At most\" means the number can be 13 or less.",
+            "So use ≤."
+          ],
+          "answer": "p ≤ 13"
+        },
+        {
+          "title": "Dividing by a negative number",
+          "problem": "Solve 5 − 2x < 13.",
+          "steps": [
+            "Subtract 5 from both sides: −2x < 8.",
+            "Divide both sides by −2 and reverse the sign: x > −4.",
+            "Check with x = 0: 5 − 0 = 5, and 5 < 13 is true."
+          ],
+          "answer": "x > −4"
+        },
+        {
+          "title": "Solving with ≥",
+          "problem": "Solve 2x − 3 ≥ 7 and describe the number line.",
+          "steps": [
+            "Add 3 to both sides: 2x ≥ 10.",
+            "Divide by 2 (positive, so the sign stays): x ≥ 5.",
+            "On a number line: a filled circle at 5 with an arrow to the right."
+          ],
+          "answer": "x ≥ 5"
+        },
+        {
+          "title": "Loading a lift",
+          "problem": "A goods lift can carry at most 600 kg. A worker of mass 75 kg loads boxes of 45 kg each. What is the greatest number of boxes he can take with him?",
+          "steps": [
+            "Let n be the number of boxes: 75 + 45n ≤ 600.",
+            "Subtract 75: 45n ≤ 525.",
+            "Divide by 45: n ≤ 11.67 (to 2 decimal places).",
+            "n must be a whole number, so the greatest value is 11. Check: 75 + 45 × 11 = 570 ≤ 600, but 75 + 45 × 12 = 615 > 600."
+          ],
+          "answer": "11 boxes"
+        }
+      ],
+      "terms": [
+        [
+          "inequality",
+          "a statement that one quantity is greater than or less than another",
+          "不等式"
+        ],
+        [
+          "linear inequality",
+          "an inequality in which the highest power of the variable is 1",
+          "一元一次不等式"
+        ],
+        [
+          "solution set",
+          "all the values that make an inequality true",
+          "解集"
+        ],
+        [
+          "at least",
+          "this amount or more (≥)",
+          "至少"
+        ],
+        [
+          "at most",
+          "this amount or less (≤)",
+          "至多"
+        ]
+      ],
+      "mistakes": [
+        "Forgetting to flip the sign when multiplying or dividing by a negative number.",
+        "Flipping the sign when subtracting a number. Only × or ÷ by a negative flips it.",
+        "Mixing up \"at least\" (≥) and \"at most\" (≤).",
+        "Using a filled circle for > or <. Filled circles are only for ≥ and ≤.",
+        "Rounding up in a word problem. If n ≤ 11.67, the greatest whole number is 11."
+      ],
+      "summary": [
+        "<, >, ≤ and ≥ compare quantities; an inequality usually has many solutions.",
+        "Open circle for < and >; filled circle for ≤ and ≥.",
+        "Adding, subtracting, or × and ÷ by a positive number keeps the sign.",
+        "× or ÷ by a negative number reverses the sign.",
+        "\"At least\" is ≥ and \"at most\" is ≤; in whole-number problems, round down for a maximum."
+      ]
+    },
+    {
+      "lessonId": "j1-math-en-polygons",
+      "addedOn": "2026-12-12",
+      "hook": "Floor tiles, road signs, kite festivals and the shapes on a football all use polygons. In this lesson you will name and classify polygons, count diagonals and use the angle facts of triangles and quadrilaterals to find missing angles.",
+      "sections": [
+        {
+          "heading": "What is a polygon?",
+          "body": [
+            "A polygon is a closed flat shape made of straight sides. A circle is not a polygon because it has no straight sides, and a shape with a gap is not a polygon because it is not closed.",
+            "The corners are called vertices (one vertex, many vertices). A diagonal is a straight line joining two vertices that are not next to each other.",
+            "A regular polygon has all its sides equal and all its angles equal, like a square or the hexagons in a honeycomb.",
+            "From each vertex of an n-sided polygon you can draw a diagonal to n − 3 other vertices. Each diagonal is counted twice that way, so the number of diagonals is n(n − 3) ÷ 2."
+          ],
+          "table": {
+            "caption": "Naming polygons",
+            "headers": [
+              "Name",
+              "Number of sides",
+              "Number of diagonals"
+            ],
+            "rows": [
+              [
+                "triangle",
+                "3",
+                "0"
+              ],
+              [
+                "quadrilateral",
+                "4",
+                "2"
+              ],
+              [
+                "pentagon",
+                "5",
+                "5"
+              ],
+              [
+                "hexagon",
+                "6",
+                "9"
+              ],
+              [
+                "heptagon",
+                "7",
+                "14"
+              ],
+              [
+                "octagon",
+                "8",
+                "20"
+              ],
+              [
+                "nonagon",
+                "9",
+                "27"
+              ],
+              [
+                "decagon",
+                "10",
+                "35"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Triangles",
+          "body": [
+            "Triangles can be named by their sides: equilateral (all three sides equal, every angle 60°), isosceles (two sides equal, and the two base angles opposite them are equal) and scalene (no sides equal).",
+            "They can also be named by their angles: acute-angled (all angles less than 90°), right-angled (one angle is 90°) and obtuse-angled (one angle is more than 90°).",
+            "The interior angles of any triangle add up to 180°.",
+            "If you extend one side, the angle outside is an exterior angle. An exterior angle equals the sum of the two interior opposite angles. This works because the exterior angle and the third interior angle both make 180° with the same angle."
+          ],
+          "note": "Triangle: angles add to 180°. Exterior angle = sum of the two interior opposite angles."
+        },
+        {
+          "heading": "Quadrilaterals",
+          "body": [
+            "The interior angles of any quadrilateral add up to 360°, because a diagonal splits it into two triangles (2 × 180° = 360°).",
+            "Special quadrilaterals have extra properties, shown in the table."
+          ],
+          "table": {
+            "headers": [
+              "Shape",
+              "Sides",
+              "Angles",
+              "Diagonals"
+            ],
+            "rows": [
+              [
+                "square",
+                "4 equal sides; opposite sides parallel",
+                "all 90°",
+                "equal; cross at 90°"
+              ],
+              [
+                "rectangle",
+                "opposite sides equal and parallel",
+                "all 90°",
+                "equal; bisect each other"
+              ],
+              [
+                "rhombus",
+                "4 equal sides; opposite sides parallel",
+                "opposite angles equal",
+                "cross at 90°; bisect each other"
+              ],
+              [
+                "parallelogram",
+                "opposite sides equal and parallel",
+                "opposite angles equal",
+                "bisect each other"
+              ],
+              [
+                "trapezium",
+                "exactly one pair of parallel sides",
+                "no fixed rule",
+                "no fixed rule"
+              ],
+              [
+                "kite",
+                "two pairs of equal adjacent sides",
+                "one pair of opposite angles equal",
+                "cross at 90°"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Using the facts in parallelograms",
+          "body": [
+            "In a parallelogram, opposite angles are equal, and two angles next to each other (adjacent angles) add up to 180°, because they are interior angles between parallel sides.",
+            "So in parallelogram PQRS, angle R equals angle P, and angle P + angle Q = 180°. When angles are given as expressions in x, use the adjacent-angle fact to form an equation."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Counting diagonals",
+          "problem": "How many diagonals does a hexagon have?",
+          "steps": [
+            "A hexagon has n = 6 sides.",
+            "Number of diagonals = 6 × (6 − 3) ÷ 2 = 6 × 3 ÷ 2 = 9."
+          ],
+          "answer": "9 diagonals"
+        },
+        {
+          "title": "Exterior angle of a triangle",
+          "problem": "Two interior angles of a triangle are 54° and 73°. Find the exterior angle at the third vertex.",
+          "steps": [
+            "The exterior angle equals the sum of the two interior opposite angles.",
+            "54° + 73° = 127°.",
+            "Check: the third interior angle is 180° − 127° = 53°, and 180° − 53° = 127°."
+          ],
+          "answer": "127°"
+        },
+        {
+          "title": "Isosceles triangle",
+          "problem": "An isosceles triangle has an angle of 36° between its two equal sides. Find each base angle.",
+          "steps": [
+            "The two base angles are equal and the three angles add up to 180°.",
+            "Base angles together: 180° − 36° = 144°.",
+            "Each base angle = 144° ÷ 2 = 72°."
+          ],
+          "answer": "72° each"
+        },
+        {
+          "title": "Missing angle in a quadrilateral",
+          "problem": "Three angles of a quadrilateral are 85°, 110° and 95°. Find the fourth angle.",
+          "steps": [
+            "Angles of a quadrilateral add up to 360°.",
+            "85° + 110° + 95° = 290°.",
+            "Fourth angle = 360° − 290° = 70°."
+          ],
+          "answer": "70°"
+        },
+        {
+          "title": "Angles in a parallelogram",
+          "problem": "In parallelogram ABCD, angle A = (2x + 15)° and angle B = (3x − 5)°. Find angle C.",
+          "steps": [
+            "Adjacent angles add up to 180°: (2x + 15) + (3x − 5) = 180.",
+            "5x + 10 = 180, so 5x = 170 and x = 34.",
+            "Angle A = 2(34) + 15 = 83°. Angle B = 3(34) − 5 = 97°. Check: 83 + 97 = 180.",
+            "Angle C is opposite angle A, so angle C = 83°."
+          ],
+          "answer": "83°"
+        }
+      ],
+      "terms": [
+        [
+          "polygon",
+          "a closed plane shape bounded by straight lines",
+          "多边形"
+        ],
+        [
+          "vertex",
+          "a corner point where two sides meet",
+          "顶点"
+        ],
+        [
+          "diagonal",
+          "a line joining two vertices that are not next to each other",
+          "对角线"
+        ],
+        [
+          "exterior angle",
+          "the angle between one side and the extension of the next side",
+          "外角"
+        ],
+        [
+          "isosceles triangle",
+          "a triangle with two equal sides and two equal base angles",
+          "等腰三角形"
+        ],
+        [
+          "parallelogram",
+          "a quadrilateral with both pairs of opposite sides parallel",
+          "平行四边形"
+        ]
+      ],
+      "mistakes": [
+        "Counting the sides of a polygon as diagonals. Diagonals join vertices that are not next to each other.",
+        "Finding the third interior angle when the question asks for the exterior angle.",
+        "Thinking adjacent angles in a parallelogram are equal. Opposite angles are equal; adjacent angles add up to 180°.",
+        "Stopping at x = 34. The question asks for an angle, so substitute x back into the expression.",
+        "Calling every four-sided shape with parallel sides a trapezium. A trapezium has exactly one pair of parallel sides."
+      ],
+      "summary": [
+        "A polygon is a closed shape with straight sides; an n-sided polygon has n(n − 3) ÷ 2 diagonals.",
+        "Triangle angles add up to 180°; quadrilateral angles add up to 360°.",
+        "An exterior angle of a triangle equals the sum of the two interior opposite angles.",
+        "Isosceles triangles have two equal base angles.",
+        "In a parallelogram, opposite angles are equal and adjacent angles add up to 180°."
+      ]
+    },
+    {
+      "lessonId": "j1-math-en-perimeter-area",
+      "addedOn": "2026-12-12",
+      "hook": "Fencing a school garden needs the perimeter, and painting a classroom wall needs the area. In this lesson you will find the perimeter and area of common shapes and solve real problems involving cost.",
+      "sections": [
+        {
+          "heading": "Perimeter",
+          "body": [
+            "The perimeter is the total length around the outside of a shape. Add up the lengths of all the sides.",
+            "For a rectangle, perimeter = 2 × (length + width). For a square of side s, perimeter = 4s.",
+            "For a composite shape, first work out any missing side lengths, then go all the way around. An L-shape cut from a 10 m by 6 m rectangle by removing a corner has the same perimeter as the full rectangle, 32 m, because the inner edges just move inwards."
+          ],
+          "note": "Perimeter is a length, so its unit is cm or m, not cm² or m²."
+        },
+        {
+          "heading": "Area formulas",
+          "body": [
+            "Area is the amount of flat surface a shape covers, measured in square units such as cm² or m².",
+            "Every formula below comes from the rectangle. A parallelogram can be cut and rearranged into a rectangle, a triangle is half of a parallelogram, and two copies of a trapezium make a parallelogram.",
+            "The height is always perpendicular (at 90°) to the base. It is not the sloping side."
+          ],
+          "table": {
+            "headers": [
+              "Shape",
+              "Area formula"
+            ],
+            "rows": [
+              [
+                "rectangle",
+                "length × width"
+              ],
+              [
+                "square",
+                "side × side"
+              ],
+              [
+                "parallelogram",
+                "base × perpendicular height"
+              ],
+              [
+                "triangle",
+                "½ × base × perpendicular height"
+              ],
+              [
+                "trapezium",
+                "½ × (sum of the parallel sides) × height"
+              ],
+              [
+                "kite or rhombus",
+                "½ × diagonal 1 × diagonal 2"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Composite shapes and real problems",
+          "body": [
+            "For a shape made of simpler shapes, split it up and add the areas. For a shape with a hole, such as a wall with a window, find the whole area and subtract the hole.",
+            "When cost depends on area, find the area first, then multiply by the price per square unit. Make sure every length uses the same unit before you multiply.",
+            "Remember that 1 m = 100 cm, but 1 m² = 100 cm × 100 cm = 10 000 cm²."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Perimeter of a rectangle",
+          "problem": "A rectangular futsal court is 15 m long and 8 m wide. Find its perimeter.",
+          "steps": [
+            "Perimeter = 2 × (length + width).",
+            "= 2 × (15 + 8) = 2 × 23 = 46 m."
+          ],
+          "answer": "46 m"
+        },
+        {
+          "title": "Parallelogram: use the perpendicular height",
+          "problem": "A parallelogram has a base of 12 cm, a slant side of 6 cm and a perpendicular height of 5 cm. Find its area.",
+          "steps": [
+            "Area = base × perpendicular height. The slant side is not used.",
+            "= 12 × 5 = 60 cm²."
+          ],
+          "answer": "60 cm²"
+        },
+        {
+          "title": "Trapezium",
+          "problem": "A trapezium has parallel sides of 8 cm and 14 cm, and a height of 5 cm. Find its area.",
+          "steps": [
+            "Area = ½ × (sum of parallel sides) × height.",
+            "= ½ × (8 + 14) × 5 = ½ × 22 × 5 = 55 cm²."
+          ],
+          "answer": "55 cm²"
+        },
+        {
+          "title": "Painting a wall with a door",
+          "problem": "A wall is 6 m long and 2.5 m high. It has a door 0.9 m wide and 2 m high. Paint costs RM7.50 per m². Find the cost of painting the wall, not including the door.",
+          "steps": [
+            "Area of wall = 6 × 2.5 = 15 m².",
+            "Area of door = 0.9 × 2 = 1.8 m².",
+            "Area to paint = 15 − 1.8 = 13.2 m².",
+            "Cost = 13.2 × RM7.50 = RM99."
+          ],
+          "answer": "RM99"
+        },
+        {
+          "title": "Area of a kite",
+          "problem": "A kite has diagonals of 8 cm and 6 cm. Find its area.",
+          "steps": [
+            "Area = ½ × diagonal 1 × diagonal 2.",
+            "= ½ × 8 × 6 = 24 cm²."
+          ],
+          "answer": "24 cm²"
+        }
+      ],
+      "terms": [
+        [
+          "perimeter",
+          "the total length of the boundary of a shape",
+          "周长"
+        ],
+        [
+          "area",
+          "the size of the surface a shape covers",
+          "面积"
+        ],
+        [
+          "perpendicular height",
+          "the height measured at right angles to the base",
+          "垂直高"
+        ],
+        [
+          "trapezium",
+          "a quadrilateral with exactly one pair of parallel sides",
+          "梯形"
+        ],
+        [
+          "composite shape",
+          "a shape made by joining or removing simpler shapes",
+          "组合图形"
+        ]
+      ],
+      "mistakes": [
+        "Using the slant side instead of the perpendicular height for a parallelogram or triangle.",
+        "Forgetting the ½ in the triangle and trapezium formulas.",
+        "Writing area in cm or perimeter in cm². Area uses square units; perimeter does not.",
+        "Adding the window or door area instead of subtracting it.",
+        "Mixing units, such as multiplying metres by centimetres. Convert first."
+      ],
+      "summary": [
+        "Perimeter is the distance around a shape; area is the surface it covers.",
+        "Parallelogram = base × height; triangle = ½ × base × height; trapezium = ½ × (a + b) × h.",
+        "Heights are always perpendicular to the base.",
+        "For composite shapes, add pieces or subtract holes.",
+        "Cost = area × price per square unit."
+      ]
+    },
+    {
+      "lessonId": "j1-math-en-pythagoras",
+      "addedOn": "2026-12-12",
+      "hook": "How long a ladder must be to reach a window, or how far you walk when you cut diagonally across a padang, can both be found with one famous rule. In this lesson you will use the Pythagoras theorem to find missing sides and to test whether a triangle is right-angled.",
+      "sections": [
+        {
+          "heading": "The parts of a right-angled triangle",
+          "body": [
+            "A right-angled triangle has one angle of exactly 90°, often marked with a small square.",
+            "The side opposite the right angle is the hypotenuse. It is always the longest side. The other two sides are the shorter sides (sometimes called the legs).",
+            "Before using the theorem, always find the hypotenuse first. Look across from the right-angle marker."
+          ]
+        },
+        {
+          "heading": "The Pythagoras theorem",
+          "body": [
+            "In a right-angled triangle with hypotenuse c and shorter sides a and b: c² = a² + b².",
+            "In words: the square of the hypotenuse equals the sum of the squares of the other two sides.",
+            "To find the hypotenuse, add the squares, then take the square root: c = √(a² + b²).",
+            "To find a shorter side, subtract the squares, then take the square root: a = √(c² − b²).",
+            "If the answer is not a perfect square, give it as a square root or round it as the question asks. For sides 5 cm and 7 cm, c = √74 ≈ 8.60 cm."
+          ],
+          "note": "Finding the longest side: add the squares. Finding a shorter side: subtract the squares."
+        },
+        {
+          "heading": "Testing whether a triangle is right-angled",
+          "body": [
+            "The converse of the theorem says: if the three sides of a triangle fit c² = a² + b², where c is the longest side, then the triangle is right-angled.",
+            "Square the longest side and compare it with the sum of the squares of the other two. If they are equal, the triangle is right-angled. If the square of the longest side is bigger, the triangle is obtuse-angled; if it is smaller, it is acute-angled.",
+            "Sets of three whole numbers that fit the rule are called Pythagorean triples. Multiplying a triple by the same number gives another triple."
+          ],
+          "table": {
+            "caption": "Pythagorean triples worth remembering",
+            "headers": [
+              "a",
+              "b",
+              "c",
+              "Check"
+            ],
+            "rows": [
+              [
+                "3",
+                "4",
+                "5",
+                "9 + 16 = 25"
+              ],
+              [
+                "6",
+                "8",
+                "10",
+                "36 + 64 = 100"
+              ],
+              [
+                "5",
+                "12",
+                "13",
+                "25 + 144 = 169"
+              ],
+              [
+                "8",
+                "15",
+                "17",
+                "64 + 225 = 289"
+              ],
+              [
+                "7",
+                "24",
+                "25",
+                "49 + 576 = 625"
+              ],
+              [
+                "9",
+                "12",
+                "15",
+                "81 + 144 = 225"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Using it in real life",
+          "body": [
+            "Look for right angles in everyday situations: a wall meets the ground at 90°, the corner of a rectangle is 90°, and north and east directions are at 90° to each other.",
+            "Draw a sketch, mark the right angle, label the hypotenuse, then decide whether to add or subtract the squares."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Finding the hypotenuse",
+          "problem": "A right-angled triangle has shorter sides of 9 cm and 12 cm. Find the hypotenuse.",
+          "steps": [
+            "c² = 9² + 12² = 81 + 144 = 225.",
+            "c = √225 = 15."
+          ],
+          "answer": "15 cm"
+        },
+        {
+          "title": "Finding a shorter side",
+          "problem": "The hypotenuse of a right-angled triangle is 26 cm and one side is 10 cm. Find the third side.",
+          "steps": [
+            "The unknown is a shorter side, so subtract: a² = 26² − 10².",
+            "a² = 676 − 100 = 576.",
+            "a = √576 = 24."
+          ],
+          "answer": "24 cm"
+        },
+        {
+          "title": "A ladder against a wall",
+          "problem": "A 2.5 m ladder leans against a wall. Its foot is 1.5 m from the wall. How high up the wall does it reach?",
+          "steps": [
+            "The ladder is the hypotenuse (opposite the right angle between wall and ground).",
+            "height² = 2.5² − 1.5² = 6.25 − 2.25 = 4.",
+            "height = √4 = 2."
+          ],
+          "answer": "2 m"
+        },
+        {
+          "title": "Is it right-angled?",
+          "problem": "Which triangle is right-angled: (a) 7 cm, 24 cm, 25 cm or (b) 6 cm, 7 cm, 9 cm?",
+          "steps": [
+            "(a) Longest side 25: 25² = 625. Other two: 7² + 24² = 49 + 576 = 625. Equal, so right-angled.",
+            "(b) Longest side 9: 9² = 81. Other two: 6² + 7² = 36 + 49 = 85. Not equal, so not right-angled (81 < 85, so it is acute-angled)."
+          ],
+          "answer": "Only (a) 7 cm, 24 cm, 25 cm is right-angled."
+        }
+      ],
+      "terms": [
+        [
+          "hypotenuse",
+          "the side opposite the right angle; the longest side of a right-angled triangle",
+          "斜边"
+        ],
+        [
+          "right-angled triangle",
+          "a triangle with one angle of 90°",
+          "直角三角形"
+        ],
+        [
+          "Pythagoras theorem",
+          "in a right-angled triangle, c² = a² + b², where c is the hypotenuse",
+          "勾股定理"
+        ],
+        [
+          "Pythagorean triple",
+          "three whole numbers a, b and c with a² + b² = c²",
+          "勾股数"
+        ],
+        [
+          "converse",
+          "the statement turned around: if c² = a² + b², the triangle is right-angled",
+          "逆定理"
+        ]
+      ],
+      "mistakes": [
+        "Adding the squares when finding a shorter side. If the hypotenuse is known, subtract.",
+        "Forgetting the square root at the end, giving c² instead of c.",
+        "Writing √(a² + b²) = a + b. For 3 and 4, √25 = 5, not 7.",
+        "Choosing a side that is not the longest as c when testing the converse.",
+        "Getting a shorter side longer than the hypotenuse. If that happens, you added instead of subtracting."
+      ],
+      "summary": [
+        "The hypotenuse is opposite the right angle and is the longest side.",
+        "c² = a² + b² in every right-angled triangle.",
+        "Add squares to find the hypotenuse; subtract squares to find a shorter side.",
+        "If c² = a² + b² for the longest side c, the triangle is right-angled.",
+        "Remember triples such as 3, 4, 5; 5, 12, 13; 8, 15, 17."
+      ]
+    },
+    {
+      "lessonId": "j1-math-en-sets",
+      "addedOn": "2026-12-12",
+      "hook": "Your class, the members of the chess club and the days of the week are all collections we can describe exactly. In this lesson you will write sets in different ways, use set symbols, find complements and count subsets.",
+      "sections": [
+        {
+          "heading": "What is a set?",
+          "body": [
+            "A set is a well-defined collection of objects, called elements. Well-defined means we can always tell whether something belongs or not. \"Months with 30 days\" is a set; \"nice months\" is not, because people would disagree.",
+            "Sets are named with capital letters. Elements are listed inside braces { }, separated by commas, and each element is written only once. The order does not matter.",
+            "A set can be described in three ways: in words, by listing (for example A = {2, 3, 5, 7}), or with set-builder notation such as {x : x is a prime number less than 10}, read \"the set of x such that x is a prime number less than 10\". A Venn diagram shows a set as a closed shape, usually a circle, drawn inside a rectangle that stands for the universal set."
+          ]
+        },
+        {
+          "heading": "Set symbols",
+          "body": [
+            "These symbols appear in almost every sets question."
+          ],
+          "table": {
+            "headers": [
+              "Symbol",
+              "Meaning",
+              "Example with A = {2, 3, 5, 7}"
+            ],
+            "rows": [
+              [
+                "∈",
+                "is an element of",
+                "3 ∈ A"
+              ],
+              [
+                "∉",
+                "is not an element of",
+                "4 ∉ A"
+              ],
+              [
+                "n(A)",
+                "the number of elements in A",
+                "n(A) = 4"
+              ],
+              [
+                "∅ or { }",
+                "the empty set, with no elements",
+                "{x : x is a month with 32 days} = ∅"
+              ],
+              [
+                "ξ",
+                "the universal set: everything being discussed",
+                "ξ = {1, 2, 3, ..., 10}"
+              ],
+              [
+                "A′",
+                "the complement of A: elements of ξ not in A",
+                "A′ = {1, 4, 6, 8, 9, 10}"
+              ],
+              [
+                "⊂",
+                "is a subset of",
+                "{2, 3} ⊂ A"
+              ]
+            ]
+          },
+          "note": "n(A) + n(A′) = n(ξ). Use this to count a complement quickly."
+        },
+        {
+          "heading": "Equal sets and the empty set",
+          "body": [
+            "Two sets are equal if they have exactly the same elements, even in a different order: {1, 2, 3} = {3, 1, 2}.",
+            "When counting the elements of a word such as MALAYSIA, list each different letter once: M, A, L, Y, S, I, so n = 6.",
+            "The empty set has no elements, so n(∅) = 0. Be careful: {0} is not empty, because it contains the number 0."
+          ]
+        },
+        {
+          "heading": "Subsets",
+          "body": [
+            "A ⊂ B means every element of A is also in B. In a Venn diagram, the circle for A is drawn completely inside the circle for B.",
+            "The empty set is a subset of every set, and every set is a subset of itself.",
+            "A set with n elements has 2ⁿ subsets. For {p, q}: ∅, {p}, {q} and {p, q}, which is 2² = 4 subsets. For {a, b, c} there are 2³ = 8 subsets."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Counting distinct letters",
+          "problem": "P = {letters in the words KUALA LUMPUR}. Find n(P).",
+          "steps": [
+            "List each different letter once: K, U, A, L, M, P, R.",
+            "Repeated letters (U, A, L) are counted only once."
+          ],
+          "answer": "n(P) = 7"
+        },
+        {
+          "title": "Number of elements in a complement",
+          "problem": "ξ = {x : x is an integer, 1 ≤ x ≤ 15} and R = {x : x is a multiple of 4}. Find n(R′).",
+          "steps": [
+            "ξ has 15 elements.",
+            "R = {4, 8, 12}, so n(R) = 3.",
+            "n(R′) = n(ξ) − n(R) = 15 − 3 = 12."
+          ],
+          "answer": "n(R′) = 12"
+        },
+        {
+          "title": "Listing a complement",
+          "problem": "ξ = {1, 2, 3, ..., 10} and A = {prime numbers}. List A and A′.",
+          "steps": [
+            "The primes in ξ are 2, 3, 5 and 7, so A = {2, 3, 5, 7}.",
+            "A′ is every element of ξ not in A."
+          ],
+          "answer": "A = {2, 3, 5, 7} and A′ = {1, 4, 6, 8, 9, 10}"
+        },
+        {
+          "title": "Counting subsets",
+          "problem": "How many subsets does {1, 2, 3, 4} have?",
+          "steps": [
+            "The set has n = 4 elements.",
+            "Number of subsets = 2⁴ = 2 × 2 × 2 × 2 = 16 (this includes ∅ and the set itself)."
+          ],
+          "answer": "16 subsets"
+        }
+      ],
+      "terms": [
+        [
+          "set",
+          "a well-defined collection of objects",
+          "集合"
+        ],
+        [
+          "element",
+          "an object that belongs to a set",
+          "元素"
+        ],
+        [
+          "universal set",
+          "the set containing all the elements being discussed",
+          "全集"
+        ],
+        [
+          "complement",
+          "the elements of the universal set that are not in the given set",
+          "补集"
+        ],
+        [
+          "subset",
+          "a set whose elements all belong to another set",
+          "子集"
+        ],
+        [
+          "empty set",
+          "a set with no elements",
+          "空集"
+        ]
+      ],
+      "mistakes": [
+        "Counting repeated letters twice. MALAYSIA has 6 different letters, not 8.",
+        "Finding the complement without checking the universal set. A′ only uses elements of ξ.",
+        "Thinking {0} is the empty set. It has one element, the number 0.",
+        "Forgetting ∅ and the set itself when counting subsets. Use 2ⁿ.",
+        "Mixing up ∈ (for an element) and ⊂ (for a set inside another set)."
+      ],
+      "summary": [
+        "A set is a well-defined collection; list elements once inside { }.",
+        "∈ means is an element of; n(A) counts the elements.",
+        "ξ is the universal set and A′ holds what is in ξ but not in A.",
+        "n(A′) = n(ξ) − n(A).",
+        "A set with n elements has 2ⁿ subsets."
+      ]
+    },
+    {
+      "lessonId": "j1-math-en-data",
+      "addedOn": "2026-12-12",
+      "hook": "Which canteen food is the class favourite? How do most pupils get to school? Data handling helps you answer questions like these. In this lesson you will classify data, organise it and read and draw pie charts and stem-and-leaf plots.",
+      "sections": [
+        {
+          "heading": "The data handling cycle",
+          "body": [
+            "Data handling starts with a clear question, such as \"How do pupils in Form 1 travel to school?\". Then you collect data (by survey, interview, observation or experiment), organise it, show it in a suitable chart and interpret what it tells you.",
+            "A frequency table organises data. Tally marks help you count as you go: each mark is one item, and every fifth mark is drawn across the other four. The frequency is the number of times each value or category occurs."
+          ]
+        },
+        {
+          "heading": "Types of data",
+          "body": [
+            "Categorical data are labels or names, such as favourite sport or colour of school bag. Numerical data are numbers that come from counting or measuring.",
+            "Numerical data can be discrete or continuous. Discrete data are counted and can only take certain values, such as the number of siblings (you cannot have 2.5 siblings). Continuous data are measured and can take any value in a range, such as height, mass or time."
+          ],
+          "table": {
+            "headers": [
+              "Type",
+              "How we get it",
+              "Examples"
+            ],
+            "rows": [
+              [
+                "categorical",
+                "labels or names",
+                "favourite food, mode of transport, house colour"
+              ],
+              [
+                "discrete numerical",
+                "counting",
+                "number of siblings, goals scored, books read"
+              ],
+              [
+                "continuous numerical",
+                "measuring",
+                "height, mass, time to run 100 m, temperature"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Choosing a chart",
+          "body": [
+            "Different charts suit different data and different questions. A chart should always have a title, labelled axes or a key, and an even scale.",
+            "Be careful of misleading charts. A vertical axis that does not start at zero, uneven scales or pictures of different sizes can make small differences look big."
+          ],
+          "bullets": [
+            "Bar chart or pictogram: comparing categories or discrete values.",
+            "Pie chart: showing how a whole is split into parts.",
+            "Line graph: showing a change over time, such as temperature each hour.",
+            "Dot plot: showing each value of a small set of numbers.",
+            "Stem-and-leaf plot: showing the shape of numerical data while keeping every value.",
+            "Histogram: showing continuous data grouped into class intervals."
+          ]
+        },
+        {
+          "heading": "Pie charts",
+          "body": [
+            "A pie chart is a circle divided into sectors. The whole circle (360°) stands for the total frequency.",
+            "Angle of a sector = (frequency ÷ total) × 360°.",
+            "To go back from an angle to a frequency: frequency = (angle ÷ 360°) × total.",
+            "Always check that the angles add up to 360°."
+          ],
+          "note": "Sector angle = frequency ÷ total × 360°. Frequency = angle ÷ 360° × total."
+        },
+        {
+          "heading": "Stem-and-leaf plots",
+          "body": [
+            "A stem-and-leaf plot splits each value into a stem (the leading digits) and a leaf (the last digit). For marks, the stem is usually the tens digit and the leaf is the ones digit.",
+            "Leaves are written in order from smallest to largest, and a key such as \"4 | 2 means 42\" shows how to read it.",
+            "Every original value can be read back, so you can count values above or below a mark. Read the wording carefully: \"more than 50\" does not include 50, but \"50 or more\" does."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "title": "Drawing a sector",
+          "problem": "In a survey of 36 pupils, 9 chose badminton as their favourite sport. Find the angle of the badminton sector in a pie chart.",
+          "steps": [
+            "Angle = (frequency ÷ total) × 360°.",
+            "= (9 ÷ 36) × 360° = ¼ × 360° = 90°."
+          ],
+          "answer": "90°"
+        },
+        {
+          "title": "Reading a pie chart",
+          "problem": "A pie chart shows the favourite drinks of 120 pupils. The sector for teh tarik has an angle of 75°. How many pupils chose teh tarik?",
+          "steps": [
+            "Frequency = (angle ÷ 360°) × total.",
+            "= (75 ÷ 360) × 120 = 9000 ÷ 360 = 25."
+          ],
+          "answer": "25 pupils"
+        },
+        {
+          "title": "Building and reading a stem-and-leaf plot",
+          "problem": "The marks of 9 pupils are 23, 31, 35, 27, 40, 38, 31, 45 and 29. Draw a stem-and-leaf plot and find how many pupils scored more than 30.",
+          "steps": [
+            "Order the data: 23, 27, 29, 31, 31, 35, 38, 40, 45.",
+            "Stem 2: leaves 3, 7, 9. Stem 3: leaves 1, 1, 5, 8. Stem 4: leaves 0, 5. Key: 2 | 3 means 23.",
+            "Values more than 30: 31, 31, 35, 38, 40, 45."
+          ],
+          "answer": "6 pupils scored more than 30."
+        },
+        {
+          "title": "Classifying data",
+          "problem": "Classify: (a) the number of pets each pupil has, (b) the mass of each pupil's school bag, (c) each pupil's favourite subject.",
+          "steps": [
+            "(a) Pets are counted, so the data are discrete numerical.",
+            "(b) Mass is measured, so the data are continuous numerical.",
+            "(c) Subjects are labels, so the data are categorical."
+          ],
+          "answer": "(a) discrete (b) continuous (c) categorical"
+        }
+      ],
+      "terms": [
+        [
+          "data",
+          "facts or information collected to answer a question",
+          "数据"
+        ],
+        [
+          "frequency",
+          "the number of times a value or category occurs",
+          "频数"
+        ],
+        [
+          "continuous data",
+          "data obtained by measuring, which can take any value in a range",
+          "连续数据"
+        ],
+        [
+          "discrete data",
+          "data obtained by counting, which take only certain values",
+          "离散数据"
+        ],
+        [
+          "pie chart",
+          "a circle divided into sectors whose angles show parts of the whole",
+          "圆形图"
+        ],
+        [
+          "stem-and-leaf plot",
+          "a display that splits each value into a stem (leading digits) and a leaf (last digit)",
+          "茎叶图"
+        ]
+      ],
+      "mistakes": [
+        "Calling counted data continuous. Counted data, such as numbers of people, are discrete; measured data are continuous.",
+        "Using 100 instead of 360 when working out a pie chart angle.",
+        "Dividing by the wrong total. Use the total frequency of the whole survey.",
+        "Including the boundary value when a question says \"more than\" or \"less than\".",
+        "Forgetting the key or leaving the leaves out of order in a stem-and-leaf plot."
+      ],
+      "summary": [
+        "Start with a question, then collect, organise, display and interpret data.",
+        "Categorical data are labels; numerical data are discrete (counted) or continuous (measured).",
+        "Pie chart angle = frequency ÷ total × 360°.",
+        "A stem-and-leaf plot keeps every value; always include a key.",
+        "Choose a chart that suits the data, and watch for misleading scales."
+      ]
+    }
+  ]
+}
