@@ -1,16 +1,20 @@
 # 知行伴学 · CHPH Tutor
 
-A private, multilingual tutor for a 12-year-old learner preparing for Chong Hwa Independent High School Kuala Lumpur (KL main campus), starting with the 2027 entrance assessment and continuing through Junior One.
+A private, multilingual tutor for a learner at Chong Hwa Independent High School Kuala Lumpur (KL main campus). Junior One (初一) is the main course; the Primary 6 entrance material stays as a bridge for revising primary-school basics.
 
 This is an installable Progressive Web App (PWA), not an App Store app. It runs in a laptop browser and is designed at iPhone 11 dimensions. The core curriculum, progress engine and grounded question answering work without a paid AI service.
 
 ## What is included
 
-- 27 entrance-preparation lessons across 华文, Bahasa Melayu, English, mathematics and science.
-- 96 Junior One lessons across 17 mapped subject areas.
+- Junior One home screen: a daily plan that mixes subjects and puts newly added lessons and questions first.
+- Junior One lessons across 17 subject areas, mapped to the school's course list, the UEC (Dong Zong) junior syllabus and KSSM Form 1 (see `docs/SYLLABUS_MAP.md`).
+- Multi-question mastery checks (five questions sampled per attempt, choices shuffled).
+- Unit tests per Junior One subject, a "new today" set, and four 30-second sprint games (24-point, 成语接龙, peribahasa, spelling bee).
+- The 283-question Primary 6 bank and four reading passages from the earlier version, as 小六衔接 revision.
+- 27 Primary 6 bridge lessons across 华文, Bahasa Melayu, English, mathematics and science, and a ten-question diagnostic.
+- Content that grows daily without code changes: JSON files in `src/content/`, checked by `npm run check:content` (see `docs/CONTENT_TOPUP.md`).
 - Chinese-first mathematics and science explanations with important English terms.
 - English-answering government-track Mathematics and Science variants.
-- A ten-question entrance ability diagnostic with a personal-best challenge.
 - Five-step interactive lessons: purpose, concept, exploration, knowledge check and summary.
 - Stories, clue puzzles, personal competition and music activities.
 - Per-lesson mastery, XP, stars, streaks and 1–30-day spaced review.

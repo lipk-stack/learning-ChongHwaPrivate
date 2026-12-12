@@ -151,13 +151,13 @@ export function StageSwitch() {
   };
   return (
     <div className="stage-switch" role="group" aria-label="学习阶段">
-      <button type="button" className={stage === 'entrance' ? 'active' : ''} onClick={() => set('entrance')}>
-        <ShieldCheck aria-hidden="true" />
-        入学评估
-      </button>
       <button type="button" className={stage === 'junior-one' ? 'active' : ''} onClick={() => set('junior-one')}>
         <GraduationCap aria-hidden="true" />
         初一课程
+      </button>
+      <button type="button" className={stage === 'entrance' ? 'active' : ''} onClick={() => set('entrance')}>
+        <ShieldCheck aria-hidden="true" />
+        小六衔接
       </button>
     </div>
   );

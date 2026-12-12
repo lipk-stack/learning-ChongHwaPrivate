@@ -37,6 +37,8 @@ export interface KnowledgeCheck {
   answerId: string;
   explanation: string;
   points: number;
+  difficulty?: 1 | 2 | 3;
+  addedOn?: string;
 }
 
 export interface Lesson {
@@ -55,6 +57,8 @@ export interface Lesson {
   checks: KnowledgeCheck[];
   sourceIds: string[];
   tags: string[];
+  syllabus?: string[];
+  addedOn?: string;
 }
 
 export interface Module {

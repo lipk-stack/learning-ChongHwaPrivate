@@ -1,49 +1,54 @@
 import { ArrowRight, BookOpenCheck, CalendarDays, Clock3, Music2, Puzzle, Sparkles, Trophy } from 'lucide-react';
 import { getCurriculumStats, getSubjectsByStage, lessonRefs } from '../data/curriculum';
+import { contentAddedOn, latestContentDate } from '../data/content';
 import { buildDailyPlan } from '../lib/mastery';
 import { useApp } from '../state/AppContext';
 import { StageSwitch } from '../components/AppShell';
 
-const EXAM_DATE = new Date('2026-10-03T07:45:00+08:00');
-
-function daysUntilExam(): number {
-  return Math.max(0, Math.ceil((EXAM_DATE.getTime() - Date.now()) / 86_400_000));
+function formatDay(day: string): string {
+  const [, month, date] = day.split('-');
+  return `${Number(month)} 月 ${Number(date)} 日`;
 }
 
 export function TodayView() {
   const { profile, progress, openLesson, setRoute, setStage } = useApp();
   const plan = buildDailyPlan(progress, 4);
   const stats = getCurriculumStats();
-  const completedEntrance = lessonRefs.filter(
-    (entry) => entry.subject.stage === 'entrance' && progress.completedLessonIds.includes(entry.lesson.id),
+  const completedJunior = lessonRefs.filter(
+    (entry) => entry.subject.stage === 'junior-one' && progress.completedLessonIds.includes(entry.lesson.id),
   ).length;
-  const entrancePercent = Math.round((completedEntrance / Math.max(1, stats.entranceLessons)) * 100);
+  const juniorPercent = Math.round((completedJunior / Math.max(1, stats.juniorOneLessons)) * 100);
+  const latest = latestContentDate();
+  const added = latest ? contentAddedOn(latest) : { lessons: [], questions: [] };
   const first = plan[0];
 
   return (
     <div className="page today-page">
       <section className="today-header">
         <div>
-          <p className="eyebrow">2027 隆中华 · 吉隆坡校本部</p>
+          <p className="eyebrow">隆中华初一 · 统考与政府考双轨</p>
           <h1>{profile.name}，今天把一件事真正弄懂。</h1>
           <p>先完成最重要的一课，再做短复习。总计约 {plan.reduce((sum, item) => sum + item.lesson.minutes, 0)} 分钟。</p>
         </div>
         <StageSwitch />
       </section>
 
-      <section className="exam-strip" aria-label="入学评估倒数">
+      <section className="exam-strip" aria-label="初一课程进度">
         <div className="exam-date-block">
           <CalendarDays aria-hidden="true" />
-          <div><strong>10 月 3 日</strong><span>新生入学评估</span></div>
+          <div>
+            <strong>{latest ? formatDay(latest) : '每日更新'}</strong>
+            <span>{latest ? `新增 ${added.lessons.length} 课 · ${added.questions.length} 题` : '新题会每天加入'}</span>
+          </div>
         </div>
-        <div className="countdown-number"><strong>{daysUntilExam()}</strong><span>天</span></div>
+        <div className="countdown-number"><strong>{stats.juniorOneLessons}</strong><span>课</span></div>
         <div className="exam-progress">
-          <div className="progress-label"><span>入学准备覆盖</span><strong>{entrancePercent}%</strong></div>
-          <div className="progress-track"><span style={{ width: `${entrancePercent}%` }} /></div>
-          <small>五科核心能力 · 校方尚未公布 2027 详细考试范围</small>
+          <div className="progress-label"><span>初一课程完成</span><strong>{juniorPercent}%</strong></div>
+          <div className="progress-track"><span style={{ width: `${juniorPercent}%` }} /></div>
+          <small>{stats.juniorOneSubjects} 科 · 按校方课程简介、统考考纲与 KSSM 中一课纲整理</small>
         </div>
         <button className="button secondary" type="button" onClick={() => setRoute('practice')}>
-          {progress.diagnosticCompleted ? '再做一次模拟' : '开始能力诊断'}
+          单元测验与游戏
           <ArrowRight />
         </button>
       </section>
@@ -110,9 +115,9 @@ export function TodayView() {
             <span><small>今日音乐休息</small><strong>用节拍拼出 4/4 小节</strong><em>3 分钟声音谜题</em></span>
             <ArrowRight />
           </button>
-          <button className="junior-preview" type="button" onClick={() => { setStage('junior-one'); setRoute('courses'); }}>
+          <button className="junior-preview" type="button" onClick={() => { setStage('entrance'); setRoute('courses'); }}>
             <Sparkles />
-            <span><strong>提前看初一</strong><small>{stats.juniorOneSubjects} 科 · {stats.juniorOneLessons} 节课程地图</small></span>
+            <span><strong>小六衔接复习</strong><small>{stats.entranceSubjects} 科 · {stats.entranceLessons} 节基础课，打稳小学底子</small></span>
             <ArrowRight />
           </button>
           <div className="source-note">

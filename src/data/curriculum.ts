@@ -4,15 +4,17 @@ import { juniorCoreSubjects } from './juniorCore';
 import { juniorCreativeSubjects } from './juniorCreative';
 import { juniorHumanitiesSubjects } from './juniorHumanities';
 import { sources } from './sources';
+import { applyContent } from './content';
 
 export { sources };
 
-export const subjects: Subject[] = [
-  ...entranceSubjects,
+// Junior One comes first: it is the app's main course. The entrance subjects stay as the Primary 6 bridge.
+export const subjects: Subject[] = applyContent([
   ...juniorCoreSubjects,
   ...juniorHumanitiesSubjects,
   ...juniorCreativeSubjects,
-];
+  ...entranceSubjects,
+]);
 
 export const lessonRefs: LessonRef[] = subjects.flatMap((subject) =>
   subject.modules.flatMap((module) =>
