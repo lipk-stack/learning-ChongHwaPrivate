@@ -1,0 +1,97 @@
+{
+  "id": "peribahasa",
+  "title": "Lengkapkan Peribahasa",
+  "icon": "🗣️",
+  "subjectId": "j1-bm",
+  "howto": "Satu peribahasa dipaparkan dengan satu perkataan yang hilang, bersama maksudnya. Pilih perkataan yang betul untuk melengkapkan peribahasa itu.",
+  "rounds": [
+    {
+      "prompt": "Bagai ___ dibelah dua",
+      "answer": "pinang",
+      "wrongs": [
+        "kelapa",
+        "durian",
+        "tebu"
+      ],
+      "hint": "Maksud: dua orang yang amat serupa atau sepadan",
+      "addedOn": "2026-12-12"
+    },
+    {
+      "prompt": "Seperti ___ di bawah tempurung",
+      "answer": "katak",
+      "wrongs": [
+        "ikan",
+        "ular",
+        "semut"
+      ],
+      "hint": "Maksud: orang yang berfikiran sempit atau kurang pengetahuan",
+      "addedOn": "2026-12-12"
+    },
+    {
+      "prompt": "Sediakan ___ sebelum hujan",
+      "answer": "payung",
+      "wrongs": [
+        "baju",
+        "makanan",
+        "bekalan"
+      ],
+      "hint": "Maksud: bersiap sedia sebelum sesuatu berlaku",
+      "addedOn": "2026-12-12"
+    },
+    {
+      "prompt": "Melentur ___ biarlah dari rebungnya",
+      "answer": "buluh",
+      "wrongs": [
+        "kayu",
+        "rotan",
+        "pokok"
+      ],
+      "hint": "Maksud: mendidik anak biarlah sejak kecil",
+      "addedOn": "2026-12-12"
+    },
+    {
+      "prompt": "Ada ___ ada semut",
+      "answer": "gula",
+      "wrongs": [
+        "madu",
+        "bunga",
+        "air"
+      ],
+      "hint": "Maksud: di mana ada kesenangan, di situ ramai orang datang",
+      "addedOn": "2026-12-12"
+    },
+    {
+      "prompt": "Bagai aur dengan ___",
+      "answer": "tebing",
+      "wrongs": [
+        "sungai",
+        "angin",
+        "ombak"
+      ],
+      "hint": "Maksud: saling membantu dan bekerjasama",
+      "addedOn": "2026-12-12"
+    },
+    {
+      "prompt": "Berat sama dipikul, ___ sama dijinjing",
+      "answer": "ringan",
+      "wrongs": [
+        "susah",
+        "payah",
+        "lambat"
+      ],
+      "hint": "Maksud: bekerjasama dalam susah dan senang",
+      "addedOn": "2026-12-12"
+    },
+    {
+      "prompt": "Bagai ___ dengan kuku",
+      "answer": "isi",
+      "wrongs": [
+        "tulang",
+        "kulit",
+        "rambut"
+      ],
+      "hint": "Maksud: hubungan yang sangat rapat dan tidak dapat dipisahkan",
+      "addedOn": "2026-12-12"
+    }
+  ]
+}

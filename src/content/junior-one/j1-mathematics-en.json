@@ -1,0 +1,1067 @@
+{
+  "subjectId": "j1-mathematics-en",
+  "modules": [
+    {
+      "id": "j1-math-en-numbers",
+      "title": "Numbers and Operations",
+      "description": "Factors, multiples, primes, squares, square roots, cubes and cube roots.",
+      "syllabus": [
+        "kssm-f1-math-2",
+        "kssm-f1-math-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-relationships",
+      "title": "Relationship and Algebra",
+      "description": "Ratios, rates and proportions, linear equations and linear inequalities.",
+      "syllabus": [
+        "kssm-f1-math-4",
+        "kssm-f1-math-6",
+        "kssm-f1-math-7"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-measurement",
+      "title": "Measurement and Geometry",
+      "description": "Basic polygons, perimeter and area, and the Pythagoras theorem.",
+      "syllabus": [
+        "kssm-f1-math-9",
+        "kssm-f1-math-10",
+        "kssm-f1-math-13"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-sets-data",
+      "title": "Sets and Data",
+      "description": "Describing sets with Venn diagrams, and collecting, organising and displaying data.",
+      "syllabus": [
+        "kssm-f1-math-11",
+        "kssm-f1-math-12"
+      ],
+      "addedOn": "2026-12-12"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "j1-math-en-factors",
+      "moduleId": "j1-math-en-numbers",
+      "title": "Factors, multiples, HCF and LCM",
+      "summary": "A factor divides a number exactly, and a multiple is the number times a whole number. Prime factorisation, the HCF and the LCM help solve sharing and timing problems.",
+      "points": [
+        "A prime number has exactly two factors, 1 and itself, so 1 is not a prime number.",
+        "Write a number as a product of prime factors with a factor tree or repeated division.",
+        "The HCF is the largest factor shared by all the numbers; use it to split things into equal groups.",
+        "The LCM is the smallest multiple shared by all the numbers; use it to find when events happen together again."
+      ],
+      "terms": [
+        [
+          "highest common factor (HCF)",
+          "the largest number that divides each given number exactly"
+        ],
+        [
+          "lowest common multiple (LCM)",
+          "the smallest number that is a multiple of each given number"
+        ],
+        [
+          "prime factorisation",
+          "writing a number as a product of prime numbers"
+        ]
+      ],
+      "example": "24 = 2³ × 3 and 36 = 2² × 3². HCF = 2² × 3 = 12 and LCM = 2³ × 3² = 72.",
+      "activity": "puzzle",
+      "minutes": 15,
+      "syllabus": [
+        "kssm-f1-math-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-squares",
+      "moduleId": "j1-math-en-numbers",
+      "title": "Squares, square roots, cubes and cube roots",
+      "summary": "Squaring multiplies a number by itself and cubing uses it three times. Square roots and cube roots undo these operations.",
+      "points": [
+        "A perfect square is the square of a whole number, such as 1, 4, 9, 16 and 25.",
+        "The square of a negative number is positive: (−6)² = 36, but −6² means −(6²) = −36.",
+        "The symbol √ means the positive square root, so √49 = 7.",
+        "A cube root keeps the sign: ∛(−27) = −3 because (−3)³ = −27."
+      ],
+      "terms": [
+        [
+          "perfect square",
+          "a number that is the square of a whole number"
+        ],
+        [
+          "cube root",
+          "the number that, used three times in a multiplication, gives the original number"
+        ]
+      ],
+      "example": "√(9/16) = 3/4 and ∛125 = 5, so √(9/16) × ∛125 = 15/4 = 3¾.",
+      "activity": "puzzle",
+      "minutes": 15,
+      "syllabus": [
+        "kssm-f1-math-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-ratio",
+      "moduleId": "j1-math-en-relationships",
+      "title": "Ratios, rates and proportions",
+      "summary": "A ratio compares quantities of the same kind, a rate compares quantities of different kinds, and a proportion says two ratios are equal.",
+      "points": [
+        "Simplify a ratio by dividing both parts by their HCF; change both quantities to the same unit first.",
+        "A rate has a unit, such as km/h or RM per kg.",
+        "Use the unitary method: find the value of one part or one unit, then scale up.",
+        "Order matters: 2 : 3 is not the same as 3 : 2."
+      ],
+      "terms": [
+        [
+          "ratio",
+          "a comparison of two or more quantities of the same kind"
+        ],
+        [
+          "rate",
+          "a comparison of two quantities measured in different units"
+        ],
+        [
+          "proportion",
+          "a statement that two ratios are equal"
+        ]
+      ],
+      "example": "Rate: 180 km in 3 h is 180 ÷ 3 = 60 km/h. Proportion: if 2 : 5 = 6 : x, then x = 15.",
+      "activity": "puzzle",
+      "minutes": 15,
+      "syllabus": [
+        "kssm-f1-math-4"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-linear-equations",
+      "moduleId": "j1-math-en-relationships",
+      "title": "Solving linear equations",
+      "summary": "A linear equation in one variable has the unknown to the power 1. Solve it by doing the same operation to both sides until the variable stands alone, then check.",
+      "points": [
+        "An equation is like a balance: whatever you do to one side, do to the other.",
+        "Expand brackets and collect like terms before isolating the variable.",
+        "When a negative number multiplies a bracket, change the sign of every term inside.",
+        "Substitute the answer into the original equation to check it."
+      ],
+      "terms": [
+        [
+          "linear equation",
+          "an equation in which the highest power of the variable is 1"
+        ],
+        [
+          "solution",
+          "the value of the variable that makes the equation true"
+        ]
+      ],
+      "example": "3(x − 2) = 2x + 5 gives 3x − 6 = 2x + 5, so x = 11. Check: 3(9) = 27 and 2(11) + 5 = 27.",
+      "activity": "puzzle",
+      "minutes": 15,
+      "syllabus": [
+        "kssm-f1-math-6"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-inequalities",
+      "moduleId": "j1-math-en-relationships",
+      "title": "Linear inequalities",
+      "summary": "An inequality compares two quantities using <, >, ≤ or ≥. A linear inequality usually has many solutions, which can be shown on a number line.",
+      "points": [
+        "On a number line, x > 3 uses an open circle at 3 and x ≥ 3 uses a filled circle.",
+        "Adding or subtracting the same number on both sides keeps the inequality sign.",
+        "Multiplying or dividing both sides by a negative number reverses the inequality sign.",
+        "In word problems, \"at least\" means ≥ and \"at most\" means ≤."
+      ],
+      "terms": [
+        [
+          "inequality",
+          "a statement that one quantity is greater than or less than another"
+        ],
+        [
+          "solution set",
+          "all the values that make an inequality true"
+        ]
+      ],
+      "example": "−2x + 5 < 11 gives −2x < 6, so x > −3 (the sign flips when dividing by −2).",
+      "activity": "puzzle",
+      "minutes": 15,
+      "syllabus": [
+        "kssm-f1-math-7"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-polygons",
+      "moduleId": "j1-math-en-measurement",
+      "title": "Triangles, quadrilaterals and other polygons",
+      "summary": "A polygon is a closed shape with straight sides. Triangles and quadrilaterals are classified by their sides and angles, and their interior angles have fixed totals.",
+      "points": [
+        "The interior angles of a triangle add up to 180°, and those of a quadrilateral add up to 360°.",
+        "An exterior angle of a triangle equals the sum of the two interior opposite angles.",
+        "An isosceles triangle has two equal sides and two equal base angles.",
+        "A parallelogram has opposite sides parallel and equal, and opposite angles equal."
+      ],
+      "terms": [
+        [
+          "polygon",
+          "a closed plane shape bounded by straight lines"
+        ],
+        [
+          "diagonal",
+          "a line joining two vertices that are not next to each other"
+        ],
+        [
+          "exterior angle",
+          "the angle between one side and the extension of the next side"
+        ]
+      ],
+      "example": "In isosceles triangle ABC with AB = AC and angle A = 40°, each base angle is (180° − 40°) ÷ 2 = 70°.",
+      "activity": "sort",
+      "minutes": 15,
+      "syllabus": [
+        "kssm-f1-math-9"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-perimeter-area",
+      "moduleId": "j1-math-en-measurement",
+      "title": "Perimeter and area",
+      "summary": "Perimeter is the total length around a shape, and area is the amount of surface it covers. The area formulas for triangles, parallelograms and trapeziums all come from the rectangle.",
+      "points": [
+        "Area of a triangle = ½ × base × height, where the height is perpendicular to the base.",
+        "Area of a parallelogram = base × perpendicular height, not base × slant side.",
+        "Area of a trapezium = ½ × (sum of the parallel sides) × height.",
+        "Perimeter is measured in units such as cm; area is measured in square units such as cm²."
+      ],
+      "terms": [
+        [
+          "perimeter",
+          "the total length of the boundary of a shape"
+        ],
+        [
+          "area",
+          "the size of the surface a shape covers"
+        ],
+        [
+          "trapezium",
+          "a quadrilateral with exactly one pair of parallel sides"
+        ]
+      ],
+      "example": "A trapezium with parallel sides 6 cm and 10 cm and height 4 cm has area ½ × (6 + 10) × 4 = 32 cm².",
+      "activity": "puzzle",
+      "minutes": 15,
+      "syllabus": [
+        "kssm-f1-math-10"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-sets",
+      "moduleId": "j1-math-en-sets-data",
+      "title": "Introduction to sets",
+      "summary": "A set is a well-defined collection of objects. A set can be described in words, listed inside braces { } or shown in a Venn diagram.",
+      "points": [
+        "Use ∈ for \"is an element of\" and ∉ for \"is not an element of\".",
+        "n(A) is the number of elements in set A; the empty set ∅ has no elements.",
+        "The universal set ξ contains every element being discussed, and the complement A′ holds the elements of ξ that are not in A.",
+        "A ⊂ B means every element of A is also an element of B."
+      ],
+      "terms": [
+        [
+          "universal set",
+          "the set containing all the elements being discussed"
+        ],
+        [
+          "complement",
+          "the elements of the universal set that are not in the given set"
+        ],
+        [
+          "subset",
+          "a set whose elements all belong to another set"
+        ]
+      ],
+      "example": "ξ = {1, 2, 3, ..., 10} and A = {prime numbers} = {2, 3, 5, 7}, so n(A) = 4 and A′ = {1, 4, 6, 8, 9, 10}.",
+      "activity": "sort",
+      "minutes": 15,
+      "syllabus": [
+        "kssm-f1-math-11"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-data",
+      "moduleId": "j1-math-en-sets-data",
+      "title": "Data handling",
+      "summary": "Data handling means asking a question, collecting data, organising it in a frequency table and choosing a suitable chart to show it.",
+      "points": [
+        "Categorical data are labels, such as favourite sport; numerical data are counts or measurements.",
+        "Discrete data are counted, such as number of siblings; continuous data are measured, such as height.",
+        "In a pie chart, the angle of a sector = (frequency ÷ total) × 360°.",
+        "A stem-and-leaf plot keeps every data value while showing the shape of the data."
+      ],
+      "terms": [
+        [
+          "frequency",
+          "the number of times a value or category occurs"
+        ],
+        [
+          "pie chart",
+          "a circle divided into sectors whose angles show parts of the whole"
+        ],
+        [
+          "stem-and-leaf plot",
+          "a display that splits each value into a stem (leading digits) and a leaf (last digit)"
+        ]
+      ],
+      "example": "In a survey of 40 pupils, 14 chose nasi lemak, so its sector angle is 14/40 × 360° = 126°.",
+      "activity": "sort",
+      "minutes": 15,
+      "syllabus": [
+        "kssm-f1-math-12"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-pythagoras",
+      "moduleId": "j1-math-en-measurement",
+      "title": "The Pythagoras theorem",
+      "summary": "In a right-angled triangle, the square of the hypotenuse equals the sum of the squares of the other two sides: c² = a² + b².",
+      "points": [
+        "The hypotenuse is the longest side and lies opposite the right angle.",
+        "To find the hypotenuse, add the squares; to find a shorter side, subtract the squares.",
+        "If a² + b² = c² for the three sides of a triangle, the triangle is right-angled (the converse).",
+        "Common Pythagorean triples are 3, 4, 5; 5, 12, 13; and 8, 15, 17."
+      ],
+      "terms": [
+        [
+          "hypotenuse",
+          "the side opposite the right angle in a right-angled triangle"
+        ],
+        [
+          "Pythagorean triple",
+          "three whole numbers a, b and c with a² + b² = c²"
+        ]
+      ],
+      "example": "A 13 m ladder leans on a wall with its foot 5 m from the wall. It reaches √(13² − 5²) = √144 = 12 m up the wall.",
+      "activity": "puzzle",
+      "minutes": 15,
+      "syllabus": [
+        "kssm-f1-math-13"
+      ],
+      "addedOn": "2026-12-12"
+    }
+  ],
+  "questions": [
+    {
+      "id": "j1-math-en-integers-q1",
+      "lessonId": "j1-math-en-integers",
+      "prompt": "Which list is in ascending order (smallest to largest)?",
+      "choices": [
+        "−7, −3, 0, 2",
+        "−3, −7, 0, 2",
+        "2, 0, −3, −7",
+        "0, −3, −7, 2"
+      ],
+      "answer": 0,
+      "explanation": "On a number line −7 lies farthest left, then −3, 0 and 2. The trap is ordering −3 and −7 by their digits: −7 is smaller because it is farther below zero.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-math-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-integers-q2",
+      "lessonId": "j1-math-en-integers",
+      "prompt": "A freezer is set at −18 °C and the kitchen is at 27 °C. What is the difference between the two temperatures?",
+      "choices": [
+        "45 °C",
+        "9 °C",
+        "−9 °C",
+        "−45 °C"
+      ],
+      "answer": 0,
+      "explanation": "Difference = 27 − (−18) = 27 + 18 = 45 °C. Getting 9 °C comes from ignoring the negative sign (27 − 18). A difference in temperature is a distance, so it is positive.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-math-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-integers-q3",
+      "lessonId": "j1-math-en-integers",
+      "prompt": "Evaluate −12 ÷ (−3) × (−2) + (−5).",
+      "choices": [
+        "−13",
+        "−7",
+        "3",
+        "−3"
+      ],
+      "answer": 0,
+      "explanation": "Divide and multiply from left to right: −12 ÷ (−3) = 4, then 4 × (−2) = −8, then −8 + (−5) = −13. Getting −7 comes from multiplying (−3) × (−2) first; getting 3 comes from losing the sign of −8.",
+      "difficulty": 3,
+      "syllabus": [
+        "kssm-f1-math-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-algebra-q1",
+      "lessonId": "j1-math-en-algebra",
+      "prompt": "Which expression means \"seven less than m\"?",
+      "choices": [
+        "m − 7",
+        "7 − m",
+        "7m",
+        "m + 7"
+      ],
+      "answer": 0,
+      "explanation": "\"Seven less than m\" starts with m and takes 7 away: m − 7. The trap is writing the numbers in the order they are read, 7 − m, which means \"m less than seven\".",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-math-5"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-algebra-q2",
+      "lessonId": "j1-math-en-algebra",
+      "prompt": "Simplify 4x + 3y − x + 5y.",
+      "choices": [
+        "3x + 8y",
+        "5x + 8y",
+        "4x + 8y",
+        "11xy"
+      ],
+      "answer": 0,
+      "explanation": "Collect like terms: 4x − x = 3x and 3y + 5y = 8y, giving 3x + 8y. 5x + 8y adds the x instead of subtracting it, and 11xy wrongly joins unlike terms.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-math-5"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-algebra-q3",
+      "lessonId": "j1-math-en-algebra",
+      "prompt": "Find the value of 3a² − 2ab when a = −2 and b = 5.",
+      "choices": [
+        "32",
+        "56",
+        "8",
+        "−8"
+      ],
+      "answer": 0,
+      "explanation": "3a² = 3 × (−2)² = 3 × 4 = 12, and −2ab = −2 × (−2) × 5 = +20, so the value is 12 + 20 = 32. Getting −8 comes from losing the double negative in −2ab; getting 56 comes from squaring 3a instead of a.",
+      "difficulty": 3,
+      "syllabus": [
+        "kssm-f1-math-5"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-geometry-q1",
+      "lessonId": "j1-math-en-geometry",
+      "prompt": "Two angles are complementary. One of them is 37°. What is the other angle?",
+      "choices": [
+        "53°",
+        "143°",
+        "63°",
+        "37°"
+      ],
+      "answer": 0,
+      "explanation": "Complementary angles add up to 90°, so the other angle is 90° − 37° = 53°. 143° is the supplementary angle, which uses 180° instead of 90°.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-math-8"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-geometry-q2",
+      "lessonId": "j1-math-en-geometry",
+      "prompt": "Three angles lie on a straight line: x, 2x and 45°. Find x.",
+      "choices": [
+        "45°",
+        "105°",
+        "67.5°",
+        "135°"
+      ],
+      "answer": 0,
+      "explanation": "Angles on a straight line add up to 180°: x + 2x + 45° = 180°, so 3x = 135° and x = 45°. Getting 105° comes from using 360°, which is the sum of angles around a point.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-math-8"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-geometry-q3",
+      "lessonId": "j1-math-en-geometry",
+      "prompt": "Lines PQ and RS are parallel and a transversal crosses both. One interior angle on PQ is 64°. What is the interior angle on the same side of the transversal at RS?",
+      "choices": [
+        "116°",
+        "64°",
+        "26°",
+        "296°"
+      ],
+      "answer": 0,
+      "explanation": "Interior angles on the same side of a transversal between parallel lines (co-interior angles) add up to 180°, so the angle is 180° − 64° = 116°. 64° would be the alternate angle, which is on the opposite side.",
+      "difficulty": 3,
+      "syllabus": [
+        "kssm-f1-math-8"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-factors-q1",
+      "lessonId": "j1-math-en-factors",
+      "prompt": "Which of these is a prime number?",
+      "choices": [
+        "59",
+        "51",
+        "57",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "59 has only the factors 1 and 59. 51 = 3 × 17 and 57 = 3 × 19 look prime but their digit sums are divisible by 3. 1 has only one factor, so it is not prime.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-math-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-factors-q2",
+      "lessonId": "j1-math-en-factors",
+      "prompt": "Find the HCF of 48 and 72.",
+      "choices": [
+        "24",
+        "12",
+        "6",
+        "144"
+      ],
+      "answer": 0,
+      "explanation": "48 = 2⁴ × 3 and 72 = 2³ × 3², so the HCF = 2³ × 3 = 24. 12 and 6 are common factors but not the highest; 144 is the LCM, not the HCF.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-math-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-factors-q3",
+      "lessonId": "j1-math-en-factors",
+      "prompt": "At a bus hub, buses to KLCC leave every 12 minutes and buses to Mid Valley leave every 18 minutes. Both leave together at 7:00 a.m. When do they next leave together?",
+      "choices": [
+        "7:36 a.m.",
+        "7:06 a.m.",
+        "7:30 a.m.",
+        "10:36 a.m."
+      ],
+      "answer": 0,
+      "explanation": "They meet again after the LCM of 12 and 18, which is 36 minutes, so at 7:36 a.m. 7:06 a.m. uses the HCF (6), 7:30 a.m. adds 12 + 18, and 10:36 a.m. multiplies 12 × 18 = 216 minutes.",
+      "difficulty": 3,
+      "syllabus": [
+        "kssm-f1-math-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-squares-q1",
+      "lessonId": "j1-math-en-squares",
+      "prompt": "What is (−4)³?",
+      "choices": [
+        "−64",
+        "64",
+        "−12",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "(−4)³ = (−4) × (−4) × (−4) = 16 × (−4) = −64. A cube of a negative number stays negative. −12 comes from multiplying −4 by 3 instead of cubing.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-math-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-squares-q2",
+      "lessonId": "j1-math-en-squares",
+      "prompt": "A square floor tile has an area of 0.49 m². What is the length of each side?",
+      "choices": [
+        "0.7 m",
+        "0.07 m",
+        "0.245 m",
+        "7 m"
+      ],
+      "answer": 0,
+      "explanation": "Side = √0.49 = 0.7 m, because 0.7 × 0.7 = 0.49. 0.07 m is a decimal-place slip (0.07 × 0.07 = 0.0049), and 0.245 m halves the area instead of taking the square root.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-math-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-squares-q3",
+      "lessonId": "j1-math-en-squares",
+      "prompt": "Calculate √64 − ∛(−8) × 3².",
+      "choices": [
+        "26",
+        "90",
+        "−10",
+        "20"
+      ],
+      "answer": 0,
+      "explanation": "√64 = 8, ∛(−8) = −2 and 3² = 9. Multiply before subtracting: 8 − (−2 × 9) = 8 − (−18) = 26. 90 comes from working left to right, (8 + 2) × 9; −10 comes from losing the negative sign of the cube root.",
+      "difficulty": 3,
+      "syllabus": [
+        "kssm-f1-math-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-ratio-q1",
+      "lessonId": "j1-math-en-ratio",
+      "prompt": "Write 18 : 24 in its lowest terms.",
+      "choices": [
+        "3 : 4",
+        "6 : 8",
+        "9 : 12",
+        "4 : 3"
+      ],
+      "answer": 0,
+      "explanation": "The HCF of 18 and 24 is 6, so 18 : 24 = 3 : 4. 6 : 8 and 9 : 12 are equal ratios but can still be simplified; 4 : 3 reverses the order.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-math-4"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-ratio-q2",
+      "lessonId": "j1-math-en-ratio",
+      "prompt": "A car uses 6 litres of petrol to travel 84 km. At the same rate, how far can it travel on 15 litres?",
+      "choices": [
+        "210 km",
+        "93 km",
+        "33.6 km",
+        "1 260 km"
+      ],
+      "answer": 0,
+      "explanation": "Rate = 84 ÷ 6 = 14 km per litre, so 15 litres take it 14 × 15 = 210 km. 93 km adds the 9 extra litres as if they were kilometres, and 1 260 km multiplies by 15 without first dividing by 6.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-math-4"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-ratio-q3",
+      "lessonId": "j1-math-en-ratio",
+      "prompt": "Mei Ling, Ravi and Faiz share RM360 in the ratio 2 : 3 : 4. How much more does Faiz receive than Mei Ling?",
+      "choices": [
+        "RM80",
+        "RM40",
+        "RM120",
+        "RM160"
+      ],
+      "answer": 0,
+      "explanation": "There are 2 + 3 + 4 = 9 parts, so one part = RM360 ÷ 9 = RM40. Faiz gets 4 × 40 = RM160 and Mei Ling gets 2 × 40 = RM80, so the difference is RM80. RM160 is Faiz's whole share, not the difference.",
+      "difficulty": 3,
+      "syllabus": [
+        "kssm-f1-math-4"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-linear-equations-q1",
+      "lessonId": "j1-math-en-linear-equations",
+      "prompt": "Solve 5x − 7 = 18.",
+      "choices": [
+        "x = 5",
+        "x = 25",
+        "x = 2.2",
+        "x = 3.6"
+      ],
+      "answer": 0,
+      "explanation": "Add 7 to both sides: 5x = 25. Divide both sides by 5: x = 5. Check: 5(5) − 7 = 18. x = 25 forgets the last step of dividing by 5, and x = 2.2 subtracts 7 instead of adding it.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-math-6"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-linear-equations-q2",
+      "lessonId": "j1-math-en-linear-equations",
+      "prompt": "Solve 4(y + 3) − 2y = 20.",
+      "choices": [
+        "y = 4",
+        "y = 8.5",
+        "y = 16",
+        "y = 4/3"
+      ],
+      "answer": 0,
+      "explanation": "Expand: 4y + 12 − 2y = 20, so 2y + 12 = 20, 2y = 8 and y = 4. y = 8.5 comes from forgetting to multiply the 3 by 4 (4y + 3 − 2y = 20).",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-math-6"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-linear-equations-q3",
+      "lessonId": "j1-math-en-linear-equations",
+      "prompt": "A taxi in Penang charges a fixed RM4 plus RM1.50 per km. Aina paid RM25 for one ride. How far did she travel?",
+      "choices": [
+        "14 km",
+        "16.7 km",
+        "19.3 km",
+        "31.5 km"
+      ],
+      "answer": 0,
+      "explanation": "Let the distance be d km: 4 + 1.5d = 25, so 1.5d = 21 and d = 14. Check: 4 + 1.5 × 14 = 25. 16.7 km ignores the fixed RM4 (25 ÷ 1.5), and 31.5 km multiplies 21 by 1.5 instead of dividing.",
+      "difficulty": 3,
+      "syllabus": [
+        "kssm-f1-math-6"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-inequalities-q1",
+      "lessonId": "j1-math-en-inequalities",
+      "prompt": "A school bus can carry at most 44 passengers. If p is the number of passengers, which inequality is correct?",
+      "choices": [
+        "p ≤ 44",
+        "p < 44",
+        "p ≥ 44",
+        "p > 44"
+      ],
+      "answer": 0,
+      "explanation": "\"At most 44\" means 44 is allowed but nothing more, so p ≤ 44. p < 44 would wrongly leave out exactly 44 passengers.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-math-7"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-inequalities-q2",
+      "lessonId": "j1-math-en-inequalities",
+      "prompt": "Solve 3 − 4x ≥ 15.",
+      "choices": [
+        "x ≤ −3",
+        "x ≥ −3",
+        "x ≤ −4.5",
+        "x ≥ 3"
+      ],
+      "answer": 0,
+      "explanation": "Subtract 3: −4x ≥ 12. Divide by −4 and reverse the sign: x ≤ −3. x ≥ −3 forgets to reverse the sign when dividing by a negative number.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-math-7"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-inequalities-q3",
+      "lessonId": "j1-math-en-inequalities",
+      "prompt": "Darren has RM50. He buys a file for RM9 and some pens at RM3.50 each. What is the greatest number of pens he can buy?",
+      "choices": [
+        "11",
+        "12",
+        "14",
+        "16"
+      ],
+      "answer": 0,
+      "explanation": "9 + 3.5n ≤ 50 gives 3.5n ≤ 41, so n ≤ 11.7. Pens come in whole numbers, so the greatest is 11. 12 rounds 11.7 up, which costs more than RM50; 14 forgets the file (50 ÷ 3.5).",
+      "difficulty": 3,
+      "syllabus": [
+        "kssm-f1-math-7"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-polygons-q1",
+      "lessonId": "j1-math-en-polygons",
+      "prompt": "How many diagonals does a pentagon have?",
+      "choices": [
+        "5",
+        "10",
+        "2",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "Each of the 5 vertices joins to 2 non-adjacent vertices, giving 5 × 2 ÷ 2 = 5 diagonals. 10 counts every line between two vertices, including the 5 sides; 2 is the number from one vertex only.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-math-9"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-polygons-q2",
+      "lessonId": "j1-math-en-polygons",
+      "prompt": "Two interior angles of a triangle are 48° and 67°. What is the exterior angle at the third vertex?",
+      "choices": [
+        "115°",
+        "65°",
+        "245°",
+        "132°"
+      ],
+      "answer": 0,
+      "explanation": "The exterior angle equals the sum of the two interior opposite angles: 48° + 67° = 115°. 65° is the third interior angle, not the exterior angle.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-math-9"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-polygons-q3",
+      "lessonId": "j1-math-en-polygons",
+      "prompt": "In parallelogram PQRS, angle P = (3x + 10)° and angle Q = (2x + 20)°. Find angle R.",
+      "choices": [
+        "100°",
+        "80°",
+        "40°",
+        "30°"
+      ],
+      "answer": 0,
+      "explanation": "Adjacent angles of a parallelogram add up to 180°: 5x + 30 = 180, so x = 30, angle P = 100° and angle Q = 80°. Angle R is opposite angle P, so it is 100°. 40° comes from wrongly setting adjacent angles equal; 30° is x, not an angle.",
+      "difficulty": 3,
+      "syllabus": [
+        "kssm-f1-math-9"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-perimeter-area-q1",
+      "lessonId": "j1-math-en-perimeter-area",
+      "prompt": "A rectangular garden is 12 m long and 7 m wide. What is its perimeter?",
+      "choices": [
+        "38 m",
+        "19 m",
+        "31 m",
+        "84 m"
+      ],
+      "answer": 0,
+      "explanation": "Perimeter = 2 × (12 + 7) = 38 m. 19 m adds only one length and one width, and 84 is the area (in m²), not the perimeter.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-math-10"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-perimeter-area-q2",
+      "lessonId": "j1-math-en-perimeter-area",
+      "prompt": "A parallelogram has a base of 9 cm, a slant side of 5 cm and a perpendicular height of 4 cm. What is its area?",
+      "choices": [
+        "36 cm²",
+        "45 cm²",
+        "18 cm²",
+        "28 cm²"
+      ],
+      "answer": 0,
+      "explanation": "Area = base × perpendicular height = 9 × 4 = 36 cm². 45 cm² uses the slant side instead of the height, 18 cm² wrongly halves it like a triangle, and 28 cm is the perimeter.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-math-10"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-perimeter-area-q3",
+      "lessonId": "j1-math-en-perimeter-area",
+      "prompt": "A rectangular wall is 5 m by 3 m and has a square window of side 1.2 m. Paint costs RM6 per m². How much does it cost to paint the wall, not including the window?",
+      "choices": [
+        "RM81.36",
+        "RM75.60",
+        "RM82.80",
+        "RM90.00"
+      ],
+      "answer": 0,
+      "explanation": "Wall area = 5 × 3 = 15 m² and window area = 1.2 × 1.2 = 1.44 m², so the painted area is 13.56 m² and the cost is 13.56 × 6 = RM81.36. RM75.60 uses 1.2 × 2 for the window, and RM90.00 forgets to subtract it.",
+      "difficulty": 3,
+      "syllabus": [
+        "kssm-f1-math-10"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-sets-q1",
+      "lessonId": "j1-math-en-sets",
+      "prompt": "P = {letters in the word MALAYSIA}. What is n(P)?",
+      "choices": [
+        "6",
+        "8",
+        "7",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "The different letters are M, A, L, Y, S and I, so n(P) = 6. The letter A appears three times but is listed only once in a set. 8 counts every letter including the repeats.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-math-11"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-sets-q2",
+      "lessonId": "j1-math-en-sets",
+      "prompt": "ξ = {x : x is an integer, 1 ≤ x ≤ 12} and Q = {x : x is a multiple of 3}. Find n(Q′).",
+      "choices": [
+        "8",
+        "4",
+        "9",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "Q = {3, 6, 9, 12}, so n(Q) = 4 and Q′ has the other 12 − 4 = 8 elements. 4 is n(Q), not n(Q′), and 9 forgets that 12 is also a multiple of 3.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-math-11"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-sets-q3",
+      "lessonId": "j1-math-en-sets",
+      "prompt": "How many subsets does the set {a, b, c} have?",
+      "choices": [
+        "8",
+        "7",
+        "6",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "The subsets are ∅, {a}, {b}, {c}, {a, b}, {a, c}, {b, c} and {a, b, c}: 8 in total (2³). 7 forgets the empty set, and 6 also forgets the set itself.",
+      "difficulty": 3,
+      "syllabus": [
+        "kssm-f1-math-11"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-data-q1",
+      "lessonId": "j1-math-en-data",
+      "prompt": "Which of these is continuous data?",
+      "choices": [
+        "The heights of pupils in a class",
+        "The number of cars in a car park",
+        "The favourite colours of pupils",
+        "The number of goals in each match"
+      ],
+      "answer": 0,
+      "explanation": "Height is measured and can take any value in a range, such as 152.4 cm, so it is continuous. Numbers of cars or goals are counted (discrete), and favourite colours are categorical.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-math-12"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-data-q2",
+      "lessonId": "j1-math-en-data",
+      "prompt": "A pie chart shows how 60 pupils travel to school. The sector for \"bus\" has an angle of 84°. How many pupils travel by bus?",
+      "choices": [
+        "14",
+        "24",
+        "50.4",
+        "84"
+      ],
+      "answer": 0,
+      "explanation": "Number of pupils = 84/360 × 60 = 14. 84 is the angle, not the number of pupils, and 50.4 treats 84° as if it were 84%.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-math-12"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-data-q3",
+      "lessonId": "j1-math-en-data",
+      "prompt": "A stem-and-leaf plot shows quiz marks. Stem 4: leaves 2, 5, 8. Stem 5: leaves 0, 3, 3, 7. Stem 6: leaves 1, 4. (Key: 4 | 2 means 42 marks.) How many pupils scored more than 50 marks?",
+      "choices": [
+        "5",
+        "6",
+        "4",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "The marks above 50 are 53, 53, 57, 61 and 64, which is 5 pupils. 6 includes the mark of exactly 50, 4 counts the repeated 53 only once, and 3 forgets the stem 6 row.",
+      "difficulty": 3,
+      "syllabus": [
+        "kssm-f1-math-12"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-pythagoras-q1",
+      "lessonId": "j1-math-en-pythagoras",
+      "prompt": "A right-angled triangle has shorter sides of 6 cm and 8 cm. How long is the hypotenuse?",
+      "choices": [
+        "10 cm",
+        "14 cm",
+        "100 cm",
+        "5.3 cm"
+      ],
+      "answer": 0,
+      "explanation": "c² = 6² + 8² = 36 + 64 = 100, so c = √100 = 10 cm. 14 cm adds the sides without squaring, and 100 cm forgets to take the square root.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-math-13"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-pythagoras-q2",
+      "lessonId": "j1-math-en-pythagoras",
+      "prompt": "The hypotenuse of a right-angled triangle is 17 cm and one of the other sides is 8 cm. Find the third side.",
+      "choices": [
+        "15 cm",
+        "18.8 cm",
+        "9 cm",
+        "225 cm"
+      ],
+      "answer": 0,
+      "explanation": "For a shorter side, subtract: 17² − 8² = 289 − 64 = 225, so the side is √225 = 15 cm. 18.8 cm adds the squares as if 17 were not the hypotenuse, and 9 cm subtracts the lengths without squaring.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-math-13"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-en-pythagoras-q3",
+      "lessonId": "j1-math-en-pythagoras",
+      "prompt": "Which set of side lengths makes a right-angled triangle?",
+      "choices": [
+        "9 cm, 12 cm, 15 cm",
+        "7 cm, 24 cm, 26 cm",
+        "5 cm, 12 cm, 14 cm",
+        "4 cm, 5 cm, 6 cm"
+      ],
+      "answer": 0,
+      "explanation": "9² + 12² = 81 + 144 = 225 = 15², so the converse of the theorem says it is right-angled. 7, 24, 26 looks like the triple 7, 24, 25, but 7² + 24² = 625 is not 26² = 676.",
+      "difficulty": 3,
+      "syllabus": [
+        "kssm-f1-math-13"
+      ],
+      "addedOn": "2026-12-12"
+    }
+  ]
+}

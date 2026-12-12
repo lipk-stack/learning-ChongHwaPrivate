@@ -1,0 +1,807 @@
+{
+  "subjectId": "j1-math-zh",
+  "modules": [
+    {
+      "id": "j1-math-number-operations",
+      "title": "数与运算的延深",
+      "description": "有理数与数轴、分数小数百分比的运算，以及比、比率与比例。",
+      "syllabus": [
+        "uec-j1-math-arithmetic",
+        "kssm-f1-math-1",
+        "kssm-f1-math-4"
+      ],
+      "addedOn": "2026-12-12"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "j1-math-rational-numbers",
+      "moduleId": "j1-math-number-operations",
+      "title": "有理数与数轴",
+      "summary": "有理数（rational number）是可以写成 a/b（a、b 为整数，b ≠ 0）的数，包括整数、分数和小数。数轴（number line）让我们看见正负数的大小和运算的方向。",
+      "points": [
+        "在数轴上，越往右的数越大，所以 −2 > −5。",
+        "绝对值（absolute value）是一个数到原点 0 的距离，例如 |−7| = 7。",
+        "同号两数相乘或相除得正数，异号两数相乘或相除得负数。",
+        "减去一个负数等于加上它的相反数（opposite number）：5 − (−3) = 5 + 3 = 8。"
+      ],
+      "terms": [
+        [
+          "有理数",
+          "可以写成 a/b（a、b 为整数，b ≠ 0）的数",
+          "rational number"
+        ],
+        [
+          "绝对值",
+          "数轴上一个数与 0 的距离",
+          "absolute value"
+        ],
+        [
+          "相反数",
+          "只有符号不同的两个数，例如 4 和 −4",
+          "opposite number"
+        ]
+      ],
+      "example": "(−6) × 4 ÷ (−8) − (−2) = (−24) ÷ (−8) + 2 = 3 + 2 = 5。",
+      "activity": "puzzle",
+      "minutes": 15,
+      "syllabus": [
+        "uec-j1-math-arithmetic",
+        "kssm-f1-math-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-fraction-decimal-percent",
+      "moduleId": "j1-math-number-operations",
+      "title": "分数、小数与百分比的运算",
+      "summary": "分数（fraction）、小数（decimal）和百分比（percentage）是同一个数量的不同写法。中一要熟练地互相转换，并按运算顺序完成混合运算。",
+      "points": [
+        "分数加减先通分（common denominator）；分数相乘时，分子乘分子、分母乘分母。",
+        "除以一个分数，等于乘以它的倒数（reciprocal）。",
+        "百分比就是分母为 100 的分数：35% = 35/100 = 0.35。",
+        "先算括号，再算乘除，最后算加减；同级运算由左到右。"
+      ],
+      "terms": [
+        [
+          "倒数",
+          "与原数相乘得 1 的数，例如 3/4 的倒数是 4/3",
+          "reciprocal"
+        ],
+        [
+          "通分",
+          "把几个分数化成相同的分母",
+          "common denominator"
+        ],
+        [
+          "百分比",
+          "以 100 为分母来表示的比较",
+          "percentage"
+        ]
+      ],
+      "example": "2/3 + 3/4 × 2/9 = 2/3 + 1/6 = 4/6 + 1/6 = 5/6（先乘后加）。",
+      "activity": "puzzle",
+      "minutes": 15,
+      "syllabus": [
+        "uec-j1-math-arithmetic",
+        "kssm-f1-math-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-ratio-proportion",
+      "moduleId": "j1-math-number-operations",
+      "title": "比、比率与比例",
+      "summary": "比（ratio）比较同类的量，比率（rate）比较不同单位的量，比例（proportion）表示两个比相等。",
+      "points": [
+        "比的前项和后项同时乘或除以同一个非零数，比值不变；先把单位化成相同，再用最大公因数化成最简比。",
+        "比率带有单位，例如 km/h、RM/kg。",
+        "单一法（unitary method）：先求出一份或一个单位的量，再乘所需的份数。",
+        "比有顺序，2 : 3 与 3 : 2 不同。"
+      ],
+      "terms": [
+        [
+          "比",
+          "同类量之间的比较",
+          "ratio"
+        ],
+        [
+          "比率",
+          "不同单位的两个量之间的比较",
+          "rate"
+        ],
+        [
+          "比例",
+          "表示两个比相等的式子",
+          "proportion"
+        ]
+      ],
+      "example": "若 3 : 5 = 12 : x，则 3x = 5 × 12 = 60，所以 x = 20。",
+      "activity": "puzzle",
+      "minutes": 15,
+      "syllabus": [
+        "uec-j1-math-arithmetic",
+        "kssm-f1-math-4"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-equation-word-problems",
+      "moduleId": "j1-math-number-algebra",
+      "title": "一元一次方程的应用题",
+      "summary": "解应用题时，先设未知数，把文字中的相等关系写成方程（equation），解出后再回到题目检验答案是否合理。",
+      "points": [
+        "先读清楚题目要求什么，用一个字母代表它，并写明单位。",
+        "找出题目中“相等”的关系，例如“共”、“比……多”、“是……的几倍”。",
+        "其他未知量尽量用同一个字母表示，例如妹妹比哥哥小 4 岁，可设哥哥 x 岁，妹妹 (x − 4) 岁。",
+        "解出答案后代回原题检验，并用完整的句子作答。"
+      ],
+      "terms": [
+        [
+          "未知数",
+          "题目中尚未知道、要求出的量",
+          "unknown"
+        ],
+        [
+          "检验",
+          "把答案代回原题，看看是否符合所有条件",
+          "check"
+        ]
+      ],
+      "example": "三个连续整数的和是 72。设最小的数为 x，则 x + (x + 1) + (x + 2) = 72，3x + 3 = 72，x = 23，三个数是 23、24、25。",
+      "activity": "story",
+      "minutes": 15,
+      "syllabus": [
+        "uec-j1-math-algebra",
+        "kssm-f1-math-6"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-polygon-angles",
+      "moduleId": "j1-math-geometry",
+      "title": "三角形与多边形的内角和",
+      "summary": "三角形的内角和（sum of interior angles）是 180°。任何 n 边形都能从一个顶点分成 (n − 2) 个三角形，所以它的内角和是 (n − 2) × 180°。",
+      "points": [
+        "三角形三个内角相加等于 180°；四边形的内角和是 360°。",
+        "三角形的一个外角（exterior angle）等于不相邻的两个内角之和。",
+        "n 边形的内角和 = (n − 2) × 180°。",
+        "正多边形（regular polygon）的每个内角都相等，每个内角 = 内角和 ÷ n。"
+      ],
+      "terms": [
+        [
+          "内角和",
+          "多边形所有内角的总和",
+          "sum of interior angles"
+        ],
+        [
+          "外角",
+          "一边与相邻边的延长线所成的角",
+          "exterior angle"
+        ],
+        [
+          "正多边形",
+          "各边相等、各角也相等的多边形",
+          "regular polygon"
+        ]
+      ],
+      "example": "六边形（hexagon）的内角和 = (6 − 2) × 180° = 720°；正六边形每个内角 = 720° ÷ 6 = 120°。",
+      "activity": "puzzle",
+      "minutes": 15,
+      "syllabus": [
+        "uec-j1-math-geometry",
+        "kssm-f1-math-9"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-perimeter-area",
+      "moduleId": "j1-math-geometry",
+      "title": "周长与面积",
+      "summary": "周长（perimeter）是图形边界的总长度，面积（area）是图形所占平面的大小。三角形、平行四边形和梯形的面积公式都可以由长方形推出来。",
+      "points": [
+        "三角形面积 = ½ × 底 × 高，高必须与底垂直。",
+        "平行四边形面积 = 底 × 高，不是底 × 斜边。",
+        "梯形（trapezium）面积 = ½ × (上底 + 下底) × 高。",
+        "组合图形可以先分割或补成熟悉的图形，再把面积相加或相减。"
+      ],
+      "terms": [
+        [
+          "周长",
+          "图形边界的总长度",
+          "perimeter"
+        ],
+        [
+          "面积",
+          "图形所覆盖平面的大小",
+          "area"
+        ],
+        [
+          "梯形",
+          "只有一组对边平行的四边形",
+          "trapezium"
+        ]
+      ],
+      "example": "长方形花园长 15 m、宽 8 m，中间有一条 1 m 宽、横贯整个长度的小路。草地面积 = 15 × 8 − 15 × 1 = 105 m²。",
+      "activity": "puzzle",
+      "minutes": 15,
+      "syllabus": [
+        "uec-j1-math-geometry",
+        "kssm-f1-math-10"
+      ],
+      "addedOn": "2026-12-12"
+    }
+  ],
+  "questions": [
+    {
+      "id": "j1-math-natural-q1",
+      "lessonId": "j1-math-natural",
+      "prompt": "下列哪一个数是质数（prime number）？",
+      "choices": [
+        "97",
+        "91",
+        "87",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "97 只有 1 和 97 两个因数。91 = 7 × 13、87 = 3 × 29，看起来像质数但其实是合数；1 只有一个因数，不是质数。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-math-natural",
+        "kssm-f1-math-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-natural-q2",
+      "lessonId": "j1-math-natural",
+      "prompt": "把 180 写成质因数分解（prime factorisation），哪一项正确？",
+      "choices": [
+        "2² × 3² × 5",
+        "2³ × 3 × 5",
+        "4 × 9 × 5",
+        "2 × 3² × 10"
+      ],
+      "answer": 0,
+      "explanation": "180 = 2 × 90 = 2 × 2 × 45 = 2² × 3² × 5。4 × 9 × 5 和 2 × 3² × 10 的积虽然是 180，但 4、9、10 不是质数；2³ × 3 × 5 = 120。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-math-natural",
+        "kssm-f1-math-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-natural-q3",
+      "lessonId": "j1-math-natural",
+      "prompt": "老师有 84 支铅笔和 60 块橡皮擦，要平均分给一些学生：每人得到的铅笔一样多、橡皮擦也一样多，而且没有剩余。最多可以分给几位学生？",
+      "choices": [
+        "12 位",
+        "6 位",
+        "4 位",
+        "420 位"
+      ],
+      "answer": 0,
+      "explanation": "人数必须同时是 84 和 60 的因数，最多就是最大公因数（HCF）：84 = 2² × 3 × 7，60 = 2² × 3 × 5，HCF = 2² × 3 = 12。6 和 4 也是公因数但不是最大；420 是最小公倍数（LCM），用错了概念。",
+      "difficulty": 3,
+      "syllabus": [
+        "uec-j1-math-natural",
+        "kssm-f1-math-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-expression-q1",
+      "lessonId": "j1-math-expression",
+      "prompt": "代数式 5x² − 3x + 8 中，x 的系数（coefficient）是多少？",
+      "choices": [
+        "−3",
+        "3",
+        "5",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "x 这一项是 −3x，系数要连同前面的符号，所以是 −3。5 是 x² 的系数，8 是常数项（constant）。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-math-algebra",
+        "kssm-f1-math-5"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-expression-q2",
+      "lessonId": "j1-math-expression",
+      "prompt": "化简 2(3a − 4) − (a − 5)。",
+      "choices": [
+        "5a − 3",
+        "5a − 13",
+        "5a + 1",
+        "7a − 3"
+      ],
+      "answer": 0,
+      "explanation": "2(3a − 4) = 6a − 8；−(a − 5) = −a + 5。合并同类项：6a − a − 8 + 5 = 5a − 3。5a − 13 忘了负号要乘进括号里的 −5（−(−5) = +5）。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-math-algebra",
+        "kssm-f1-math-5"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-expression-q3",
+      "lessonId": "j1-math-expression",
+      "prompt": "一张电影票 RMx，一份爆米花比电影票便宜 RM3。阿明买了 3 张电影票和 2 份爆米花，一共要付多少钱？",
+      "choices": [
+        "RM(5x − 6)",
+        "RM(5x − 3)",
+        "RM(5x + 6)",
+        "RM(6x − 18)"
+      ],
+      "answer": 0,
+      "explanation": "一份爆米花是 RM(x − 3)，总数 = 3x + 2(x − 3) = 3x + 2x − 6 = 5x − 6。5x − 3 漏了把 2 乘进括号；6x − 18 把两部分相乘而不是相加。",
+      "difficulty": 3,
+      "syllabus": [
+        "uec-j1-math-algebra",
+        "kssm-f1-math-5"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-linear-equation-q1",
+      "lessonId": "j1-math-linear-equation",
+      "prompt": "解方程 x/4 + 3 = 10。",
+      "choices": [
+        "x = 28",
+        "x = 52",
+        "x = 1.75",
+        "x = 7"
+      ],
+      "answer": 0,
+      "explanation": "两边减 3：x/4 = 7；两边乘 4：x = 28。检验：28 ÷ 4 + 3 = 10。x = 52 是把 3 加到右边（x/4 = 13）；x = 7 忘了最后乘 4。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-math-algebra",
+        "kssm-f1-math-6"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-linear-equation-q2",
+      "lessonId": "j1-math-linear-equation",
+      "prompt": "解方程 7x − 4 = 3x + 16。",
+      "choices": [
+        "x = 5",
+        "x = 2",
+        "x = 3",
+        "x = 1.2"
+      ],
+      "answer": 0,
+      "explanation": "两边减 3x：4x − 4 = 16；两边加 4：4x = 20，x = 5。检验：7(5) − 4 = 31，3(5) + 16 = 31。x = 2 是把 3x 加到左边变成 10x = 20 的错误。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-math-algebra",
+        "kssm-f1-math-6"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-linear-equation-q3",
+      "lessonId": "j1-math-linear-equation",
+      "prompt": "解方程 (x + 2)/3 = (x − 1)/2。",
+      "choices": [
+        "x = 7",
+        "x = 3",
+        "x = −8",
+        "x = −7"
+      ],
+      "answer": 0,
+      "explanation": "两边乘 6：2(x + 2) = 3(x − 1)，即 2x + 4 = 3x − 3，所以 x = 7。检验：9/3 = 3，6/2 = 3。x = 3 是没有把 2、3 乘进括号；x = −8 是交叉相乘时把分母配错。",
+      "difficulty": 3,
+      "syllabus": [
+        "uec-j1-math-algebra",
+        "kssm-f1-math-6"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-geometry-basics-q1",
+      "lessonId": "j1-math-geometry-basics",
+      "prompt": "下列哪一种图形只有一个端点，并向另一方无限延伸？",
+      "choices": [
+        "射线（ray）",
+        "线段（line segment）",
+        "直线（line）",
+        "角（angle）"
+      ],
+      "answer": 0,
+      "explanation": "射线有一个端点，向一方无限延伸。线段有两个端点，长度有限；直线没有端点，向两方无限延伸。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-math-geometry",
+        "kssm-f1-math-8"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-geometry-basics-q2",
+      "lessonId": "j1-math-geometry-basics",
+      "prompt": "两条直线相交成四个角，其中一个角是 68°。和它相邻、在同一条直线上的角是多少度？",
+      "choices": [
+        "112°",
+        "68°",
+        "22°",
+        "292°"
+      ],
+      "answer": 0,
+      "explanation": "在同一条直线上的相邻两角之和是 180°，所以是 180° − 68° = 112°。68° 是它的对顶角（vertically opposite angle），不是相邻的角；22° 用了 90°。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-math-geometry",
+        "kssm-f1-math-8"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-geometry-basics-q3",
+      "lessonId": "j1-math-geometry-basics",
+      "prompt": "一个角的补角（supplementary angle）是它的余角（complementary angle）的 3 倍。这个角是多少度？",
+      "choices": [
+        "45°",
+        "30°",
+        "60°",
+        "22.5°"
+      ],
+      "answer": 0,
+      "explanation": "设这个角为 x：180 − x = 3(90 − x)，180 − x = 270 − 3x，2x = 90，x = 45°。检验：补角 135° 正好是余角 45° 的 3 倍。若是 60°，补角 120° 是余角 30° 的 4 倍，不符合。",
+      "difficulty": 3,
+      "syllabus": [
+        "uec-j1-math-geometry",
+        "kssm-f1-math-8"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-rational-numbers-q1",
+      "lessonId": "j1-math-rational-numbers",
+      "prompt": "把 −1.5、3、−4、0.5 由小到大排列。",
+      "choices": [
+        "−4, −1.5, 0.5, 3",
+        "−1.5, −4, 0.5, 3",
+        "3, 0.5, −1.5, −4",
+        "0.5, −1.5, 3, −4"
+      ],
+      "answer": 0,
+      "explanation": "在数轴上 −4 最左，接着是 −1.5、0.5、3。常见错误是只看数字大小，以为 −1.5 比 −4 小；其实负数离 0 越远越小。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-math-arithmetic",
+        "kssm-f1-math-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-rational-numbers-q2",
+      "lessonId": "j1-math-rational-numbers",
+      "prompt": "一辆冷冻货车车厢的温度是 −15°C。开门后温度上升了 7°C，关门后又下降了 10°C。现在车厢的温度是多少？",
+      "choices": [
+        "−18°C",
+        "2°C",
+        "−32°C",
+        "−8°C"
+      ],
+      "answer": 0,
+      "explanation": "−15 + 7 − 10 = −8 − 10 = −18°C。2°C 是把“下降 10°C”当成上升；−32°C 是把“上升 7°C”也当成下降；−8°C 只算了第一步。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-math-arithmetic",
+        "kssm-f1-math-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-rational-numbers-q3",
+      "lessonId": "j1-math-rational-numbers",
+      "prompt": "计算 (−2)³ − (−12) ÷ 4 × (−3)。",
+      "choices": [
+        "−17",
+        "−1",
+        "−9",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "(−2)³ = −8；乘除由左到右：(−12) ÷ 4 = −3，(−3) × (−3) = 9。所以 −8 − 9 = −17。−1 是把 (−2)³ 算成 8；−9 是先算 4 × (−3)；1 是把 −9 的负号弄丢了。",
+      "difficulty": 3,
+      "syllabus": [
+        "uec-j1-math-arithmetic",
+        "kssm-f1-math-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-fraction-decimal-percent-q1",
+      "lessonId": "j1-math-fraction-decimal-percent",
+      "prompt": "把 0.375 写成最简分数。",
+      "choices": [
+        "3/8",
+        "375/100",
+        "3/80",
+        "38/100"
+      ],
+      "answer": 0,
+      "explanation": "0.375 = 375/1000，分子分母同除以 125 得 3/8。375/100 = 3.75，小数位数数错了；3/80 = 0.0375；38/100 是四舍五入后的近似值，不相等。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-math-arithmetic",
+        "kssm-f1-math-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-fraction-decimal-percent-q2",
+      "lessonId": "j1-math-fraction-decimal-percent",
+      "prompt": "计算 1⅖ ÷ 7/10。",
+      "choices": [
+        "2",
+        "49/50",
+        "1/2",
+        "11/7"
+      ],
+      "answer": 0,
+      "explanation": "1⅖ = 7/5，除以 7/10 等于乘以倒数 10/7：7/5 × 10/7 = 2。49/50 是忘了取倒数，直接相乘；1/2 是把被除数和除数倒过来；11/7 是只把分数部分 2/5 拿去除。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-math-arithmetic",
+        "kssm-f1-math-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-fraction-decimal-percent-q3",
+      "lessonId": "j1-math-fraction-decimal-percent",
+      "prompt": "一双球鞋原价 RM240，先减价 15%，会员再享有减价后价格的 10% 折扣。会员要付多少钱？",
+      "choices": [
+        "RM183.60",
+        "RM180.00",
+        "RM204.00",
+        "RM215.00"
+      ],
+      "answer": 0,
+      "explanation": "减价 15% 后：240 × 0.85 = RM204；再打 9 折：204 × 0.9 = RM183.60。RM180.00 是把两个折扣直接相加成 25%，但第二次折扣是按 RM204 计算的；RM204.00 漏了会员折扣。",
+      "difficulty": 3,
+      "syllabus": [
+        "uec-j1-math-arithmetic",
+        "kssm-f1-math-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-ratio-proportion-q1",
+      "lessonId": "j1-math-ratio-proportion",
+      "prompt": "把 1.2 m : 80 cm 化成最简比。",
+      "choices": [
+        "3 : 2",
+        "3 : 200",
+        "2 : 3",
+        "12 : 8"
+      ],
+      "answer": 0,
+      "explanation": "先统一单位：1.2 m = 120 cm，所以 120 : 80 = 3 : 2。3 : 200 是没有换算单位就直接化简 1.2 : 80；2 : 3 把顺序弄反了；12 : 8 还可以再化简。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-math-arithmetic",
+        "kssm-f1-math-4"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-ratio-proportion-q2",
+      "lessonId": "j1-math-ratio-proportion",
+      "prompt": "超市里 1.5 kg 装的米售 RM4.20，2.5 kg 装的同款米售 RM6.75。哪一包比较划算？",
+      "choices": [
+        "2.5 kg 装，每公斤便宜 RM0.10",
+        "1.5 kg 装，每公斤便宜 RM0.10",
+        "1.5 kg 装，便宜 RM2.55",
+        "2.5 kg 装，每公斤便宜 RM0.30"
+      ],
+      "answer": 0,
+      "explanation": "比较比率（每公斤价格）：4.20 ÷ 1.5 = RM2.80/kg，6.75 ÷ 2.5 = RM2.70/kg，所以 2.5 kg 装每公斤便宜 RM0.10。RM2.55 只是两包总价的差，没有考虑重量不同。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-math-arithmetic",
+        "kssm-f1-math-4"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-ratio-proportion-q3",
+      "lessonId": "j1-math-ratio-proportion",
+      "prompt": "一张地图的比例尺是 1 : 250 000。地图上吉隆坡到芙蓉（Seremban）的距离是 26 cm，实际距离是多少公里？",
+      "choices": [
+        "65 km",
+        "650 km",
+        "6.5 km",
+        "6 500 km"
+      ],
+      "answer": 0,
+      "explanation": "实际距离 = 26 × 250 000 = 6 500 000 cm。1 km = 100 000 cm，所以是 6 500 000 ÷ 100 000 = 65 km。650 km 和 6.5 km 都是 cm 换成 km 时多除或少除了 10。",
+      "difficulty": 3,
+      "syllabus": [
+        "uec-j1-math-arithmetic",
+        "kssm-f1-math-4"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-equation-word-problems-q1",
+      "lessonId": "j1-math-equation-word-problems",
+      "prompt": "某数的 3 倍再减去 8 等于 25。设这个数为 x，正确的方程是哪一个？",
+      "choices": [
+        "3x − 8 = 25",
+        "3(x − 8) = 25",
+        "8 − 3x = 25",
+        "3x + 8 = 25"
+      ],
+      "answer": 0,
+      "explanation": "先把数乘 3 得 3x，再减 8 得 3x − 8，所以 3x − 8 = 25（x = 11）。3(x − 8) 的意思是“先减 8 再乘 3”，顺序不同。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-math-algebra",
+        "kssm-f1-math-6"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-equation-word-problems-q2",
+      "lessonId": "j1-math-equation-word-problems",
+      "prompt": "哥哥现在的年龄是妹妹的 3 倍，四年后哥哥的年龄会是妹妹的 2 倍。妹妹现在几岁？",
+      "choices": [
+        "4 岁",
+        "8 岁",
+        "12 岁",
+        "16 岁"
+      ],
+      "answer": 0,
+      "explanation": "设妹妹现在 x 岁，哥哥 3x 岁。四年后：3x + 4 = 2(x + 4)，3x + 4 = 2x + 8，x = 4。检验：现在 4 岁和 12 岁，四年后 8 岁和 16 岁，16 = 2 × 8。若写成 3x = 2(x + 4)（哥哥忘了加 4 年），会错得 8 岁。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-math-algebra",
+        "kssm-f1-math-6"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-equation-word-problems-q3",
+      "lessonId": "j1-math-equation-word-problems",
+      "prompt": "学校租巴士去旅行。如果每辆巴士坐 40 人，会有 10 人没有座位；如果每辆坐 45 人，就刚好坐满，还多出 1 辆空巴士。一共有多少位学生？",
+      "choices": [
+        "450 人",
+        "440 人",
+        "270 人",
+        "90 人"
+      ],
+      "answer": 0,
+      "explanation": "设有 n 辆巴士：40n + 10 = 45(n − 1)，40n + 10 = 45n − 45，5n = 55，n = 11。学生人数 = 40 × 11 + 10 = 450，检验 45 × 10 = 450。440 人漏了没有座位的 10 人；90 人是忘了“多出 1 辆空巴士”，写成 40n + 10 = 45n。",
+      "difficulty": 3,
+      "syllabus": [
+        "uec-j1-math-algebra",
+        "kssm-f1-math-6"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-polygon-angles-q1",
+      "lessonId": "j1-math-polygon-angles",
+      "prompt": "一个等腰三角形（isosceles triangle）的顶角是 50°。每个底角是多少度？",
+      "choices": [
+        "65°",
+        "130°",
+        "50°",
+        "25°"
+      ],
+      "answer": 0,
+      "explanation": "两个底角相等，合起来是 180° − 50° = 130°，所以每个底角是 130° ÷ 2 = 65°。130° 忘了除以 2；25° 是把顶角除以 2。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-math-geometry",
+        "kssm-f1-math-9"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-polygon-angles-q2",
+      "lessonId": "j1-math-polygon-angles",
+      "prompt": "八边形（octagon）的内角和是多少？",
+      "choices": [
+        "1080°",
+        "1440°",
+        "1260°",
+        "360°"
+      ],
+      "answer": 0,
+      "explanation": "内角和 = (8 − 2) × 180° = 6 × 180° = 1080°。1440° 是用 8 × 180°，忘了减 2；360° 是任何多边形的外角和，不是内角和。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-math-geometry",
+        "kssm-f1-math-9"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-polygon-angles-q3",
+      "lessonId": "j1-math-polygon-angles",
+      "prompt": "一个正多边形的每个内角都是 140°。它有几条边？",
+      "choices": [
+        "9 条",
+        "8 条",
+        "7 条",
+        "10 条"
+      ],
+      "answer": 0,
+      "explanation": "每个外角 = 180° − 140° = 40°，外角和是 360°，所以边数 = 360° ÷ 40° = 9。也可以解 (n − 2) × 180 = 140n，得 n = 9。正八边形每个内角是 135°，正十边形是 144°，都不符合。",
+      "difficulty": 3,
+      "syllabus": [
+        "uec-j1-math-geometry",
+        "kssm-f1-math-9"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-perimeter-area-q1",
+      "lessonId": "j1-math-perimeter-area",
+      "prompt": "一个三角形的底是 14 cm，高是 9 cm。它的面积是多少？",
+      "choices": [
+        "63 cm²",
+        "126 cm²",
+        "31.5 cm²",
+        "23 cm²"
+      ],
+      "answer": 0,
+      "explanation": "面积 = ½ × 14 × 9 = 63 cm²。126 cm² 忘了乘 ½，那是长方形的面积；23 只是把底和高相加。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-math-geometry",
+        "kssm-f1-math-10"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-perimeter-area-q2",
+      "lessonId": "j1-math-perimeter-area",
+      "prompt": "一个梯形的两条平行边分别是 7 cm 和 13 cm，高是 6 cm。它的面积是多少？",
+      "choices": [
+        "60 cm²",
+        "120 cm²",
+        "39 cm²",
+        "546 cm²"
+      ],
+      "answer": 0,
+      "explanation": "面积 = ½ × (7 + 13) × 6 = ½ × 20 × 6 = 60 cm²。120 cm² 忘了乘 ½；39 cm² 只用了其中一条平行边（½ × 13 × 6）。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-math-geometry",
+        "kssm-f1-math-10"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-math-perimeter-area-q3",
+      "lessonId": "j1-math-perimeter-area",
+      "prompt": "一个正方形的周长是 36 cm。一个长方形的长是 12 cm，面积和这个正方形相同。长方形的周长是多少？",
+      "choices": [
+        "37.5 cm",
+        "36 cm",
+        "18.75 cm",
+        "42 cm"
+      ],
+      "answer": 0,
+      "explanation": "正方形边长 = 36 ÷ 4 = 9 cm，面积 = 81 cm²。长方形的宽 = 81 ÷ 12 = 6.75 cm，周长 = 2 × (12 + 6.75) = 37.5 cm。36 cm 误以为面积相同周长也相同；18.75 cm 忘了乘 2。",
+      "difficulty": 3,
+      "syllabus": [
+        "uec-j1-math-geometry",
+        "kssm-f1-math-10"
+      ],
+      "addedOn": "2026-12-12"
+    }
+  ]
+}

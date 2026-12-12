@@ -1,0 +1,375 @@
+{
+  "subjectId": "j1-english",
+  "modules": [],
+  "lessons": [
+    {
+      "id": "j1-en-tenses",
+      "moduleId": "j1-en-writing",
+      "title": "Tenses in context",
+      "summary": "Choose a tense by asking when the action happens and whether it is a habit, in progress, finished, or connected to now.",
+      "points": [
+        "Use the simple present for habits and facts: She walks to school every day.",
+        "Use the present continuous for actions happening now: Look, she is walking to the gate.",
+        "Use the simple past for finished actions at a known time: I visited Penang last year.",
+        "Use the past continuous for an action in progress when another action happened: I was reading when the phone rang.",
+        "Use the present perfect for past actions linked to now, often with ever, never, already, just or yet, but not with yesterday or last week."
+      ],
+      "terms": [
+        ["simple present", "a tense for habits, routines and facts"],
+        ["present continuous", "am/is/are + -ing, for actions happening now"],
+        ["present perfect", "have/has + past participle, for past actions linked to now"],
+        ["time marker", "a word or phrase that signals the tense, such as yesterday, now or already"]
+      ],
+      "example": "I have lost my key, so I can't open the door. (The past action matters now.)",
+      "activity": "puzzle",
+      "minutes": 20,
+      "syllabus": ["school-j1-en-grammar", "kssm-f1-en-cefr-a2"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-agreement-articles",
+      "moduleId": "j1-en-writing",
+      "title": "Subject–verb agreement and articles",
+      "summary": "A verb must agree with its subject in number, and the articles a, an and the show whether a noun is general or specific.",
+      "points": [
+        "A singular subject takes a singular verb (The boy runs); a plural subject takes a plural verb (The boys run).",
+        "Words between the subject and the verb do not change the agreement: The box of pencils is on the desk.",
+        "Everyone, each and nobody take a singular verb: Everyone is ready.",
+        "Use a before a consonant sound and an before a vowel sound: a uniform, an hour.",
+        "Use the when the listener knows which one you mean, including the second time you mention something."
+      ],
+      "terms": [
+        ["subject", "the person or thing that does the action of the verb"],
+        ["agreement", "matching the verb form to a singular or plural subject"],
+        ["indefinite article", "a or an, used for one thing that is not specific"],
+        ["definite article", "the, used for a specific thing both speakers know"]
+      ],
+      "example": "I saw an eagle. The eagle was flying very high.",
+      "activity": "sort",
+      "minutes": 15,
+      "syllabus": ["school-j1-en-grammar", "kssm-f1-en-cefr-a2"],
+      "addedOn": "2026-12-12"
+    }
+  ],
+  "questions": [
+    {
+      "id": "j1-en-reading-q1",
+      "lessonId": "j1-en-reading",
+      "prompt": "Read: 'Tom gave his sister a book because she loves stories. It was about a brave girl.' What does 'It' refer to?",
+      "choices": ["the book", "Tom's sister", "the stories", "Tom"],
+      "answer": 0,
+      "explanation": "'It' refers to a singular thing, and the thing that can be 'about a brave girl' is the book. 'She' already refers to the sister, and 'stories' is plural.",
+      "difficulty": 1,
+      "syllabus": ["school-j1-en-comprehension", "kssm-f1-en-cefr-a2"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-reading-q2",
+      "lessonId": "j1-en-reading",
+      "prompt": "Read: 'Many students cycle to school. However, the road near the market is busy and dangerous.' What does 'However' show?",
+      "choices": ["a contrast", "an example", "a result", "a time order"],
+      "answer": 0,
+      "explanation": "'However' introduces an idea that contrasts with the one before: cycling is common, but one road is dangerous. Words like 'for example', 'so' and 'then' show the other relationships.",
+      "difficulty": 1,
+      "syllabus": ["school-j1-en-comprehension"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-reading-q3",
+      "lessonId": "j1-en-reading",
+      "prompt": "Read: 'Bees are important to farmers. They carry pollen from flower to flower, which helps plants make fruit. Without bees, many crops would produce much less food.' What is the main idea of this paragraph?",
+      "choices": ["Bees are important to farmers.", "Bees carry pollen.", "Plants make fruit.", "Farmers grow many crops."],
+      "answer": 0,
+      "explanation": "The first sentence states the main idea, and the other sentences explain why it is true. 'Bees carry pollen' is a supporting detail, not the central point.",
+      "difficulty": 2,
+      "syllabus": ["school-j1-en-comprehension", "kssm-f1-en-cefr-a2"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-vocabulary-q1",
+      "lessonId": "j1-en-vocabulary",
+      "prompt": "Choose the correct word: Please ___ your homework before dinner.",
+      "choices": ["do", "make", "take", "have"],
+      "answer": 0,
+      "explanation": "The fixed collocation is 'do your homework'. We 'make' a decision or a mistake, but we 'do' homework, housework and exercises.",
+      "difficulty": 1,
+      "syllabus": ["school-j1-en-vocabulary", "kssm-f1-en-cefr-a2"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-vocabulary-q2",
+      "lessonId": "j1-en-vocabulary",
+      "prompt": "In 'unhappy', 'unkind' and 'unfair', what does the prefix 'un-' mean?",
+      "choices": ["not", "again", "before", "too much"],
+      "answer": 0,
+      "explanation": "'Un-' gives the opposite meaning: unhappy means not happy. 'Re-' means again (redo), 'pre-' means before (preview) and 'over-' means too much (overeat).",
+      "difficulty": 1,
+      "syllabus": ["school-j1-en-vocabulary"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-vocabulary-q3",
+      "lessonId": "j1-en-vocabulary",
+      "prompt": "Choose the correct word: She made a quick ___ to join the chess club.",
+      "choices": ["decision", "decide", "decisive", "decided"],
+      "answer": 0,
+      "explanation": "After 'a quick' we need a noun, and the noun in this word family is 'decision'. 'Decide' and 'decided' are verbs, and 'decisive' is an adjective.",
+      "difficulty": 2,
+      "syllabus": ["school-j1-en-vocabulary", "kssm-f1-en-cefr-a2"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-speaking-q1",
+      "lessonId": "j1-en-speaking",
+      "prompt": "Which sentence is a signposting phrase that helps listeners follow a talk?",
+      "choices": ["Finally, let me sum up my three main points.", "I like dogs more than cats.", "The weather is very hot today.", "My best friend is called Sam."],
+      "answer": 0,
+      "explanation": "Signposting phrases such as 'first', 'next' and 'finally, let me sum up' tell listeners where they are in the talk. The other sentences give information but do not guide the listener.",
+      "difficulty": 1,
+      "syllabus": ["school-j1-en-listening-speaking"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-speaking-q2",
+      "lessonId": "j1-en-speaking",
+      "prompt": "You are giving a two-minute talk about saving water. Which opening is the most effective?",
+      "choices": ["Did you know that a dripping tap wastes water all day long? Today I will share three easy ways to save water.", "Um, okay, so... water.", "That is the end of my talk about water.", "I will talk about many things today, maybe water, maybe something else."],
+      "answer": 0,
+      "explanation": "A good opening catches attention with a question and then states the main message and plan. The other openings are unclear, out of order or have no focus.",
+      "difficulty": 2,
+      "syllabus": ["school-j1-en-listening-speaking", "kssm-f1-en-cefr-a2"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-speaking-q3",
+      "lessonId": "j1-en-speaking",
+      "prompt": "During a presentation, you forget what to say next. What is the best thing to do?",
+      "choices": ["Pause, check your notes and continue calmly.", "Apologise many times and stop.", "Speak much faster so you finish sooner.", "Start the whole talk again from the beginning."],
+      "answer": 0,
+      "explanation": "A short pause looks natural to the audience and gives you time to find your place. Stopping, rushing or restarting makes the message harder to follow.",
+      "difficulty": 1,
+      "syllabus": ["school-j1-en-listening-speaking"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-listening-q1",
+      "lessonId": "j1-en-listening",
+      "prompt": "Announcement: 'Attention, all Junior One students. The science trip has been moved from Friday to next Monday. Please bring your signed form to Room 12.' What is the gist of the announcement?",
+      "choices": ["The science trip is on a different day now.", "Students need to bring a pen.", "Room 12 is closed.", "Friday is a school holiday."],
+      "answer": 0,
+      "explanation": "The gist is the general message: the trip date has changed. The room number is a detail, and the other options are not mentioned at all.",
+      "difficulty": 1,
+      "syllabus": ["school-j1-en-listening-speaking", "kssm-f1-en-cefr-a2"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-listening-q2",
+      "lessonId": "j1-en-listening",
+      "prompt": "In the same announcement ('The science trip has been moved from Friday to next Monday. Please bring your signed form to Room 12.'), where should students bring their forms?",
+      "choices": ["Room 12", "the science lab", "the school office", "the bus"],
+      "answer": 0,
+      "explanation": "This is a detail question: the speaker says 'bring your signed form to Room 12'. Listen for the key words 'where' and 'bring'.",
+      "difficulty": 1,
+      "syllabus": ["school-j1-en-listening-speaking"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-listening-q3",
+      "lessonId": "j1-en-listening",
+      "prompt": "While listening to that announcement, which note is the most useful?",
+      "choices": ["Trip: Fri to Mon. Form: Rm 12.", "Writing down every word the speaker says.", "Drawing a picture of the school bus.", "Writing nothing and trying to remember later."],
+      "answer": 0,
+      "explanation": "Short notes with key words and abbreviations capture the important details quickly. Trying to write every word makes you miss information, and memory alone is unreliable.",
+      "difficulty": 2,
+      "syllabus": ["school-j1-en-listening-speaking"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-sentence-control-q1",
+      "lessonId": "j1-en-sentence-control",
+      "prompt": "Which of these is a complete sentence?",
+      "choices": ["The bus was late, so we missed the start of the film.", "Because the bus was late.", "When we reached the cinema.", "Running quickly to the gate."],
+      "answer": 0,
+      "explanation": "The first option has two independent clauses joined by 'so'. The others are fragments: 'because' and 'when' clauses cannot stand alone, and 'Running quickly to the gate' has no subject or main verb.",
+      "difficulty": 2,
+      "syllabus": ["school-j1-en-grammar", "kssm-f1-en-cefr-a2"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-sentence-control-q2",
+      "lessonId": "j1-en-sentence-control",
+      "prompt": "Choose the best conjunction: I wanted to play outside, ___ it was raining heavily.",
+      "choices": ["but", "because", "so", "and"],
+      "answer": 0,
+      "explanation": "The two ideas contrast: the speaker wanted to go out, but the rain stopped them. 'Because' and 'so' show cause and result, which do not make sense here.",
+      "difficulty": 1,
+      "syllabus": ["school-j1-en-grammar"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-sentence-control-q3",
+      "lessonId": "j1-en-sentence-control",
+      "prompt": "Which is the best way to correct this run-on sentence? 'My brother loves football he plays every evening.'",
+      "choices": ["My brother loves football, and he plays every evening.", "My brother loves football, he plays every evening.", "My brother loves football. And plays every evening.", "My brother loves football he, plays every evening."],
+      "answer": 0,
+      "explanation": "Two independent clauses need a full stop or a comma plus a conjunction. A comma alone creates a comma splice, and 'And plays every evening' is a fragment without a subject.",
+      "difficulty": 3,
+      "syllabus": ["school-j1-en-grammar", "kssm-f1-en-cefr-a2"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-composition-q1",
+      "lessonId": "j1-en-composition",
+      "prompt": "Which sentence SHOWS that a character is nervous instead of telling the reader?",
+      "choices": ["Her fingers kept twisting the edge of her shirt.", "She was very nervous.", "She felt nervous and scared.", "Nervous was how she felt that day."],
+      "answer": 0,
+      "explanation": "The first sentence gives a visible action, so the reader works out the feeling. The other sentences simply name the feeling, which is telling, not showing.",
+      "difficulty": 1,
+      "syllabus": ["school-j1-en-writing"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-composition-q2",
+      "lessonId": "j1-en-composition",
+      "prompt": "You are writing a story about a football match you nearly lost. Which opening starts closest to the important event?",
+      "choices": ["The whistle blew, and I had ten seconds to save the match.", "I woke up at seven, brushed my teeth and ate breakfast.", "Football is a popular sport all over the world.", "My name is Daniel and I am thirteen years old."],
+      "answer": 0,
+      "explanation": "Starting in the middle of the action creates tension at once. Morning routines, general facts and self-introductions delay the real story.",
+      "difficulty": 2,
+      "syllabus": ["school-j1-en-writing"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-composition-q3",
+      "lessonId": "j1-en-composition",
+      "prompt": "Which sentence is a reflection that could end a narrative?",
+      "choices": ["That day I learned that asking for help is not a sign of weakness.", "Then we all went home.", "The sky was grey and cloudy.", "My friend's name is Daniel."],
+      "answer": 0,
+      "explanation": "A reflection explains what the experience meant to the writer. The other sentences only report an action, describe the setting or give a fact.",
+      "difficulty": 1,
+      "syllabus": ["school-j1-en-writing"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-summary-q1",
+      "lessonId": "j1-en-summary",
+      "prompt": "When you write a summary, what should you leave out?",
+      "choices": ["examples and repeated ideas", "the main idea", "the key supporting points", "the writer's central claim"],
+      "answer": 0,
+      "explanation": "A summary keeps the main idea and key points but removes examples, repetition and minor details. Leaving out the main idea would change the meaning.",
+      "difficulty": 1,
+      "syllabus": ["school-j1-en-writing"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-summary-q2",
+      "lessonId": "j1-en-summary",
+      "prompt": "Original: 'Plastic waste is harming sea animals around the world.' Which is the best paraphrase?",
+      "choices": ["Plastic rubbish is hurting marine life everywhere.", "Plastic waste is harming sea animals around the world.", "Sea animals enjoy eating plastic.", "I think plastic is terrible and should be banned."],
+      "answer": 0,
+      "explanation": "A paraphrase keeps the same meaning in different words. The second option copies the original, the third changes the meaning, and the fourth adds a personal opinion.",
+      "difficulty": 2,
+      "syllabus": ["school-j1-en-writing", "kssm-f1-en-cefr-a2"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-summary-q3",
+      "lessonId": "j1-en-summary",
+      "prompt": "Original: 'Students can save energy by switching off lights, unplugging chargers and closing the fridge door quickly.' Which is the best summary point?",
+      "choices": ["Students can save energy through simple daily habits.", "Students should switch off lights.", "Electricity is expensive.", "Chargers should be unplugged."],
+      "answer": 0,
+      "explanation": "The three examples are combined into one general idea. Two options keep only one example, and 'Electricity is expensive' adds information that is not in the original.",
+      "difficulty": 2,
+      "syllabus": ["school-j1-en-writing"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-tenses-q1",
+      "lessonId": "j1-en-tenses",
+      "prompt": "Look! The children ___ in the rain.",
+      "choices": ["are playing", "play", "played", "have played"],
+      "answer": 0,
+      "explanation": "'Look!' tells us the action is happening now, so we use the present continuous: are + playing. The simple present is for habits, not for what is happening at this moment.",
+      "difficulty": 1,
+      "syllabus": ["school-j1-en-grammar", "kssm-f1-en-cefr-a2"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-tenses-q2",
+      "lessonId": "j1-en-tenses",
+      "prompt": "I ___ my homework yesterday evening.",
+      "choices": ["did", "have done", "do", "am doing"],
+      "answer": 0,
+      "explanation": "'Yesterday evening' is a finished time in the past, so we use the simple past 'did'. The present perfect ('have done') cannot be used with a finished past time like yesterday.",
+      "difficulty": 2,
+      "syllabus": ["school-j1-en-grammar", "kssm-f1-en-cefr-a2"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-tenses-q3",
+      "lessonId": "j1-en-tenses",
+      "prompt": "Have you ever ___ durian?",
+      "choices": ["eaten", "ate", "eat", "eating"],
+      "answer": 0,
+      "explanation": "The present perfect is have + past participle. The past participle of 'eat' is 'eaten'; 'ate' is the simple past form and cannot follow 'have'.",
+      "difficulty": 1,
+      "syllabus": ["school-j1-en-grammar", "kssm-f1-en-cefr-a2"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-tenses-q4",
+      "lessonId": "j1-en-tenses",
+      "prompt": "I ___ a shower when the lights suddenly went out.",
+      "choices": ["was having", "am having", "were having", "have had"],
+      "answer": 0,
+      "explanation": "An action in progress in the past, interrupted by another action, uses the past continuous. With 'I' we use 'was', not 'were'.",
+      "difficulty": 2,
+      "syllabus": ["school-j1-en-grammar", "kssm-f1-en-cefr-a2"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-agreement-articles-q1",
+      "lessonId": "j1-en-agreement-articles",
+      "prompt": "The list of names ___ on the notice board.",
+      "choices": ["is", "are", "were", "have been"],
+      "answer": 0,
+      "explanation": "The subject is 'the list', which is singular, so the verb is 'is'. 'Of names' sits between the subject and the verb but does not change the agreement.",
+      "difficulty": 3,
+      "syllabus": ["school-j1-en-grammar", "kssm-f1-en-cefr-a2"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-agreement-articles-q2",
+      "lessonId": "j1-en-agreement-articles",
+      "prompt": "She is ___ honest girl who always tells the truth.",
+      "choices": ["an", "a", "some", "no article needed"],
+      "answer": 0,
+      "explanation": "The 'h' in 'honest' is silent, so the word begins with a vowel sound and takes 'an'. The choice between a and an depends on the sound, not the letter.",
+      "difficulty": 2,
+      "syllabus": ["school-j1-en-grammar", "kssm-f1-en-cefr-a2"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-agreement-articles-q3",
+      "lessonId": "j1-en-agreement-articles",
+      "prompt": "Everyone in my class ___ a library card.",
+      "choices": ["has", "have", "having", "are having"],
+      "answer": 0,
+      "explanation": "'Everyone' is singular, so it takes the singular verb 'has', even though it refers to many people.",
+      "difficulty": 2,
+      "syllabus": ["school-j1-en-grammar", "kssm-f1-en-cefr-a2"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-en-agreement-articles-q4",
+      "lessonId": "j1-en-agreement-articles",
+      "prompt": "I saw ___ eagle in the sky. ___ eagle was flying very high.",
+      "choices": ["an / The", "a / The", "an / An", "the / A"],
+      "answer": 0,
+      "explanation": "The first mention is a new, non-specific eagle, so we use 'an' (eagle starts with a vowel sound). The second mention refers to the same eagle, so we use 'The'.",
+      "difficulty": 2,
+      "syllabus": ["school-j1-en-grammar", "kssm-f1-en-cefr-a2"],
+      "addedOn": "2026-12-12"
+    }
+  ]
+}

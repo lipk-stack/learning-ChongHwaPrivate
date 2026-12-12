@@ -1,0 +1,353 @@
+{
+  "subjectId": "j1-science-en",
+  "modules": [],
+  "lessons": [
+    {
+      "id": "j1-science-en-periodic-table",
+      "moduleId": "j1-science-en-core",
+      "title": "The Periodic Table: elements, metals and non-metals",
+      "summary": "The Periodic Table arranges all known elements in order of increasing proton number, so elements with similar properties line up in the same column.",
+      "points": [
+        "An element is a substance made of only one type of atom; it cannot be broken down into simpler substances by chemical methods. Each element has a symbol, such as O for oxygen, Fe for iron and Na for sodium.",
+        "Vertical columns are called groups and horizontal rows are called periods. There are 18 groups and 7 periods, and elements in the same group have similar chemical properties.",
+        "Metals are found on the left and in the middle of the table; non-metals are on the right (hydrogen is a non-metal even though it sits at the top left). Metalloids such as silicon lie along the zig-zag line between them.",
+        "Metals are usually shiny, malleable, ductile and good conductors of heat and electricity. Non-metals are usually dull, brittle when solid and poor conductors. Exceptions: mercury is a liquid metal at room temperature, and graphite (a form of carbon) is a non-metal that conducts electricity.",
+        "A compound is two or more elements chemically combined, such as water (H2O); it can only be separated by chemical methods. A mixture is physically combined and can be separated by physical methods such as filtration, distillation or a magnet."
+      ],
+      "terms": [
+        ["element", "a substance made of only one type of atom"],
+        ["group", "a vertical column of elements with similar chemical properties"],
+        ["period", "a horizontal row of elements in the Periodic Table"],
+        ["malleable", "able to be hammered into thin sheets without breaking"],
+        ["compound", "a substance made of two or more elements chemically combined"]
+      ],
+      "example": "Copper is used for electrical wires because it is a metal that conducts electricity well and is ductile, so it can be drawn into thin wires.",
+      "activity": "sort",
+      "minutes": 15,
+      "syllabus": ["kssm-f1-sci-6"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-air",
+      "moduleId": "j1-science-en-core",
+      "title": "Air: composition, combustion and pollution",
+      "summary": "Air is a mixture of gases, mostly nitrogen and oxygen; oxygen is used in combustion and respiration, and keeping air clean protects our health and the environment.",
+      "points": [
+        "By volume, dry air is about 78% nitrogen, 21% oxygen, 0.9% argon and other noble gases, and only about 0.03 to 0.04% carbon dioxide. Air also contains varying amounts of water vapour, dust and microorganisms.",
+        "Combustion needs fuel, oxygen and heat (the fire triangle). Removing any one of the three puts the fire out. When carbon-based fuels burn completely, they produce carbon dioxide and water and release heat and light.",
+        "Respiration in living cells uses oxygen to break down glucose, releasing energy, carbon dioxide and water. Photosynthesis in green plants uses carbon dioxide and releases oxygen, which helps keep the gases in air balanced.",
+        "Air pollutants include smoke and haze particles, carbon monoxide from vehicle exhaust, sulphur dioxide and nitrogen oxides (which cause acid rain) and CFCs (which damage the ozone layer). Using public transport, stopping open burning and fitting filters to factory chimneys reduce pollution."
+      ],
+      "terms": [
+        ["combustion", "a reaction in which a substance burns in oxygen, releasing heat and light"],
+        ["respiration", "a process in cells that uses oxygen to release energy from food"],
+        ["fire triangle", "fuel, oxygen and heat, which are all needed for burning"],
+        ["pollutant", "a harmful substance added to the air, water or land"]
+      ],
+      "example": "A candle covered with a glass jar soon goes out, because the flame uses up much of the oxygen inside the jar and no fresh air can get in.",
+      "activity": "story",
+      "minutes": 15,
+      "syllabus": ["kssm-f1-sci-7"],
+      "addedOn": "2026-12-12"
+    }
+  ],
+  "questions": [
+    {
+      "id": "j1-science-en-investigation-q1",
+      "lessonId": "j1-science-en-investigation",
+      "prompt": "Aina investigates whether the temperature of water affects how fast sugar dissolves. What is the responding variable?",
+      "choices": ["The temperature of the water", "The time taken for the sugar to dissolve", "The mass of sugar used", "The volume of water used"],
+      "answer": 1,
+      "explanation": "The responding variable is what is measured as a result of the change: the time taken to dissolve. The temperature is the manipulated variable, and the mass of sugar and volume of water must be kept constant for a fair test.",
+      "difficulty": 1,
+      "syllabus": ["kssm-f1-sci-1"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-investigation-q2",
+      "lessonId": "j1-science-en-investigation",
+      "prompt": "Which statement is an inference rather than an observation?",
+      "choices": ["The leaves of the plant are yellow.", "The plant is 15 cm tall.", "The soil in the pot feels dry.", "The leaves are yellow because the plant did not get enough water."],
+      "answer": 3,
+      "explanation": "An observation is information gathered directly with the senses or instruments (colour, height, how the soil feels). An inference is an explanation of an observation, and the word 'because' is a clue that a reason is being suggested.",
+      "difficulty": 2,
+      "syllabus": ["kssm-f1-sci-1"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-investigation-q3",
+      "lessonId": "j1-science-en-investigation",
+      "prompt": "Why do scientists repeat an experiment several times and calculate the average result?",
+      "choices": ["To make the results more reliable by reducing the effect of random errors", "To make sure the hypothesis is always proven correct", "So that the manipulated variable can be changed in every trial", "Because a single result is always wrong"],
+      "answer": 0,
+      "explanation": "Repeating and averaging reduces the influence of random errors, so the result is more reliable. A hypothesis can be rejected by good data, the method must stay the same in each repeat, and one result is not always wrong, only less trustworthy.",
+      "difficulty": 1,
+      "syllabus": ["kssm-f1-sci-1"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-cell-q1",
+      "lessonId": "j1-science-en-cell",
+      "prompt": "Which structure is found in both plant cells and animal cells?",
+      "choices": ["Cell wall", "Chloroplast", "Cell membrane", "Large central vacuole"],
+      "answer": 2,
+      "explanation": "Both plant and animal cells have a cell membrane that controls what enters and leaves the cell. The cell wall, chloroplasts and a large central vacuole are features of plant cells.",
+      "difficulty": 1,
+      "syllabus": ["kssm-f1-sci-2"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-cell-q2",
+      "lessonId": "j1-science-en-cell",
+      "prompt": "Which human cell has no nucleus and a biconcave disc shape, so it has more room and surface area for carrying oxygen?",
+      "choices": ["White blood cell", "Red blood cell", "Nerve cell", "Muscle cell"],
+      "answer": 1,
+      "explanation": "A mature red blood cell has no nucleus, leaving more space for haemoglobin, and its biconcave shape increases the surface area for absorbing oxygen. White blood cells, nerve cells and muscle cells all have a nucleus.",
+      "difficulty": 2,
+      "syllabus": ["kssm-f1-sci-2"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-cell-q3",
+      "lessonId": "j1-science-en-cell",
+      "prompt": "Which of these is a unicellular organism?",
+      "choices": ["Hydra", "Mushroom", "Earthworm", "Amoeba"],
+      "answer": 3,
+      "explanation": "An Amoeba is made of only one cell, which carries out all life processes. Hydra, mushrooms and earthworms are multicellular: they are made of many cells, even though Hydra is very small.",
+      "difficulty": 1,
+      "syllabus": ["kssm-f1-sci-2"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-matter-q1",
+      "lessonId": "j1-science-en-matter",
+      "prompt": "In which state of matter are the particles packed closely together in a fixed, orderly arrangement and can only vibrate in place?",
+      "choices": ["Solid", "Liquid", "Gas", "Both liquid and gas"],
+      "answer": 0,
+      "explanation": "In a solid, strong forces hold the particles in fixed positions, so they only vibrate. In a liquid the particles are close but can slide past each other, and in a gas they are far apart and move freely at high speed.",
+      "difficulty": 1,
+      "syllabus": ["kssm-f1-sci-5"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-matter-q2",
+      "lessonId": "j1-science-en-matter",
+      "prompt": "A bottle of perfume is opened in one corner of a room, and soon the smell can be noticed across the room. Which process explains this?",
+      "choices": ["Condensation", "Melting", "Diffusion", "Freezing"],
+      "answer": 2,
+      "explanation": "Perfume particles move randomly and spread from where they are concentrated to where there are fewer of them. This net movement from high to low concentration is diffusion. Condensation, melting and freezing are changes of state.",
+      "difficulty": 1,
+      "syllabus": ["kssm-f1-sci-5"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-matter-q3",
+      "lessonId": "j1-science-en-matter",
+      "prompt": "When ice melts into water, what happens to its particles?",
+      "choices": ["The particles expand and become bigger.", "The particles gain energy and move more freely, but each particle stays the same size.", "The particles stop moving.", "New particles are made from heat."],
+      "answer": 1,
+      "explanation": "Heat gives the particles more kinetic energy, so they partly overcome the forces holding them in place and can slide past each other. The particles themselves do not grow, stop moving or appear from nowhere; the mass stays the same.",
+      "difficulty": 2,
+      "syllabus": ["kssm-f1-sci-5"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-earth-q1",
+      "lessonId": "j1-science-en-earth",
+      "prompt": "Which layer of the Earth is the thinnest?",
+      "choices": ["Mantle", "Outer core", "Inner core", "Crust"],
+      "answer": 3,
+      "explanation": "The crust is the thin, rocky outer layer, only about 5 to 70 km thick. The mantle is almost 2 900 km thick, and the outer and inner core are also far thicker than the crust.",
+      "difficulty": 1,
+      "syllabus": ["kssm-f1-sci-9"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-earth-q2",
+      "lessonId": "j1-science-en-earth",
+      "prompt": "In the water cycle, water vapour high in the air cools and turns into tiny droplets that form clouds. What is this process called?",
+      "choices": ["Evaporation", "Condensation", "Precipitation", "Transpiration"],
+      "answer": 1,
+      "explanation": "Condensation is the change from gas (water vapour) to liquid (droplets) when the vapour cools. Evaporation is liquid turning into vapour, precipitation is rain or snow falling, and transpiration is water vapour lost from leaves.",
+      "difficulty": 1,
+      "syllabus": ["kssm-f1-sci-9"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-earth-q3",
+      "lessonId": "j1-science-en-earth",
+      "prompt": "Granite forms when hot magma cools and hardens slowly deep underground. What type of rock is granite?",
+      "choices": ["Sedimentary rock", "Metamorphic rock", "Igneous rock"],
+      "answer": 2,
+      "explanation": "Rocks formed from cooled magma or lava are igneous rocks. Sedimentary rocks form from layers of sediment pressed together, and metamorphic rocks form when existing rocks are changed by heat and pressure.",
+      "difficulty": 1,
+      "syllabus": ["kssm-f1-sci-9"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-light-q1",
+      "lessonId": "j1-science-en-light",
+      "prompt": "A ray of light hits a plane mirror. The angle of incidence is 35°. What is the angle of reflection?",
+      "choices": ["35°", "55°", "70°", "145°"],
+      "answer": 0,
+      "explanation": "The angle of reflection always equals the angle of incidence, and both are measured from the normal, so it is 35°. 55° is the angle between the ray and the mirror surface, which is a common mistake.",
+      "difficulty": 1,
+      "syllabus": ["kssm-f1-sci-8"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-light-q2",
+      "lessonId": "j1-science-en-light",
+      "prompt": "A pencil placed in a glass of water looks bent at the water surface. Which phenomenon causes this?",
+      "choices": ["Reflection", "Refraction", "Dispersion", "Absorption"],
+      "answer": 1,
+      "explanation": "Light changes speed and direction as it passes from water into air, so it is refracted. Our eyes trace the light back in straight lines, so the part of the pencil under water appears to be in a different place.",
+      "difficulty": 1,
+      "syllabus": ["kssm-f1-sci-8"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-light-q3",
+      "lessonId": "j1-science-en-light",
+      "prompt": "Which describes the image formed by a plane mirror?",
+      "choices": ["Larger than the object, upside down and real", "Smaller than the object and upside down", "Real, so it can be caught on a screen", "Same size as the object, upright, laterally inverted and virtual"],
+      "answer": 3,
+      "explanation": "A plane mirror forms an image that is the same size, upright, laterally inverted (left and right swapped) and virtual, appearing as far behind the mirror as the object is in front. A virtual image cannot be caught on a screen.",
+      "difficulty": 2,
+      "syllabus": ["kssm-f1-sci-8"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-response-q1",
+      "lessonId": "j1-science-en-response",
+      "prompt": "Which shows the correct order of a response pathway in humans?",
+      "choices": ["Stimulus, receptor, nervous system, effector, response", "Receptor, stimulus, effector, nervous system, response", "Stimulus, effector, receptor, nervous system, response", "Response, receptor, nervous system, effector, stimulus"],
+      "answer": 0,
+      "explanation": "A change (stimulus) is detected by a receptor, the nervous system carries and processes the message, and an effector (a muscle or gland) carries out the response.",
+      "difficulty": 1,
+      "syllabus": ["kssm-f1-sci-3"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-response-q2",
+      "lessonId": "j1-science-en-response",
+      "prompt": "Which of these is a reflex action?",
+      "choices": ["Writing an essay", "Choosing a drink from a menu", "Quickly pulling your hand away from a hot pan", "Kicking a ball towards the goal"],
+      "answer": 2,
+      "explanation": "A reflex is fast and automatic, and it happens before you think about it, which protects the body from harm. Writing, choosing and aiming a kick are voluntary actions controlled by the brain after thinking.",
+      "difficulty": 1,
+      "syllabus": ["kssm-f1-sci-3"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-response-q3",
+      "lessonId": "j1-science-en-response",
+      "prompt": "On a very hot day, which responses help the human body to lower its temperature?",
+      "choices": ["Shivering and narrowing of blood vessels near the skin", "Sweating more and widening of blood vessels near the skin", "Hairs on the skin standing up", "Producing less sweat"],
+      "answer": 1,
+      "explanation": "Sweat removes heat as it evaporates, and wider blood vessels near the skin carry more blood to the surface to lose heat. Shivering, narrowing blood vessels and raised hairs are responses that keep the body warm when it is cold.",
+      "difficulty": 2,
+      "syllabus": ["kssm-f1-sci-3"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-reproduction-q1",
+      "lessonId": "j1-science-en-reproduction",
+      "prompt": "Which of these is an example of asexual reproduction?",
+      "choices": ["An Amoeba splitting into two by binary fission", "A sperm fusing with an ovum", "A hen laying fertilised eggs", "A hibiscus flower producing seeds after pollination"],
+      "answer": 0,
+      "explanation": "In binary fission one parent divides into two identical cells, so no gametes are involved: it is asexual. The other three all involve fertilisation of gametes, so they are sexual reproduction.",
+      "difficulty": 1,
+      "syllabus": ["kssm-f1-sci-4"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-reproduction-q2",
+      "lessonId": "j1-science-en-reproduction",
+      "prompt": "In a flowering plant, what does the ovule develop into after fertilisation?",
+      "choices": ["A fruit", "A seed", "A petal", "A pollen grain"],
+      "answer": 1,
+      "explanation": "After fertilisation the ovule becomes the seed, while the ovary around it becomes the fruit. Petals usually wither, and pollen grains are made in the anther, not from the ovule.",
+      "difficulty": 2,
+      "syllabus": ["kssm-f1-sci-4"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-reproduction-q3",
+      "lessonId": "j1-science-en-reproduction",
+      "prompt": "In the human male reproductive system, where are sperm produced?",
+      "choices": ["Sperm duct", "Urethra", "Testis", "Ovary"],
+      "answer": 2,
+      "explanation": "Sperm are produced in the testes. The sperm duct carries sperm from the testes towards the urethra, and the urethra carries them out of the body. The ovary is a female organ that releases ova.",
+      "difficulty": 1,
+      "syllabus": ["kssm-f1-sci-4"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-periodic-table-q1",
+      "lessonId": "j1-science-en-periodic-table",
+      "prompt": "Sulphur is a non-metal. Which set of properties would you expect it to have?",
+      "choices": ["Shiny surface, malleable, good conductor of electricity", "Dull surface, brittle, poor conductor of heat and electricity", "Shiny surface, brittle, good conductor of heat", "Dull surface, ductile, good conductor of electricity"],
+      "answer": 1,
+      "explanation": "Most non-metals, like sulphur, are dull, break easily when solid and do not conduct heat or electricity well. Shiny, malleable, ductile and good conductors are properties of metals.",
+      "difficulty": 1,
+      "syllabus": ["kssm-f1-sci-6"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-periodic-table-q2",
+      "lessonId": "j1-science-en-periodic-table",
+      "prompt": "In the Periodic Table, what are the vertical columns of elements called?",
+      "choices": ["Periods", "Groups", "Metalloids", "Compounds"],
+      "answer": 1,
+      "explanation": "Vertical columns are groups, and elements in the same group have similar chemical properties. Periods are the horizontal rows. Metalloids are elements with properties of both metals and non-metals, and compounds are not placed in the table at all.",
+      "difficulty": 1,
+      "syllabus": ["kssm-f1-sci-6"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-periodic-table-q3",
+      "lessonId": "j1-science-en-periodic-table",
+      "prompt": "Which of these substances is an element?",
+      "choices": ["Water", "Carbon dioxide", "Table salt (sodium chloride)", "Oxygen"],
+      "answer": 3,
+      "explanation": "Oxygen is made of only one type of atom, so it is an element with its own place in the Periodic Table. Water, carbon dioxide and sodium chloride are compounds, because each is made of two elements chemically combined.",
+      "difficulty": 1,
+      "syllabus": ["kssm-f1-sci-6"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-air-q1",
+      "lessonId": "j1-science-en-air",
+      "prompt": "Which gas makes up the largest percentage of air by volume?",
+      "choices": ["Oxygen", "Carbon dioxide", "Nitrogen", "Water vapour"],
+      "answer": 2,
+      "explanation": "Nitrogen makes up about 78% of air. Oxygen is only about 21%, even though it is the gas we need for respiration, and carbon dioxide is only about 0.03 to 0.04%.",
+      "difficulty": 1,
+      "syllabus": ["kssm-f1-sci-7"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-air-q2",
+      "lessonId": "j1-science-en-air",
+      "prompt": "A cook puts out a small pan fire by covering the pan with a fire blanket. Which part of the fire triangle does this remove?",
+      "choices": ["Fuel", "Oxygen", "Heat", "Carbon dioxide"],
+      "answer": 1,
+      "explanation": "The blanket stops fresh air from reaching the flames, so the fire runs out of oxygen and goes out. The fuel (oil) is still in the pan, and carbon dioxide is not part of the fire triangle.",
+      "difficulty": 2,
+      "syllabus": ["kssm-f1-sci-7"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-en-air-q3",
+      "lessonId": "j1-science-en-air",
+      "prompt": "Which gas in vehicle exhaust is poisonous because it combines with haemoglobin in the blood and reduces the amount of oxygen the blood can carry?",
+      "choices": ["Carbon monoxide", "Carbon dioxide", "Sulphur dioxide", "Nitrogen"],
+      "answer": 0,
+      "explanation": "Carbon monoxide binds to haemoglobin much more strongly than oxygen does, so less oxygen reaches the body's cells. Carbon dioxide is a greenhouse gas, sulphur dioxide causes acid rain and irritates the lungs, and nitrogen is harmless.",
+      "difficulty": 2,
+      "syllabus": ["kssm-f1-sci-7"],
+      "addedOn": "2026-12-12"
+    }
+  ]
+}

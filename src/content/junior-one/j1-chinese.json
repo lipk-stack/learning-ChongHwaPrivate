@@ -1,0 +1,338 @@
+{
+  "subjectId": "j1-chinese",
+  "modules": [],
+  "lessons": [
+    {
+      "id": "j1-zh-famous-lines",
+      "moduleId": "j1-zh-literacy",
+      "title": "名句与古诗文积累",
+      "summary": "名句是经过时间检验、广为传诵的诗文句子；积累名句要记准字形、作者出处和意思，才能在写作中恰当引用。",
+      "points": [
+        "背诵时把句子、作者、朝代和篇名一起记。",
+        "先理解句意，再判断名句是否切合文章的内容和观点。",
+        "留意容易写错的字，例如“报得三春晖”的“晖”不写成“辉”。"
+      ],
+      "terms": [
+        ["名句", "广为流传、富有哲理或美感的诗文句子"],
+        ["出处", "名句原来所在的作品和作者"],
+        ["引用", "在文章中恰当使用名言、诗句来增强说服力或感染力"]
+      ],
+      "example": "写感恩母亲的文章时，可以引用唐代孟郊《游子吟》中的“谁言寸草心，报得三春晖”。",
+      "activity": "match",
+      "minutes": 15,
+      "syllabus": ["uec-j1-zh-accumulation"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-rhetoric",
+      "moduleId": "j1-zh-language",
+      "title": "修辞手法（比喻、拟人、夸张、排比、对偶、设问与反问）",
+      "summary": "修辞手法让语言更生动、更有力量；辨认修辞时既要说出用了什么方法，也要说明它带来的表达效果。",
+      "points": [
+        "比喻用不同类但有相似点的事物来打比方；拟人把物当作人来写，赋予它人的动作和感情。",
+        "夸张故意扩大或缩小事物的特征；排比用三个或以上结构相似、语气一致的句子或短语加强语势。",
+        "对偶是字数相等、结构相同的两句；设问自问自答，反问只问不答，答案就在问句之中。"
+      ],
+      "terms": [
+        ["比喻", "用相似的另一类事物来描写本事物，常用“像、好像、仿佛”"],
+        ["拟人", "把物当作人来写"],
+        ["夸张", "故意言过其实，突出事物特征"],
+        ["排比", "三个或以上结构相似的句子或短语连用"],
+        ["反问", "用疑问的形式表达肯定或否定的意思"]
+      ],
+      "example": "“弯弯的月亮像一只小船”是比喻；“小草从地下探出头来”是拟人。",
+      "activity": "sort",
+      "minutes": 20,
+      "syllabus": ["uec-j1-zh-grammar", "uec-j1-zh-writing"],
+      "addedOn": "2026-12-12"
+    }
+  ],
+  "questions": [
+    {
+      "id": "j1-zh-pronunciation-q1",
+      "lessonId": "j1-zh-pronunciation",
+      "prompt": "下列词语的注音，完全正确的一项是：",
+      "choices": ["处理（chǔ lǐ）", "角色（jiǎo sè）", "勉强（miǎn qiáng）", "着急（zhuó jí）"],
+      "answer": 0,
+      "explanation": "“处理”的“处”读第三声 chǔ。“角色”应读 jué sè，“勉强”应读 miǎn qiǎng，“着急”应读 zháo jí，这三个都是常见的误读。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-zh-grammar"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-pronunciation-q2",
+      "lessonId": "j1-zh-pronunciation",
+      "prompt": "下列各组中，「」里的字读音相同的一组是：",
+      "choices": ["「长」大 ／「长」短", "「重」新 ／「重」量", "「乐」器 ／音「乐」", "「好」人 ／爱「好」"],
+      "answer": 2,
+      "explanation": "“乐器”和“音乐”的“乐”都读 yuè。“长大”读 zhǎng、“长短”读 cháng；“重新”读 chóng、“重量”读 zhòng；“好人”读 hǎo、“爱好”读 hào。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-zh-grammar"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-pronunciation-q3",
+      "lessonId": "j1-zh-pronunciation",
+      "prompt": "朗读“你明天真的要走？”这一句时，句末最适合用哪一种语调？",
+      "choices": ["升调，表示疑问和惊讶", "降调，表示肯定的陈述", "平调，表示冷淡无所谓", "先降后升，表示命令"],
+      "answer": 0,
+      "explanation": "这句没有“吗”“呢”等疑问语气词，主要靠句末上扬的升调表示疑问，同时带出惊讶的语气。用降调就会变成陈述。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-zh-grammar"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-sentence-types-q1",
+      "lessonId": "j1-zh-sentence-types",
+      "prompt": "下列句子中，属于祈使句的是：",
+      "choices": ["今天的晚霞真美啊！", "请大家把手机调成静音。", "你做完功课了吗？", "图书馆星期一休息。"],
+      "answer": 1,
+      "explanation": "祈使句表示请求、命令或劝告，“请大家把手机调成静音”是礼貌的请求。其余依次是感叹句、疑问句和陈述句。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-zh-grammar"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-sentence-types-q2",
+      "lessonId": "j1-zh-sentence-types",
+      "prompt": "“这个道理，难道你不明白吗？”这句话真正要表达的意思是：",
+      "choices": ["你应该明白这个道理", "你不明白这个道理", "说话者不确定你是否明白", "说话者请你解释这个道理"],
+      "answer": 0,
+      "explanation": "这是反问句，用否定的问句形式表达肯定的意思，语气比直接说“你应该明白”更强烈。它并不是真的在提问。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-zh-grammar"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-sentence-types-q3",
+      "lessonId": "j1-zh-sentence-types",
+      "prompt": "下列句子中，标点符号使用正确的一项是：",
+      "choices": ["你喜欢看书还是看电影？", "你喜欢看书？还是看电影？", "我不知道他明天来不来？", "请你安静一点？"],
+      "answer": 0,
+      "explanation": "选择问句只在全句末尾用一个问号。“我不知道他明天来不来”整句是陈述，句末应用句号；“请你安静一点”是祈使句，应用句号或叹号。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-zh-grammar"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-word-colour-q1",
+      "lessonId": "j1-zh-word-colour",
+      "prompt": "下列词语中，带有贬义色彩的是：",
+      "choices": ["坚强", "固执", "执着", "坚定"],
+      "answer": 1,
+      "explanation": "“固执”指坚持错误的意见不肯改变，带批评色彩。“坚强”“执着”“坚定”都带肯定、赞扬的色彩。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-zh-grammar"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-word-colour-q2",
+      "lessonId": "j1-zh-word-colour",
+      "prompt": "下列句子中，词语的感情色彩使用不当的一项是：",
+      "choices": ["他为了帮同学解决难题，想了好几个办法。", "小华在比赛中表现出色，同学们都称赞他趾高气扬。", "妈妈精心布置了客厅，迎接远道而来的亲戚。", "他做事一向果断，从不拖拖拉拉。"],
+      "answer": 1,
+      "explanation": "“趾高气扬”形容骄傲自满、得意忘形，是贬义词，不能用在“称赞”的语境中。可改为“同学们都称赞他表现优异”。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-zh-grammar"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-word-colour-q3",
+      "lessonId": "j1-zh-word-colour",
+      "prompt": "选出最适合填入横线的词语：面对突如其来的暴雨，队长＿＿＿地带领大家到山洞避雨。",
+      "choices": ["沉着", "鬼鬼祟祟", "狡猾", "惊慌失措"],
+      "answer": 0,
+      "explanation": "句子赞扬队长在危急时稳住大家，应选褒义的“沉着”。“鬼鬼祟祟”“狡猾”是贬义；“惊慌失措”与“带领大家”的冷静行动矛盾。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-zh-grammar"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-idioms-q1",
+      "lessonId": "j1-zh-idioms",
+      "prompt": "歇后语“泥菩萨过江——＿＿＿”，横线上应填：",
+      "choices": ["自身难保", "各显神通", "一清二白", "有去无回"],
+      "answer": 0,
+      "explanation": "泥做的菩萨一下水就会化掉，连自己都保不住，所以是“自身难保”。“各显神通”配“八仙过海”，“一清二白”配“小葱拌豆腐”，“有去无回”配“肉包子打狗”。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-zh-accumulation"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-idioms-q2",
+      "lessonId": "j1-zh-idioms",
+      "prompt": "下列句子中，成语使用恰当的一项是：",
+      "choices": ["他画的马栩栩如生，好像随时会从纸上跑出来。", "这次考试他首当其冲，考了全班第一。", "看到弟弟摔倒了，他幸灾乐祸地把弟弟扶起来。", "这间新开的餐厅门可罗雀，每天都挤满了客人。"],
+      "answer": 0,
+      "explanation": "“栩栩如生”形容艺术形象非常逼真，用得恰当。“首当其冲”指最先受到攻击或遭遇灾难，不是“第一名”；“幸灾乐祸”与扶起弟弟的行为矛盾；“门可罗雀”形容客人很少，与“挤满客人”相反。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-zh-accumulation"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-idioms-q3",
+      "lessonId": "j1-zh-idioms",
+      "prompt": "下列成语中，书写完全正确的一项是：",
+      "choices": ["迫不急待", "一愁莫展", "再接再厉", "专心至志"],
+      "answer": 2,
+      "explanation": "“再接再厉”书写正确。其余应写作“迫不及待”“一筹莫展”“专心致志”，都是同音字造成的错别字。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-zh-accumulation"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-reading-q1",
+      "lessonId": "j1-zh-reading",
+      "prompt": "阅读：“比赛前一晚，阿明把跑鞋擦了三遍，又把号码布别好、拆下、再别好。躺在床上，他盯着天花板，直到半夜才睡着。”从这段文字可以推断阿明当时的心情是：",
+      "choices": ["紧张不安", "骄傲自满", "灰心失望", "轻松愉快"],
+      "answer": 0,
+      "explanation": "反复擦鞋、别号码布和失眠这些动作细节，都显示阿明心里紧张不安。文中没有骄傲或失望的表现，也看不出轻松。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-zh-units"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-reading-q2",
+      "lessonId": "j1-zh-reading",
+      "prompt": "故事概要：小玲一直害怕在台上说话。老师请她代表班级发言，她偷偷练习了二十多遍。发言时她声音发抖，但仍然把话说完，台下响起了掌声。这个故事最可能表达的主题是：",
+      "choices": ["勇敢面对恐惧，就能突破自己", "老师应该多给学生机会", "当众发言一定会紧张", "掌声是最好的奖励"],
+      "answer": 0,
+      "explanation": "主题要由人物的变化来判断：小玲从害怕到坚持说完，体现勇气与成长。其他选项只抓住故事的某个细节，不能概括全文的中心意义。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-zh-units"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-reading-q3",
+      "lessonId": "j1-zh-reading",
+      "prompt": "同一个故事中（小玲害怕上台，偷偷练习了二十多遍，发言时声音发抖但仍说完），哪一句最能作为“小玲有毅力”的文本证据？",
+      "choices": ["她偷偷练习了二十多遍。", "小玲一直害怕在台上说话。", "台下响起了掌声。", "老师请她代表班级发言。"],
+      "answer": 0,
+      "explanation": "反复练习二十多遍直接表现她肯下苦功、不轻易放弃，这是毅力的证据。害怕上台是她的困难，掌声和老师的邀请是别人的行为，都不能证明她有毅力。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-zh-units"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-writing-q1",
+      "lessonId": "j1-zh-writing",
+      "prompt": "下列哪一句最能通过细节表现“我很紧张”？",
+      "choices": ["我非常非常紧张。", "我的手心直冒汗，握着讲稿的手不停发抖。", "那天我紧张得不得了。", "我觉得自己很紧张，真的很紧张。"],
+      "answer": 1,
+      "explanation": "记叙文要用看得见的动作和感受来呈现心情。“手心冒汗、手发抖”让读者自己感受到紧张；其他句子只是重复说“紧张”，没有画面。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-zh-writing"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-writing-q2",
+      "lessonId": "j1-zh-writing",
+      "prompt": "记叙文的“六要素”中，不包括下列哪一项？",
+      "choices": ["时间", "人物", "论点", "结果"],
+      "answer": 2,
+      "explanation": "记叙文六要素是时间、地点、人物、起因、经过和结果。“论点”是议论文的要素，不属于记叙文六要素。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-zh-writing"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-writing-q3",
+      "lessonId": "j1-zh-writing",
+      "prompt": "一篇记叙文的开头是“我一向讨厌下雨天”，文中写了一次在雨中得到陌生人帮助的经历。下列哪一个结尾最能呼应开头？",
+      "choices": ["从那天起，我竟然有点期待下雨天了。", "这就是那天发生的事。", "我们一定要好好学习，天天向上。", "下雨天大家要记得带伞。"],
+      "answer": 0,
+      "explanation": "结尾写出“讨厌下雨天”到“期待下雨天”的转变，既回应开头，又点出经历带来的变化。其他结尾要么平淡，要么偏离主题、空喊口号。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-zh-writing"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-famous-lines-q1",
+      "lessonId": "j1-zh-famous-lines",
+      "prompt": "“学而不思则罔，思而不学则殆”出自：",
+      "choices": ["《论语》", "《孟子》", "《三字经》", "《弟子规》"],
+      "answer": 0,
+      "explanation": "这句话出自《论语·为政》，是孔子谈学习与思考关系的名言：只学习不思考会迷惑，只空想不学习会疑惑而危险。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-zh-accumulation"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-famous-lines-q2",
+      "lessonId": "j1-zh-famous-lines",
+      "prompt": "“海内存知己，天涯若比邻”的作者是：",
+      "choices": ["王勃", "李白", "杜甫", "王维"],
+      "answer": 0,
+      "explanation": "这两句出自唐代王勃的《送杜少府之任蜀州》，意思是只要四海之内有知心朋友，即使远在天边也像邻居一样亲近。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-zh-accumulation"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-famous-lines-q3",
+      "lessonId": "j1-zh-famous-lines",
+      "prompt": "写一篇勉励同学珍惜时间、及早努力的文章，最适合引用哪一句？",
+      "choices": ["少壮不努力，老大徒伤悲。", "举头望明月，低头思故乡。", "海内存知己，天涯若比邻。", "谁言寸草心，报得三春晖。"],
+      "answer": 0,
+      "explanation": "汉乐府《长歌行》的“少壮不努力，老大徒伤悲”劝人年轻时努力，切合主题。其余三句分别写思乡、友情和母爱，与珍惜时间无关。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-zh-accumulation"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-famous-lines-q4",
+      "lessonId": "j1-zh-famous-lines",
+      "prompt": "下列名句中，书写完全正确的一项是：",
+      "choices": ["千里之行，始于足下", "欲穷千里目，更上一层搂", "春眠不觉晓，处处闻蹄鸟", "谁知盘中餐，粒粒皆幸苦"],
+      "answer": 0,
+      "explanation": "“千里之行，始于足下”出自《老子》，书写正确。其余应为“更上一层楼”（王之涣）、“处处闻啼鸟”（孟浩然）、“粒粒皆辛苦”（李绅）。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-zh-accumulation"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-rhetoric-q1",
+      "lessonId": "j1-zh-rhetoric",
+      "prompt": "“太阳公公笑眯眯地看着我们。”这句话运用了哪一种修辞手法？",
+      "choices": ["拟人", "比喻", "夸张", "排比"],
+      "answer": 0,
+      "explanation": "句子把太阳当作人来写，赋予它“笑眯眯”“看着”这些人的表情和动作，是拟人。句中没有“像”之类的打比方，也没有夸大或排列句子。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-zh-grammar"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-rhetoric-q2",
+      "lessonId": "j1-zh-rhetoric",
+      "prompt": "下列句子中，不是比喻句的一项是：",
+      "choices": ["弯弯的月亮像一只小船。", "他长得像他爸爸。", "操场上的同学像一群快乐的小鸟。", "春雨像牛毛，像花针，像细丝。"],
+      "answer": 1,
+      "explanation": "比喻必须用不同类的事物打比方。“他”和“他爸爸”同样是人，只是说两人相似，属于比较，不是比喻。其余三句都把事物比作另一类事物。",
+      "difficulty": 3,
+      "syllabus": ["uec-j1-zh-grammar"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-rhetoric-q3",
+      "lessonId": "j1-zh-rhetoric",
+      "prompt": "“我们难道不应该爱护环境吗？”这句话运用了哪一种修辞手法？",
+      "choices": ["反问", "设问", "夸张", "对偶"],
+      "answer": 0,
+      "explanation": "反问只问不答，答案就在问句里：我们应该爱护环境。设问是自问自答，问完要紧接着给出答案，这句没有回答，所以不是设问。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-zh-grammar"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-zh-rhetoric-q4",
+      "lessonId": "j1-zh-rhetoric",
+      "prompt": "下列句子中，运用了夸张手法的是：",
+      "choices": ["他的嗓门大得能把屋顶掀翻。", "读书使人进步。", "什么是幸福？幸福就是一家人平平安安。", "海上生明月，天涯共此时。"],
+      "answer": 0,
+      "explanation": "声音不可能真的掀翻屋顶，这是故意夸大来突出嗓门之大，属于夸张。第二句是平实的陈述，第三句是设问，第四句是张九龄写望月怀人的诗句，都没有夸大事物。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-zh-grammar", "uec-j1-zh-writing"],
+      "addedOn": "2026-12-12"
+    }
+  ]
+}

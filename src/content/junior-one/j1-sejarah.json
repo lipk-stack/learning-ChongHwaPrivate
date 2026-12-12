@@ -1,0 +1,277 @@
+{
+  "subjectId": "j1-sejarah",
+  "modules": [],
+  "lessons": [],
+  "questions": [
+    {
+      "id": "j1-sejarah-ilmu-q1",
+      "lessonId": "j1-sejarah-ilmu",
+      "prompt": "Antara berikut, yang manakah sumber primer?",
+      "choices": [
+        "Surat yang ditulis oleh seorang pedagang pada zaman peristiwa itu",
+        "Buku teks sejarah yang ditulis pada hari ini",
+        "Artikel ensiklopedia dalam talian",
+        "Filem yang diadaptasi daripada peristiwa itu"
+      ],
+      "answer": 0,
+      "explanation": "Sumber primer dihasilkan pada zaman peristiwa berlaku, seperti surat pedagang itu. Buku teks, ensiklopedia dan filem ditulis atau dibuat kemudian berdasarkan sumber lain, jadi semuanya sumber sekunder.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-sej-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-sejarah-ilmu-q2",
+      "lessonId": "j1-sejarah-ilmu",
+      "prompt": "Apakah maksud kronologi?",
+      "choices": [
+        "Susunan peristiwa mengikut urutan masa",
+        "Kajian tentang batu dan fosil",
+        "Pendapat peribadi tentang masa lalu",
+        "Senarai nama tokoh mengikut abjad"
+      ],
+      "answer": 0,
+      "explanation": "Kronologi ialah susunan peristiwa mengikut urutan masa. Ia membantu kita memahami peristiwa mana berlaku dahulu dan mana yang menjadi akibatnya.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-sej-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-sejarah-ilmu-q3",
+      "lessonId": "j1-sejarah-ilmu",
+      "prompt": "Portugis menawan Melaka pada tahun 1511. Tahun 1511 berada dalam abad ke berapa?",
+      "choices": [
+        "Abad ke-15",
+        "Abad ke-16",
+        "Abad ke-11",
+        "Abad ke-51"
+      ],
+      "answer": 1,
+      "explanation": "Abad ke-16 merangkumi tahun 1501 hingga 1600, jadi tahun 1511 berada dalam abad ke-16. Kesilapan biasa ialah memilih abad ke-15 kerana nombor tahun bermula dengan 15.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-sej-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-sejarah-ais-q1",
+      "lessonId": "j1-sejarah-ais",
+      "prompt": "Apakah yang berlaku kepada paras laut semasa Zaman Air Batu?",
+      "choices": [
+        "Paras laut menurun kerana banyak air tersimpan sebagai ais",
+        "Paras laut naik kerana ais cair dengan cepat",
+        "Paras laut tidak berubah langsung",
+        "Laut menjadi kering sepenuhnya"
+      ],
+      "answer": 0,
+      "explanation": "Semasa Zaman Air Batu, banyak air tersimpan sebagai glasier dan kepingan ais di darat. Akibatnya paras laut menurun dan lebih banyak kawasan daratan terdedah.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-sej-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-sejarah-ais-q2",
+      "lessonId": "j1-sejarah-ais",
+      "prompt": "Semasa Zaman Air Batu, daratan yang terdedah menghubungkan Semenanjung Tanah Melayu, Sumatera, Jawa dan Borneo. Apakah nama daratan itu?",
+      "choices": [
+        "Pentas Sunda",
+        "Pentas Sahul",
+        "Tanah Tinggi Cameron",
+        "Delta Mekong"
+      ],
+      "answer": 0,
+      "explanation": "Pentas Sunda ialah daratan yang terdedah apabila paras laut rendah, lalu menghubungkan kawasan-kawasan tersebut. Pentas Sahul pula menghubungkan Australia dengan New Guinea.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-sej-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-sejarah-ais-q3",
+      "lessonId": "j1-sejarah-ais",
+      "prompt": "Apakah kesan apabila Zaman Air Batu berakhir dan suhu bumi meningkat?",
+      "choices": [
+        "Ais cair, paras laut naik dan sebahagian daratan tenggelam",
+        "Ais bertambah dan paras laut terus menurun",
+        "Semua gunung runtuh",
+        "Pentas Sunda menjadi lebih luas"
+      ],
+      "answer": 0,
+      "explanation": "Apabila suhu meningkat, glasier cair dan paras laut naik. Sebahagian besar Pentas Sunda tenggelam, lalu Semenanjung Tanah Melayu, Sumatera, Jawa dan Borneo dipisahkan oleh laut seperti hari ini.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-sej-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-sejarah-prasejarah-q1",
+      "lessonId": "j1-sejarah-prasejarah",
+      "prompt": "Pada zaman manakah manusia mula bercucuk tanam dan menternak haiwan secara tetap?",
+      "choices": [
+        "Zaman Paleolitik",
+        "Zaman Mesolitik",
+        "Zaman Neolitik",
+        "Zaman Logam"
+      ],
+      "answer": 2,
+      "explanation": "Zaman Neolitik terkenal dengan permulaan pertanian dan penternakan, sehingga manusia boleh tinggal lebih lama di satu tempat. Pada Zaman Paleolitik, manusia masih memburu dan mengumpul makanan.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-sej-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-sejarah-prasejarah-q2",
+      "lessonId": "j1-sejarah-prasejarah",
+      "prompt": "Gua Niah, salah satu tapak prasejarah yang terkenal di Malaysia, terletak di negeri mana?",
+      "choices": [
+        "Sarawak",
+        "Perak",
+        "Kelantan",
+        "Melaka"
+      ],
+      "answer": 0,
+      "explanation": "Gua Niah terletak di Sarawak dan terkenal kerana penemuan tinggalan manusia prasejarah. Perak pula terkenal dengan tapak di Lembah Lenggong.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-sej-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-sejarah-prasejarah-q3",
+      "lessonId": "j1-sejarah-prasejarah",
+      "prompt": "Artifak manakah paling sesuai dikaitkan dengan Zaman Logam?",
+      "choices": [
+        "Gendang gangsa",
+        "Kapak genggam batu yang kasar",
+        "Alat batu pebel yang dipecahkan",
+        "Beliung batu yang diasah licin"
+      ],
+      "answer": 0,
+      "explanation": "Gendang gangsa diperbuat daripada logam, jadi ia bukti Zaman Logam. Kapak genggam kasar dikaitkan dengan Paleolitik, alat batu pebel dengan Mesolitik dan beliung batu yang diasah licin dengan Neolitik.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-sej-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-sejarah-tamadun-q1",
+      "lessonId": "j1-sejarah-tamadun",
+      "prompt": "Tamadun Mesopotamia berkembang di antara dua sungai. Apakah sungai-sungai itu?",
+      "choices": [
+        "Sungai Tigris dan Sungai Euphrates",
+        "Sungai Nil dan Sungai Indus",
+        "Sungai Hwang Ho dan Sungai Yangtze",
+        "Sungai Ganges dan Sungai Indus"
+      ],
+      "answer": 0,
+      "explanation": "Mesopotamia bermaksud tanah di antara dua sungai, iaitu Sungai Tigris dan Sungai Euphrates. Sungai Nil ialah sungai Tamadun Mesir Purba.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-sej-4"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-sejarah-tamadun-q2",
+      "lessonId": "j1-sejarah-tamadun",
+      "prompt": "Apakah nama sistem tulisan bergambar yang digunakan oleh masyarakat Mesir Purba?",
+      "choices": [
+        "Hieroglif",
+        "Kuneiform",
+        "Tulisan Jawi",
+        "Abjad Rumi"
+      ],
+      "answer": 0,
+      "explanation": "Masyarakat Mesir Purba menggunakan tulisan hieroglif. Kuneiform ialah tulisan berbentuk baji daripada Tamadun Mesopotamia.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-sej-4"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-sejarah-tamadun-q3",
+      "lessonId": "j1-sejarah-tamadun",
+      "prompt": "Mohenjo-daro dan Harappa ialah bandar yang terkenal dalam tamadun yang mana?",
+      "choices": [
+        "Tamadun Indus",
+        "Tamadun Mesir Purba",
+        "Tamadun Hwang Ho",
+        "Tamadun Mesopotamia"
+      ],
+      "answer": 0,
+      "explanation": "Mohenjo-daro dan Harappa ialah bandar Tamadun Indus yang terkenal dengan perancangan jalan yang teratur dan sistem saliran.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-sej-4"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-sejarah-kajian-kes-q1",
+      "lessonId": "j1-sejarah-kajian-kes",
+      "prompt": "Apakah langkah pertama yang sesuai semasa memulakan kajian kes?",
+      "choices": [
+        "Menentukan tajuk, objektif dan persoalan kajian",
+        "Menulis kesimpulan terlebih dahulu",
+        "Menyalin laporan rakan",
+        "Membentangkan dapatan kepada kelas"
+      ],
+      "answer": 0,
+      "explanation": "Kajian kes bermula dengan tajuk, objektif dan persoalan yang jelas. Tanpanya, kita tidak tahu sumber apa yang perlu dikumpul. Kesimpulan dan pembentangan datang di akhir kajian.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-sej-5"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-sejarah-kajian-kes-q2",
+      "lessonId": "j1-sejarah-kajian-kes",
+      "prompt": "Persoalan kajian manakah paling jelas dan boleh dikaji?",
+      "choices": [
+        "Bagaimanakah Sungai Melaka mempengaruhi perdagangan di Melaka?",
+        "Ceritakan semua sejarah sungai di dunia.",
+        "Sungai itu cantik, bukan?",
+        "Apakah semua peristiwa yang pernah berlaku?"
+      ],
+      "answer": 0,
+      "explanation": "Persoalan yang baik mempunyai fokus tempat dan topik yang jelas, jadi sumber dan bukti boleh dikumpul. Pilihan lain terlalu luas atau hanya meminta pendapat.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-sej-5"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-sejarah-kajian-kes-q3",
+      "lessonId": "j1-sejarah-kajian-kes",
+      "prompt": "Antara pernyataan berikut, yang manakah fakta dan bukan pendapat?",
+      "choices": [
+        "Kesultanan Melayu Melaka diasaskan oleh Parameswara.",
+        "Melaka ialah tempat paling seronok untuk dilawati.",
+        "Sejarah ialah mata pelajaran paling mudah.",
+        "Semua pedagang pada masa itu sangat baik hati."
+      ],
+      "answer": 0,
+      "explanation": "Fakta boleh dibuktikan dengan sumber: Kesultanan Melayu Melaka diasaskan oleh Parameswara sekitar tahun 1400. Pernyataan lain ialah pendapat atau perasaan yang tidak boleh dibuktikan dengan cara yang sama.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-sej-5"
+      ],
+      "addedOn": "2026-12-12"
+    }
+  ]
+}

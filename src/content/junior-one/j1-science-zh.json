@@ -1,0 +1,561 @@
+{
+  "subjectId": "j1-science-zh",
+  "modules": [],
+  "lessons": [
+    {
+      "id": "j1-science-lab",
+      "moduleId": "j1-science-matter-earth",
+      "title": "认识科学，走进科学实验室",
+      "summary": "科学从观察和提问开始，再用有计划的实验收集证据；在实验室里正确使用仪器、遵守安全规则，才能得到可靠的结果，也保护自己和同学。",
+      "points": [
+        "科学方法 (scientific method) 的一般步骤：观察 → 提出问题 → 作出假设 (hypothesis) → 设计实验 → 收集和分析数据 → 得出结论。",
+        "公平测试 (fair test) 每次只改变一个操纵变量 (manipulated variable)，测量应变变量 (responding variable)，其他因素都保持不变 (constant variables)。",
+        "安全规则：不在实验室饮食；不可用口尝化学品；闻气味时用手把气体轻轻扇向鼻子；加热试管时管口不可对着自己或别人。",
+        "认识常用仪器：烧杯 (beaker)、试管 (test tube)、量筒 (measuring cylinder)、本生灯 (Bunsen burner)、三脚架 (tripod stand) 和铁丝网 (wire gauze)。"
+      ],
+      "terms": [
+        ["假设", "对问题作出、可以用实验检验的预测", "hypothesis"],
+        ["操纵变量", "实验中刻意改变的因素", "manipulated variable"],
+        ["应变变量", "随操纵变量改变而被观察或测量的结果", "responding variable"],
+        ["危险标志", "提醒化学品有毒、易燃或有腐蚀性等危险的符号", "hazard symbol"]
+      ],
+      "example": "研究“水温会不会影响糖溶解的快慢”时，只改变水温；水量、糖量和搅拌方式都保持相同，这样才是公平测试。",
+      "activity": "sort",
+      "minutes": 15,
+      "syllabus": ["uec-j1-sci-bio-1", "kssm-f1-sci-1"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-solutions",
+      "moduleId": "j1-science-matter-earth",
+      "title": "生活中的水与溶解",
+      "summary": "溶质 (solute) 溶解在溶剂 (solvent) 中形成均匀的溶液 (solution)；水能溶解许多物质，是生活中最常见的溶剂。溶解的快慢和能溶解多少，会受温度、搅拌和颗粒大小等因素影响。",
+      "points": [
+        "溶质 + 溶剂 → 溶液：糖是溶质，水是溶剂，糖水是溶液。溶质溶解后并没有消失，溶液的质量等于溶质和溶剂质量的总和。",
+        "盐、糖是可溶 (soluble) 物质；沙子不溶 (insoluble) 于水，与水混合形成会慢慢沉淀的悬浊液 (suspension)。",
+        "升高温度、搅拌、把固体磨成较小的颗粒，都能加快溶解速度 (rate of dissolving)；但搅拌和颗粒大小不会改变最终能溶解多少。",
+        "溶解度 (solubility) 是在一定温度下，一定量的溶剂最多能溶解的溶质的量；达到上限的溶液叫饱和溶液 (saturated solution)。多数固体的溶解度随温度升高而增大。"
+      ],
+      "terms": [
+        ["溶质", "被溶解的物质", "solute"],
+        ["溶剂", "能溶解其他物质的物质，例如水", "solvent"],
+        ["溶液", "溶质均匀分散在溶剂中形成的混合物", "solution"],
+        ["饱和溶液", "在该温度下不能再溶解更多溶质的溶液", "saturated solution"]
+      ],
+      "example": "一颗方糖放进冷水里溶解得很慢；把它压碎、改用热水并不断搅拌，很快就溶完了。",
+      "activity": "puzzle",
+      "minutes": 15,
+      "syllabus": ["uec-j1-sci-bio-7"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-plant-life",
+      "moduleId": "j1-science-life",
+      "title": "植物的一生",
+      "summary": "有花植物的一生是一个循环：种子萌发长成植株，开花后经过传粉和受精形成果实和种子，种子再通过不同方式散播，开始新的一生。",
+      "points": [
+        "大多数种子萌发 (germination) 需要三个条件：水分、适宜的温度和氧气（空气）；光照和土壤并不是萌发的必要条件。",
+        "传粉 (pollination) 是花粉从雄蕊的花药 (anther) 传到雌蕊的柱头 (stigma)，可以靠昆虫、风、水或鸟类帮忙。",
+        "受精 (fertilisation) 发生在胚珠 (ovule) 里：花粉管把雄性细胞核送到胚珠，与卵细胞结合；之后胚珠发育成种子，子房 (ovary) 发育成果实。",
+        "种子散播 (seed dispersal) 可靠风、水、动物或果实爆裂，让幼苗远离母株，减少争夺阳光、水分和养分。"
+      ],
+      "terms": [
+        ["萌发", "种子在适当条件下开始生长成幼苗", "germination"],
+        ["传粉", "花粉从花药传到柱头的过程", "pollination"],
+        ["胚珠", "子房内、受精后发育成种子的结构", "ovule"],
+        ["种子散播", "种子被带离母株的过程", "seed dispersal"]
+      ],
+      "example": "椰子的外壳由纤维组成，含大量空气，能浮在海面上，被海水带到远方的海岸后萌发。",
+      "activity": "story",
+      "minutes": 15,
+      "syllabus": ["uec-j1-sci-bio-8", "kssm-f1-sci-4"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-density-pressure",
+      "moduleId": "j1-science-physics",
+      "title": "水的密度和压强",
+      "summary": "密度 (density) 是单位体积的质量，密度 = 质量 ÷ 体积；物体在液体中是浮是沉，要比较它和液体的密度。液体内部有压强，深度越深，压强越大。",
+      "points": [
+        "密度 = 质量 ÷ 体积 (ρ = m/V)，常用单位是 g/cm³ 或 kg/m³；纯水的密度约为 1 g/cm³（1000 kg/m³）。",
+        "密度比液体小的实心物体会浮，比液体大的会沉；同一种物质切成大块或小块，密度都不变。",
+        "液体压强 (liquid pressure) 随深度 (depth) 增加而增大，而且在同一深度向各个方向都有压强。",
+        "在同一深度，密度较大的液体（例如海水）产生的压强比密度较小的液体（例如淡水）大。"
+      ],
+      "terms": [
+        ["密度", "单位体积所含的质量", "density"],
+        ["浮力", "液体对浸在其中的物体向上的托力", "buoyant force"],
+        ["液体压强", "液体对容器壁和其中物体产生的压强", "liquid pressure"]
+      ],
+      "example": "水坝 (dam) 的底部比顶部厚得多，因为越深的地方，水的压强越大。",
+      "activity": "puzzle",
+      "minutes": 15,
+      "syllabus": ["uec-j1-sci-phy-7"],
+      "addedOn": "2026-12-12"
+    }
+  ],
+  "questions": [
+    {
+      "id": "j1-science-cell-q1",
+      "lessonId": "j1-science-cell",
+      "prompt": "下列哪一种结构存在于植物细胞 (plant cell)，但动物细胞 (animal cell) 一般没有？",
+      "choices": ["细胞壁 (cell wall)", "细胞膜 (cell membrane)", "细胞核 (nucleus)", "线粒体 (mitochondrion)"],
+      "answer": 0,
+      "explanation": "细胞壁由纤维素构成，支持并保护植物细胞，动物细胞没有。细胞膜、细胞核和线粒体在两种细胞中都有——别以为植物细胞没有线粒体，它们同样需要进行呼吸作用。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-sci-bio-2", "kssm-f1-sci-2"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-cell-q2",
+      "lessonId": "j1-science-cell",
+      "prompt": "多细胞生物体的组成层次，由小到大的正确顺序是哪一项？",
+      "choices": ["细胞 → 器官 → 组织 → 系统", "细胞 → 组织 → 器官 → 系统", "组织 → 细胞 → 器官 → 系统", "细胞 → 系统 → 器官 → 组织"],
+      "answer": 1,
+      "explanation": "相似的细胞组成组织 (tissue)，不同的组织组成器官 (organ)（例如心脏），几个器官合作形成系统 (system)（例如血液循环系统）。器官由组织构成，所以组织必须排在器官前面。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-sci-bio-2", "kssm-f1-sci-2"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-cell-q3",
+      "lessonId": "j1-science-cell",
+      "prompt": "叶肉细胞含有大量叶绿体 (chloroplast)。这种结构最主要的作用是什么？",
+      "choices": ["储存水分和溶解的物质", "支持细胞并维持形状", "吸收光能进行光合作用 (photosynthesis)", "控制细胞的所有活动"],
+      "answer": 2,
+      "explanation": "叶绿体含叶绿素，能吸收光能把二氧化碳和水制成葡萄糖，所以叶肉细胞叶绿体特别多。储存水分是液泡 (vacuole) 的工作，维持形状靠细胞壁，控制细胞活动的是细胞核。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-sci-bio-2", "kssm-f1-sci-2"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-senses-q1",
+      "lessonId": "j1-science-senses",
+      "prompt": "一只猫看见老鼠跑过，立刻扑了过去。在这个例子中，刺激 (stimulus) 是什么？",
+      "choices": ["猫的眼睛", "猫腿部的肌肉", "猫扑过去的动作", "老鼠跑过（进入眼睛的光线）"],
+      "answer": 3,
+      "explanation": "刺激是环境中被感知到的变化，这里是老鼠的出现。猫的眼睛是感受器 (receptor)，腿部肌肉是效应器 (effector)，扑过去是反应 (response)。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-sci-bio-4", "kssm-f1-sci-3"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-senses-q2",
+      "lessonId": "j1-science-senses",
+      "prompt": "光线进入眼睛后，在哪一个部位成像，并由那里的感光细胞把光转换成神经信号？",
+      "choices": ["视网膜 (retina)", "角膜 (cornea)", "瞳孔 (pupil)", "虹膜 (iris)"],
+      "answer": 0,
+      "explanation": "视网膜上有感光细胞，接收光后产生神经信号，经视神经传到脑。角膜和晶状体负责折射光线，瞳孔只是让光进入的小孔，虹膜则调节瞳孔大小。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-sci-bio-4", "kssm-f1-sci-3"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-senses-q3",
+      "lessonId": "j1-science-senses",
+      "prompt": "用两根靠得很近的牙签轻触皮肤，指尖能感觉到是“两点”，手背却常常只感觉到“一点”。最合理的解释是什么？",
+      "choices": ["指尖的皮肤比较厚", "指尖皮肤里的触觉感受器比较多、比较密", "指尖离脑比较近", "指尖的血液比较多"],
+      "answer": 1,
+      "explanation": "指尖的触觉感受器 (receptor) 分布密集，两个靠近的点会刺激到不同的感受器，所以能分辨出来。皮肤厚薄、离脑远近和血液多少都不是主要原因。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-sci-bio-4", "kssm-f1-sci-3"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-reproduction-q1",
+      "lessonId": "j1-science-reproduction",
+      "prompt": "下列哪一项属于无性生殖 (asexual reproduction)？",
+      "choices": ["鸡的受精卵孵出小鸡", "马铃薯的块茎长出新植株", "精子与卵细胞结合形成受精卵", "大红花传粉后结出种子"],
+      "answer": 1,
+      "explanation": "马铃薯块茎发芽长成新植株，不需要两性生殖细胞结合，属于无性生殖（营养繁殖），新植株与母株的遗传特征相同。其他三项都经过受精，是有性生殖。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-sci-bio-5", "kssm-f1-sci-4"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-reproduction-q2",
+      "lessonId": "j1-science-reproduction",
+      "prompt": "人类的受精 (fertilisation) 通常发生在女性生殖系统的哪个部位？",
+      "choices": ["卵巢 (ovary)", "子宫 (uterus)", "输卵管 (fallopian tube)", "阴道 (vagina)"],
+      "answer": 2,
+      "explanation": "卵巢排出卵细胞后，卵进入输卵管，受精通常在输卵管内发生。受精卵一边分裂一边移动到子宫，再在子宫内壁着床发育。很多人误以为受精发生在子宫。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-sci-bio-5", "kssm-f1-sci-4"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-reproduction-q3",
+      "lessonId": "j1-science-reproduction",
+      "prompt": "子宫里的胎儿主要通过什么从母体获得氧气和养分？",
+      "choices": ["胎盘 (placenta) 和脐带 (umbilical cord)", "胎儿用自己的肺呼吸羊水中的氧气", "母亲的血液直接流进胎儿体内", "羊水 (amniotic fluid) 提供全部养分"],
+      "answer": 0,
+      "explanation": "氧气和养分在胎盘中从母亲的血液扩散到胎儿的血液，再经脐带送到胎儿；两者的血液并不直接混合。胎儿的肺出生后才开始呼吸，羊水的主要作用是缓冲和保护。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-sci-bio-5", "kssm-f1-sci-4"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-diversity-q1",
+      "lessonId": "j1-science-diversity",
+      "prompt": "下列哪一种动物属于哺乳类 (mammal)？",
+      "choices": ["鲨鱼 (shark)", "企鹅 (penguin)", "海龟 (sea turtle)", "鲸 (whale)"],
+      "answer": 3,
+      "explanation": "鲸用肺呼吸、胎生并用乳汁哺育幼鲸，所以是哺乳类，虽然它生活在海里、外形像鱼。鲨鱼是鱼类，企鹅是鸟类，海龟是爬行类。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-sci-bio-6"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-diversity-q2",
+      "lessonId": "j1-science-diversity",
+      "prompt": "使用二歧分类键 (dichotomous key) 时，每一步的做法是什么？",
+      "choices": ["把生物按体型由大到小排列", "根据一个特征把生物分成两组", "按生物的生活地点随意分组", "一次比较生物的所有特征"],
+      "answer": 1,
+      "explanation": "二歧分类键每一步只问一个可观察的特征（例如“有没有脚？”），把生物分成“有”和“没有”两组，一步步缩小范围直到认出生物。“二歧”就是一分为二的意思。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-sci-bio-6"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-diversity-q3",
+      "lessonId": "j1-science-diversity",
+      "prompt": "某农场多年来一直使用同一种杀虫剂，害虫却越来越难杀死。最合理的解释是什么？",
+      "choices": ["害虫为了活下去，主动让自己的身体产生抗药性", "害虫学会避开杀虫剂，并把这个习惯教给后代", "族群中原本就有少数抗药个体，它们存活并繁殖，抗药个体的比例逐代增加", "杀虫剂放久了，全部失效"],
+      "answer": 2,
+      "explanation": "这是自然选择 (natural selection)：变异早已存在，杀虫剂杀死不抗药的个体，抗药个体留下更多后代，族群中抗药的比例越来越高。个体不能因为“需要”就主动改变遗传特征，学来的习惯也不会遗传。",
+      "difficulty": 3,
+      "syllabus": ["uec-j1-sci-bio-6"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-matter-q1",
+      "lessonId": "j1-science-matter",
+      "prompt": "下列哪一项描述的是物质的化学性质 (chemical property)？",
+      "choices": ["铜能导电", "冰在 0 °C 熔化", "铁在潮湿的空气中会生锈", "糖能溶于水"],
+      "answer": 2,
+      "explanation": "生锈时铁和氧气、水发生反应，生成了新物质（铁锈），所以“会生锈”是化学性质。导电、熔点和溶于水都不产生新物质，属于物理性质 (physical property)。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-sci-phy-1", "kssm-f1-sci-5"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-matter-q2",
+      "lessonId": "j1-science-matter",
+      "prompt": "物质 (matter) 是有质量并占据空间的东西。下列哪一项不是物质？",
+      "choices": ["空气", "光", "水", "木头"],
+      "answer": 1,
+      "explanation": "光是一种能量，没有质量，也不占据空间，所以不是物质。空气虽然看不见，但有质量、会占据空间（例如能把气球撑大），所以空气是物质。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-sci-phy-1", "kssm-f1-sci-5"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-matter-q3",
+      "lessonId": "j1-science-matter",
+      "prompt": "电线的芯用铜制成，外层却包着塑料。这是为什么？",
+      "choices": ["铜是电的良导体，塑料是绝缘体，可防止触电", "塑料是电的良导体，铜能保护塑料", "铜比塑料轻，方便搬运", "塑料比铜更能导热，使电线不会发热"],
+      "answer": 0,
+      "explanation": "铜导电性好，让电流通过；塑料是绝缘体 (insulator)，包在外面可以防止人触电和电线短路。材料的用途由它的性质决定。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-sci-phy-1", "kssm-f1-sci-5"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-measurement-q1",
+      "lessonId": "j1-science-measurement",
+      "prompt": "质量 (mass) 的国际单位 (SI unit) 是什么？",
+      "choices": ["克 (g)", "牛顿 (N)", "升 (L)", "千克 (kg)"],
+      "answer": 3,
+      "explanation": "质量的 SI 单位是千克 (kilogram)。克也是质量单位，但不是 SI 基本单位；牛顿是力（包括重量）的单位；升是体积单位。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-sci-phy-2", "kssm-f1-sci-1"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-measurement-q2",
+      "lessonId": "j1-science-measurement",
+      "prompt": "用量筒 (measuring cylinder) 读取水的体积时，正确的做法是哪一项？",
+      "choices": ["从上方往下看，读液面边缘最高处", "把量筒举到眼前并稍微倾斜再读数", "把量筒放在平稳的桌面上，眼睛与凹液面最低点在同一水平线上读数", "从下方往上看，读凹液面最低点"],
+      "answer": 2,
+      "explanation": "水在量筒中形成向下凹的弯月面 (meniscus)，应读最低点；量筒要放平，眼睛与液面同高，才能避免视差 (parallax error)。从上或从下斜看，读数都会偏差。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-sci-phy-2", "kssm-f1-sci-1"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-measurement-q3",
+      "lessonId": "j1-science-measurement",
+      "prompt": "一名宇航员从地球到了月球。与在地球上相比，宇航员的质量 (mass) 和重量 (weight) 有什么变化？",
+      "choices": ["质量和重量都变小", "质量不变，重量变小", "质量变小，重量不变", "质量和重量都不变"],
+      "answer": 1,
+      "explanation": "质量是物体所含物质的多少，不会因地点改变；重量是物体受到的重力，月球的重力约为地球的六分之一，所以重量变小。日常说“重多少公斤”其实是在说质量。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-sci-phy-2", "kssm-f1-sci-1"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-rocks-water-q1",
+      "lessonId": "j1-science-rocks-water",
+      "prompt": "石灰岩 (limestone) 在地底受到高温和高压作用，变成了大理岩 (marble)。大理岩属于哪一类岩石？",
+      "choices": ["沉积岩 (sedimentary rock)", "变质岩 (metamorphic rock)", "火成岩 (igneous rock)", "岩浆 (magma)"],
+      "answer": 1,
+      "explanation": "原有的岩石在高温高压下改变结构而形成的岩石叫变质岩。石灰岩本身是沉积岩，但变成大理岩后就不再是沉积岩；火成岩由岩浆冷却形成，而岩浆是熔融物质，不是一类岩石。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-sci-bio-3", "kssm-f1-sci-9"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-rocks-water-q2",
+      "lessonId": "j1-science-rocks-water",
+      "prompt": "科学家最常在哪一类岩石中找到化石 (fossil)？",
+      "choices": ["火成岩", "变质岩", "沉积岩"],
+      "answer": 2,
+      "explanation": "沉积岩由泥沙一层层堆积、压实而成，生物遗骸可以被埋在层中保存下来。火成岩由高温岩浆冷却而成，变质岩经历高温高压，化石大多已被破坏。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-sci-bio-3", "kssm-f1-sci-9"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-rocks-water-q3",
+      "lessonId": "j1-science-rocks-water",
+      "prompt": "大树的根长进岩石的裂缝里，越长越粗，最后把岩石撑裂。这属于哪一种作用？",
+      "choices": ["生物风化 (biological weathering)", "化学风化 (chemical weathering)", "侵蚀 (erosion)", "沉积 (deposition)"],
+      "answer": 0,
+      "explanation": "生物的活动使岩石在原地破碎，属于生物风化。化学风化是岩石成分发生化学变化（例如被酸雨溶解）；侵蚀是风、水把碎屑搬走；沉积是碎屑堆积下来。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-sci-bio-3", "kssm-f1-sci-9"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-sound-q1",
+      "lessonId": "j1-science-sound",
+      "prompt": "在没有空气的太空中，两名宇航员如果不用无线电，就无法直接听到对方说话。为什么？",
+      "choices": ["太空太冷，声带无法振动", "声音需要介质 (medium) 传播，真空中没有介质", "真空中声音传得太快，耳朵来不及听", "真空中声音的音调太高，人耳听不到"],
+      "answer": 1,
+      "explanation": "声音是振动通过介质（固体、液体或气体）传递的，真空 (vacuum) 中没有粒子可以传递振动，所以声音无法传播。宇航员靠无线电波通话，无线电波不需要介质。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-sci-phy-3"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-sound-q2",
+      "lessonId": "j1-science-sound",
+      "prompt": "用更大的力敲同一面鼓，鼓声变得更响。主要原因是什么？",
+      "choices": ["鼓面振动的频率 (frequency) 变大", "鼓面每秒振动的次数变少", "鼓面振动的振幅 (amplitude) 变大", "声音在空气中传播得更快"],
+      "answer": 2,
+      "explanation": "响度 (loudness) 由振幅决定：用力越大，鼓面偏离原位越远，振幅越大，声音越响。频率决定的是音调高低；声音在空气中的速度不会因敲得更用力而改变。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-sci-phy-3"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-sound-q3",
+      "lessonId": "j1-science-sound",
+      "prompt": "声音进入耳朵后，振动传递的正确顺序是哪一项？",
+      "choices": ["外耳道 → 鼓膜 → 听小骨 → 耳蜗 → 听觉神经", "外耳道 → 听小骨 → 鼓膜 → 耳蜗 → 听觉神经", "外耳道 → 耳蜗 → 鼓膜 → 听小骨 → 听觉神经", "外耳道 → 鼓膜 → 耳蜗 → 听小骨 → 听觉神经"],
+      "answer": 0,
+      "explanation": "声波经外耳道使鼓膜 (eardrum) 振动，中耳的听小骨 (ossicles) 把振动放大并传到内耳的耳蜗 (cochlea)，耳蜗把振动转成神经信号，由听觉神经送到脑。鼓膜在外耳与中耳之间，所以先于听小骨。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-sci-phy-3"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-force-pressure-q1",
+      "lessonId": "j1-science-force-pressure",
+      "prompt": "同一块长方体砖头分别平放、侧放和竖放在沙地上。哪一种放法对沙地的压强 (pressure) 最大？",
+      "choices": ["平放（接触面积最大）", "侧放", "竖放（接触面积最小）", "三种放法压强一样"],
+      "answer": 2,
+      "explanation": "三种放法砖头的重量（压力）都一样，根据压强 = 力 ÷ 面积 (P = F/A)，接触面积越小，压强越大，所以竖放时砖头陷得最深。“压力一样所以压强一样”是常见误解。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-sci-phy-4"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-force-pressure-q2",
+      "lessonId": "j1-science-force-pressure",
+      "prompt": "一个箱子重 600 N，底面积是 0.2 m²。箱子对地面的压强是多少？",
+      "choices": ["120 Pa", "300 Pa", "30 Pa", "3000 Pa"],
+      "answer": 3,
+      "explanation": "P = F ÷ A = 600 N ÷ 0.2 m² = 3000 N/m² = 3000 Pa (pascal)。120 Pa 是误把力和面积相乘 (600 × 0.2) 得到的。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-sci-phy-4"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-force-pressure-q3",
+      "lessonId": "j1-science-force-pressure",
+      "prompt": "双层巴士把引擎、油箱等较重的部件装在车身底部。这样设计主要是为了什么？",
+      "choices": ["提高重心，让车更稳", "降低重心 (centre of gravity)，让车转弯时不容易翻倒", "让车跑得更快", "减小车身的总重量"],
+      "answer": 1,
+      "explanation": "重心越低，车身倾斜时越不容易翻倒，稳度 (stability) 越高。提高重心会使车更不稳；把重物放在底部并不会减轻总重量，也不是为了提高速度。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-sci-phy-4"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-space-q1",
+      "lessonId": "j1-science-space",
+      "prompt": "地球上出现昼夜交替 (day and night) 的原因是什么？",
+      "choices": ["地球绕太阳公转 (revolution)", "月球绕地球运行", "地球绕地轴自转 (rotation)", "太阳绕地球运行"],
+      "answer": 2,
+      "explanation": "地球约每 24 小时自转一周，面向太阳的一面是白天，背向太阳的一面是黑夜。公转一周约 365.25 天，与四季变化有关，不是昼夜的原因；太阳并不是绕地球运行。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-sci-phy-5"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-space-q2",
+      "lessonId": "j1-science-space",
+      "prompt": "我们看到的月亮有时是满月，有时是弯月。月相 (phases of the Moon) 变化的原因是什么？",
+      "choices": ["地球的影子每天挡住月球的不同部分", "月球自己发出的光有时强、有时弱", "云层遮住了月球的一部分", "月球反射太阳光，它绕地球运行时，我们看到被照亮部分的多少在改变"],
+      "answer": 3,
+      "explanation": "月球本身不发光，总有一半被太阳照亮。月球绕地球运行时位置改变，我们从地球看到的亮面多少不同，形成月相。地球影子挡住月球是月食 (lunar eclipse)，只在少数时候发生，不是每天月相变化的原因。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-sci-phy-5"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-space-q3",
+      "lessonId": "j1-science-space",
+      "prompt": "下列天体系统按由小到大排列，哪一项正确？",
+      "choices": ["地球 → 太阳系 → 银河系 (Milky Way) → 宇宙", "地球 → 银河系 → 太阳系 → 宇宙", "太阳系 → 地球 → 银河系 → 宇宙", "地球 → 太阳系 → 宇宙 → 银河系"],
+      "answer": 0,
+      "explanation": "地球是绕太阳运行的行星之一；太阳系 (solar system) 只是银河系中数千亿颗恒星的其中一个系统；宇宙 (universe) 中又有数量极多的星系 (galaxy)。所以银河系比太阳系大，宇宙包含一切星系。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-sci-phy-6"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-lab-q1",
+      "lessonId": "j1-science-lab",
+      "prompt": "用本生灯 (Bunsen burner) 加热试管里的液体时，下列哪一种做法是正确的？",
+      "choices": ["把试管装满液体，节省加热次数", "用试管夹夹住试管，管口朝向没有人的方向，并轻轻摇动使受热均匀", "管口对着自己，方便观察液体变化", "用手直接拿着试管靠近火焰"],
+      "answer": 1,
+      "explanation": "液体受热可能突然沸腾喷出，所以管口不可对着任何人，液体不宜超过试管的三分之一，并要用试管夹 (test tube holder) 和轻摇试管使受热均匀。用手拿会烫伤，装满液体容易溢出。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-sci-bio-1", "kssm-f1-sci-1"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-lab-q2",
+      "lessonId": "j1-science-lab",
+      "prompt": "小明想研究“光照多少会不会影响豆苗的生长”。在这个实验中，操纵变量 (manipulated variable) 是什么？",
+      "choices": ["豆苗长高了多少", "每天的浇水量", "光照的多少", "花盆里泥土的种类"],
+      "answer": 2,
+      "explanation": "操纵变量是实验者刻意改变的因素，这里是光照的多少。豆苗长高了多少是应变变量 (responding variable)；浇水量和泥土种类必须保持不变 (constant variables)，测试才公平。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-sci-bio-1", "kssm-f1-sci-1"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-lab-q3",
+      "lessonId": "j1-science-lab",
+      "prompt": "做实验时，不小心把化学溶液溅到手上。首先应该怎么做？",
+      "choices": ["立刻用大量清水冲洗，并马上报告老师", "用纸巾擦干就继续做实验", "涂上另一种化学品来中和它", "等实验做完后再处理"],
+      "answer": 0,
+      "explanation": "大量清水能尽快稀释并冲走化学品，减少伤害；老师知道后才能进一步处理。擦干不能去除已沾上的化学品，自己乱涂别的化学品可能产生更危险的反应，拖延只会加重伤害。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-sci-bio-1", "kssm-f1-sci-1"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-solutions-q1",
+      "lessonId": "j1-science-solutions",
+      "prompt": "把 5 g 盐完全溶解在 100 g 水中，得到的盐水质量是多少？",
+      "choices": ["100 g", "95 g", "105 g", "5 g"],
+      "answer": 2,
+      "explanation": "盐溶解后只是分散在水中，并没有消失，所以溶液质量 = 溶质 + 溶剂 = 5 g + 100 g = 105 g。以为盐“不见了”而选 100 g 是常见误解。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-sci-bio-7"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-solutions-q2",
+      "lessonId": "j1-science-solutions",
+      "prompt": "下列哪一种做法会使砂糖溶解得更慢？",
+      "choices": ["改用热水", "不断搅拌", "把砂糖磨成糖粉", "先把水放进冰箱冷却"],
+      "answer": 3,
+      "explanation": "温度越低，粒子运动越慢，糖溶解得越慢。用热水、搅拌和把糖磨细（增加表面积）都会加快溶解速度。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-sci-bio-7"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-solutions-q3",
+      "lessonId": "j1-science-solutions",
+      "prompt": "室温下的一杯糖水已经饱和，杯底还有一些糖粒溶不掉。下列哪一种做法能让杯底的糖继续溶解？",
+      "choices": ["用力搅拌更久", "加热这杯糖水", "再加入更多糖", "把糖水放进冰箱"],
+      "answer": 1,
+      "explanation": "糖的溶解度 (solubility) 随温度升高而增大，加热后同样的水能溶解更多糖（加水也可以）。饱和溶液 (saturated solution) 搅拌再久也不能多溶解；再加糖只会沉在杯底；冷却会使溶解度变小。",
+      "difficulty": 3,
+      "syllabus": ["uec-j1-sci-bio-7"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-plant-life-q1",
+      "lessonId": "j1-science-plant-life",
+      "prompt": "四组绿豆种子放在不同环境中：A 组放在干棉花上，室温；B 组放在湿棉花上，室温；C 组放在湿棉花上，放进冰箱（约 4 °C）；D 组完全浸在煮沸后冷却、表面盖着一层油的水中，室温。几天后哪一组最可能萌发？",
+      "choices": ["A 组", "B 组", "C 组", "D 组"],
+      "answer": 1,
+      "explanation": "种子萌发 (germination) 需要水分、适宜温度和氧气。只有 B 组三项都具备。A 组缺水；C 组温度太低；D 组的水煮沸后溶解的氧气被赶走，油层又阻止空气进入，所以缺氧。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-sci-bio-8", "kssm-f1-sci-4"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-plant-life-q2",
+      "lessonId": "j1-science-plant-life",
+      "prompt": "关于有花植物的传粉 (pollination) 和受精 (fertilisation)，下列哪一项说法正确？",
+      "choices": ["先受精，后传粉；受精后花瓣发育成果实", "先传粉，后受精；受精后子房发育成果实，胚珠发育成种子", "先传粉，后受精；受精后子房发育成种子，胚珠发育成果实", "传粉和受精是同一件事"],
+      "answer": 1,
+      "explanation": "花粉先落到柱头上（传粉），再长出花粉管把雄性细胞核送进胚珠与卵细胞结合（受精）。之后子房 (ovary) 发育成果实，里面的胚珠 (ovule) 发育成种子；花瓣通常会凋谢。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-sci-bio-8", "kssm-f1-sci-4"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-plant-life-q3",
+      "lessonId": "j1-science-plant-life",
+      "prompt": "下列哪一种植物的果实或种子主要靠风来散播 (seed dispersal)？",
+      "choices": ["红毛丹 (rambutan)", "鬼针草 (Bidens)", "凤仙花 (balsam)", "蒲公英 (dandelion)"],
+      "answer": 3,
+      "explanation": "蒲公英的果实很轻，顶端有像降落伞的绒毛，能被风吹到远处。红毛丹果肉多汁、颜色鲜艳，靠动物吃后散播；鬼针草带倒钩，钩在动物毛皮或衣服上散播；凤仙花果实成熟后会爆裂，把种子弹出去。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-sci-bio-8", "kssm-f1-sci-4"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-density-pressure-q1",
+      "lessonId": "j1-science-density-pressure",
+      "prompt": "一块石头的质量是 60 g，体积是 20 cm³。它的密度 (density) 是多少？",
+      "choices": ["3 g/cm³", "1200 g/cm³", "0.33 g/cm³", "40 g/cm³"],
+      "answer": 0,
+      "explanation": "密度 = 质量 ÷ 体积 = 60 g ÷ 20 cm³ = 3 g/cm³。1200 是把两数相乘，0.33 是把体积除以质量，40 是两数相减，都用错了公式。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-sci-phy-7"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-density-pressure-q2",
+      "lessonId": "j1-science-density-pressure",
+      "prompt": "一根蜡烛（密度约 0.9 g/cm³）浮在水面上。把它切成大小不同的两段再放进水里，会怎样？",
+      "choices": ["大的一段沉下去，小的一段浮着", "两段都会沉下去", "两段都会浮着", "两段的密度都变小，浮得比原来更高"],
+      "answer": 2,
+      "explanation": "密度是物质本身的性质，切开后每一段的密度仍约为 0.9 g/cm³，比水的 1 g/cm³ 小，所以两段都会浮。浮沉看的是密度，不是物体的大小或轻重。",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-sci-phy-7"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-science-density-pressure-q3",
+      "lessonId": "j1-science-density-pressure",
+      "prompt": "在一个装满水的高塑料瓶侧面，从上到下开了三个同样大小的小孔。哪一个孔流出的水速度最快、水柱最有力？",
+      "choices": ["最上面的孔", "中间的孔", "最下面的孔", "三个孔一样"],
+      "answer": 2,
+      "explanation": "液体压强 (liquid pressure) 随深度增加而增大。最下面的孔离水面最深，受到的压强最大，所以水喷出的速度最快。这也是水坝底部要建得比顶部厚的原因。",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-sci-phy-7"],
+      "addedOn": "2026-12-12"
+    }
+  ]
+}

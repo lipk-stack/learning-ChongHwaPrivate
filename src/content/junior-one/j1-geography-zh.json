@@ -1,0 +1,223 @@
+{
+  "subjectId": "j1-geography-zh",
+  "modules": [],
+  "lessons": [],
+  "questions": [
+    {
+      "id": "j1-geo-map-q1",
+      "lessonId": "j1-geo-map",
+      "prompt": "一幅地图的比例尺是 1:50 000。图上 4 厘米代表实际距离多少？",
+      "choices": [
+        "2 公里",
+        "20 公里",
+        "200 米",
+        "0.2 公里"
+      ],
+      "answer": 0,
+      "explanation": "4 厘米 × 50 000 = 200 000 厘米。100 000 厘米 = 1 公里，所以 200 000 厘米 = 2 公里。选 20 公里或 200 米都是单位换算出错。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-geo-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geo-map-q2",
+      "lessonId": "j1-geo-map",
+      "prompt": "在等高线地图上，等高线排列得越密，表示什么？",
+      "choices": [
+        "坡度越陡",
+        "坡度越平缓",
+        "海拔一定越低",
+        "那里一定有河流"
+      ],
+      "answer": 0,
+      "explanation": "等高线越密，表示在较短的水平距离内高度变化越大，所以坡度越陡；等高线稀疏则表示坡度平缓。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-geo-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geo-map-q3",
+      "lessonId": "j1-geo-map",
+      "prompt": "吉隆坡位于新加坡的哪一个方向？",
+      "choices": [
+        "西北",
+        "东北",
+        "东南",
+        "西南"
+      ],
+      "answer": 0,
+      "explanation": "吉隆坡在新加坡的北边，而且偏西，所以是在新加坡的西北方。反过来说，新加坡位于吉隆坡的东南方。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-geo-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geo-physical-q1",
+      "lessonId": "j1-geo-physical",
+      "prompt": "马来西亚的最高峰是哪一座山？",
+      "choices": [
+        "京那巴鲁山（神山）",
+        "大汉山",
+        "金马仑高原",
+        "云顶高原"
+      ],
+      "answer": 0,
+      "explanation": "位于沙巴的京那巴鲁山（神山）是马来西亚的最高峰。大汉山是马来西亚半岛的最高峰，但比京那巴鲁山矮。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-geo-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geo-physical-q2",
+      "lessonId": "j1-geo-physical",
+      "prompt": "纵贯马来西亚半岛、被称为半岛“脊梁”的主要山脉是哪一条？",
+      "choices": [
+        "蒂迪旺沙山脉",
+        "克罗克山脉",
+        "喜马拉雅山脉",
+        "阿尔卑斯山脉"
+      ],
+      "answer": 0,
+      "explanation": "蒂迪旺沙山脉由北向南贯穿马来西亚半岛中部，把半岛分成东西两边。克罗克山脉在沙巴，喜马拉雅山脉和阿尔卑斯山脉都不在马来西亚。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-geo-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geo-physical-q3",
+      "lessonId": "j1-geo-physical",
+      "prompt": "每年约11月至3月吹东北季风时，马来西亚半岛哪一个地区的降雨特别多？",
+      "choices": [
+        "半岛东海岸，如吉兰丹和登嘉楼",
+        "半岛西海岸，如雪兰莪",
+        "马六甲海峡沿岸",
+        "半岛西北部的玻璃市"
+      ],
+      "answer": 0,
+      "explanation": "东北季风从南中国海吹来，带来大量水汽，首先抵达半岛东海岸，所以吉兰丹、登嘉楼和彭亨东部在这段时期雨量特别多，有时还会发生水灾。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-geo-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geo-population-q1",
+      "lessonId": "j1-geo-population",
+      "prompt": "某地区面积为 200 平方公里，人口有 50 000 人。这个地区的人口密度是多少？",
+      "choices": [
+        "250 人/平方公里",
+        "25 人/平方公里",
+        "4 人/平方公里",
+        "10 000 000 人/平方公里"
+      ],
+      "answer": 0,
+      "explanation": "人口密度 = 人口 ÷ 面积 = 50 000 ÷ 200 = 250 人/平方公里。如果把面积和人口相乘，或者用面积除以人口，都会得到错误答案。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-geo-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geo-population-q2",
+      "lessonId": "j1-geo-population",
+      "prompt": "马来西亚半岛哪一个地区人口最稠密？",
+      "choices": [
+        "西海岸，如巴生谷一带",
+        "中部的高山地区",
+        "沙巴内陆山区",
+        "砂拉越内陆雨林"
+      ],
+      "answer": 0,
+      "explanation": "半岛西海岸地势较平坦，交通发达，工商业和服务业集中，就业机会多，所以人口稠密，巴生谷就是典型例子。山区和内陆雨林交通不便，人口较稀少。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-geo-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geo-population-q3",
+      "lessonId": "j1-geo-population",
+      "prompt": "下列哪一项最能说明城市聚落的特点？",
+      "choices": [
+        "人口密集，以工商业和服务业为主",
+        "人口稀少，以种稻和捕鱼为主",
+        "没有任何道路和公共设施",
+        "居民全部从事采矿业"
+      ],
+      "answer": 0,
+      "explanation": "城市聚落人口密集，主要经济活动是工业、商业和服务业，交通和公共设施也比较完善。以农业、渔业为主、人口较少的通常是乡村聚落。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-geo-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geo-economy-q1",
+      "lessonId": "j1-geo-economy",
+      "prompt": "下列哪一项活动属于第一产业？",
+      "choices": [
+        "渔民出海捕鱼",
+        "工厂生产汽车",
+        "老师在学校教书",
+        "银行职员办理贷款"
+      ],
+      "answer": 0,
+      "explanation": "第一产业直接从自然界获取资源，如农业、渔业、林业和采矿业，所以捕鱼属于第一产业。生产汽车属于第二产业，教书和银行服务属于第三级产业。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-geo-4"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geo-economy-q2",
+      "lessonId": "j1-geo-economy",
+      "prompt": "油棕果被送到工厂提炼成食用油，这项活动属于哪一级产业？",
+      "choices": [
+        "第一产业",
+        "第二产业",
+        "第三级产业",
+        "不属于任何产业"
+      ],
+      "answer": 1,
+      "explanation": "把原料加工成产品属于第二产业（加工制造业）。种植油棕和收割果实才属于第一产业，把食用油运送和售卖给顾客则属于第三级产业。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-geo-4"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geo-economy-q3",
+      "lessonId": "j1-geo-economy",
+      "prompt": "锡矿从开采到出口，下列哪一个排序是正确的？",
+      "choices": [
+        "开采锡矿（第一）→ 冶炼成锡锭（第二）→ 用船运出口（第三）",
+        "冶炼成锡锭（第一）→ 开采锡矿（第二）→ 用船运出口（第三）",
+        "用船运出口（第一）→ 开采锡矿（第二）→ 冶炼成锡锭（第三）",
+        "开采锡矿（第三）→ 冶炼成锡锭（第二）→ 用船运出口（第一）"
+      ],
+      "answer": 0,
+      "explanation": "开采是直接取得自然资源，属第一产业；冶炼是加工，属第二产业；运输出口是提供服务，属第三级产业。三者通过供应链连接起来。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-geo-4"
+      ],
+      "addedOn": "2026-12-12"
+    }
+  ]
+}
