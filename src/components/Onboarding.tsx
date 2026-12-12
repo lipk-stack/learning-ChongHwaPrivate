@@ -47,7 +47,7 @@ export function Onboarding() {
             <>
               <p className="eyebrow">你的学习空间</p>
               <h1 id="onboarding-title">欢迎来到知行伴学</h1>
-              <p>这是为隆中华初一课程准备的私人学习空间，也保留小六衔接复习。先告诉我该怎么称呼你。</p>
+              <p>这是为隆中华初中课程准备的私人学习空间，从初一开始。先告诉我该怎么称呼你。</p>
               <label className="field-label" htmlFor="student-name">你的名字或昵称</label>
               <input
                 id="student-name"

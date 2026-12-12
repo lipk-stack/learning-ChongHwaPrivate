@@ -8,8 +8,11 @@ guide the same day**, and the validator refuses a lesson without one.
 
 Hosting: Cloudflare Pages project `highschool-tutor` (https://highschool-tutor.pages.dev) is connected to this repository and
 builds `main` with `npm run build` into `dist` (Node 22). A commit to `main` that passes the checks goes live in a
-few minutes; other branches get a preview address. The old Netlify site (`netlify.toml`) still builds `main` too
-until it is retired.
+few minutes; other branches get a preview address. Netlify is no longer used for this app.
+
+The app is **high school only**, starting with Junior One. Never add Primary 6 / Standard Six (小六), primary-school
+exam or entrance-test material: the validator refuses a `src/content/bridge` folder and any curriculum stage other
+than `junior-one`.
 
 ## Where things go
 
@@ -147,6 +150,8 @@ option must be valid arithmetic that does not equal 24 (the validator computes t
   The validator rejects Chinese characters in the non-Chinese subjects.
 - Accuracy first: one clearly correct answer, no trick wording, facts checked against the syllabus map
   (`docs/SYLLABUS_MAP.md`) or a reliable source. Work every maths item out before writing it.
+- Level: high school only (Junior One for now). Revising an earlier idea is fine only when a Junior One lesson
+  needs it, written as part of that lesson, never as a separate primary-school set.
 - Age: written for a 12–13-year-old Junior One student. Original wording; never copy a textbook or past paper.
 - Coverage: prefer lessons and syllabus codes with the fewest questions. The check below prints counts.
 

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { lessonRefs, getLesson, subjects } from '../data/curriculum';
 import { contentFiles, toKnowledgeCheck } from '../data/content';
-import { bridgePassages, bridgeSubjects, games } from '../data/practice';
+import { games } from '../data/practice';
 import { buildDailyPlan } from '../lib/mastery';
 import { defaultProgress } from '../lib/storage';
 
@@ -37,8 +37,8 @@ describe('daily content files', () => {
     expect(slots.size).toBeGreaterThanOrEqual(3);
   });
 
-  it('keeps Junior One subjects ahead of the Primary 6 bridge', () => {
-    expect(subjects[0].stage).toBe('junior-one');
+  it('covers high school only, starting with Junior One', () => {
+    subjects.forEach((subject) => expect(subject.stage, subject.id).toBe('junior-one'));
     const plan = buildDailyPlan(structuredClone(defaultProgress), 4, new Date('2026-12-13T09:00:00+08:00'));
     expect(plan).toHaveLength(4);
     plan.forEach((entry) => expect(entry.subject.stage).toBe('junior-one'));
@@ -46,15 +46,10 @@ describe('daily content files', () => {
   });
 });
 
-describe('bridge bank and games', () => {
-  it('carries the Primary 6 question bank and reading passages', () => {
-    const total = bridgeSubjects.reduce((sum, subject) => sum + subject.items.length, 0);
-    expect(total).toBe(283);
-    expect(bridgePassages).toHaveLength(4);
-    for (const item of [...bridgeSubjects.flatMap((subject) => subject.items), ...bridgePassages.flatMap((passage) => passage.items)]) {
-      if (item.choices) expect(item.choices.some((choice) => choice.id === item.answerId), item.id).toBe(true);
-      else expect(item.accept?.length, item.id).toBeGreaterThan(0);
-    }
+describe('games', () => {
+  it('ties every game to a Junior One subject', () => {
+    const subjectIds = new Set(subjects.map((subject) => subject.id));
+    games.forEach((game) => expect(subjectIds.has(game.subjectId), game.id).toBe(true));
   });
 
   it('loads the sprint games with one right answer per round', () => {

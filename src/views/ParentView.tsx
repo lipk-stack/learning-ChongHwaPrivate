@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react';
 import { ArrowRightLeft, CheckCircle2, ClipboardCopy, Download, Eye, EyeOff, FileUp, LockKeyhole, MessageCircleQuestion, ShieldCheck, Trash2 } from 'lucide-react';
-import { getCurriculumStats } from '../data/curriculum';
+import { getCurriculumStats, lessonsById } from '../data/curriculum';
 import { exportSnapshot, parseSnapshot } from '../lib/storage';
 import { createTransferLink, downloadSnapshot } from '../lib/sync';
 import { useApp } from '../state/AppContext';
@@ -58,8 +58,8 @@ export function ParentView() {
       </header>
 
       <section className="stat-grid" aria-label="学习概况">
-        <div className="stat-card"><strong>{progress.diagnosticCompleted ? `${progress.diagnosticScore}%` : '未完成'}</strong><small>入学能力诊断</small></div>
-        <div className="stat-card"><strong>{progress.completedLessonIds.length}</strong><small>已完成课程</small></div>
+        <div className="stat-card"><strong>{stats.juniorOneLessons}</strong><small>初一课文已上线</small></div>
+        <div className="stat-card"><strong>{progress.completedLessonIds.filter((id) => lessonsById.has(id)).length}</strong><small>已完成课程</small></div>
         <div className="stat-card"><strong>{progress.streak}</strong><small>连续学习天数</small></div>
         <div className="stat-card"><strong>{stats.juniorOneSubjects}</strong><small>初一科目已建档</small></div>
       </section>

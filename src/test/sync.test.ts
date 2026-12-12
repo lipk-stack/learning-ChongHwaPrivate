@@ -8,7 +8,7 @@ const snapshot: AppSnapshot = {
   exportedAt: '2026-07-18T08:00:00.000Z',
   deviceName: 'Test laptop',
   profile: { ...defaultProfile, name: '小华', setupComplete: true },
-  progress: { ...defaultProgress, xp: 42, completedLessonIds: ['entrance-math-fractions'] },
+  progress: { ...defaultProgress, xp: 42, completedLessonIds: ['j1-sample-lesson'] },
 };
 
 describe('free device transfer', () => {

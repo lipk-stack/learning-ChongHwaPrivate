@@ -264,28 +264,14 @@ for (const file of existsSync(gamesDir) ? readdirSync(gamesDir).filter((name) =>
   gameTotals[game.id] = game.rounds?.length ?? 0;
 }
 
-// ---- Primary 6 bridge bank ----
-const bankPath = join(contentDir, 'bridge', 'primary6-bank.json');
-let bankCount = 0;
-if (existsSync(bankPath)) {
-  const bank = readJson(bankPath);
-  const bankIds = new Set();
-  const checkBankQuestion = (at, question) => {
-    if (bankIds.has(question.id)) err(at, `duplicate bank id ${question.id}`);
-    bankIds.add(question.id);
-    if (!isText(question.prompt)) err(at, 'prompt is required');
-    if (question.type === 'mcq') {
-      if (!Array.isArray(question.choices) || !Number.isInteger(question.answer) || question.answer < 0 || question.answer >= question.choices.length) err(at, 'mcq needs choices and a valid answer index');
-    } else if (question.type === 'fill') {
-      if (!Array.isArray(question.accept) || !question.accept.every((value) => isText(value))) err(at, 'fill needs accept: [answers]');
-    } else err(at, 'type must be mcq or fill');
-    if (!isText(question.explanation, 4)) err(at, 'explanation is required');
-    bankCount += 1;
-  };
-  for (const subject of bank?.subjects ?? []) subject.questions.forEach((question, index) => checkBankQuestion(`bridge ${subject.id}[${index}]`, question));
-  for (const passage of bank?.passages ?? []) {
-    if (!isText(passage.body, 40)) err(`bridge ${passage.id}`, 'passage body missing');
-    passage.questions.forEach((question, index) => checkBankQuestion(`bridge ${passage.id}[${index}]`, question));
+// ---- High school only ----
+// The app covers high school (Junior One onwards). Primary-level material was removed on 2026-12-12
+// and must not come back through a top-up.
+if (existsSync(join(contentDir, 'bridge'))) err('src/content/bridge', 'primary-level question banks are not allowed; the app is high school only');
+for (const file of readdirSync(join(root, 'src', 'data')).filter((name) => name.endsWith('.ts'))) {
+  const text = readFileSync(join(root, 'src', 'data', file), 'utf8');
+  for (const match of text.matchAll(/stage:\s*'([^']+)'/g)) {
+    if (match[1] !== 'junior-one') err(`src/data/${file}`, `stage '${match[1]}' is not allowed; only high-school stages (junior-one) belong in the app`);
   }
 }
 
@@ -298,5 +284,5 @@ if (errors.length) {
 }
 console.log(
   `Content OK: ${totals.files} subject files, ${totals.modules} modules, ${totals.lessons} lessons, ${totals.questions} questions` +
-    ` (${totals.today} added today), ${guideTotals.guides} lesson guides, games ${JSON.stringify(gameTotals)}, bridge bank ${bankCount} questions.`,
+    ` (${totals.today} added today), ${guideTotals.guides} lesson guides, games ${JSON.stringify(gameTotals)}.`,
 );

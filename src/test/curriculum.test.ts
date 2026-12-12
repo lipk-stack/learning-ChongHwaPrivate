@@ -6,14 +6,12 @@ import { contentFiles } from '../data/content';
 const contentLessons = contentFiles.reduce((sum, file) => sum + file.lessons.length, 0);
 
 describe('curriculum integrity', () => {
-  it('covers entrance preparation and the mapped Junior One subject set', () => {
+  it('covers the mapped Junior One subject set and nothing primary-level', () => {
     const stats = getCurriculumStats();
-    expect(stats.entranceSubjects).toBe(5);
+    expect(stats.subjects).toBe(17);
     expect(stats.juniorOneSubjects).toBe(17);
-    expect(stats.entranceLessons).toBe(27);
     expect(stats.juniorOneLessons).toBe(96 + contentLessons);
-    expect(stats.lessons).toBe(123 + contentLessons);
-    expect(stats.lessons).toBe(stats.entranceLessons + stats.juniorOneLessons);
+    expect(stats.lessons).toBe(stats.juniorOneLessons);
   });
 
   it('has unique subject, module, lesson and knowledge-check IDs', () => {

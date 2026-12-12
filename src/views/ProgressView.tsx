@@ -2,7 +2,7 @@ import { Award, BookOpenCheck, CalendarCheck2, CheckCircle2, Clock3, Flame, Star
 import { getSubjectsByStage, lessonRefs } from '../data/curriculum';
 import { subjectMastery } from '../lib/mastery';
 import { useApp } from '../state/AppContext';
-import { StageSwitch, SubjectMark, accentStyle } from '../components/AppShell';
+import { SubjectMark, accentStyle } from '../components/AppShell';
 
 const achievementLabels: Record<string, string> = {
   'first-step': '完成第一课',
@@ -25,13 +25,12 @@ export function ProgressView() {
           <h1>看见真正掌握的每一步</h1>
           <p className="lead">掌握度综合正确率与间隔复习；完成一次不等于永远学会。</p>
         </div>
-        <StageSwitch />
       </header>
 
       <section className="stat-grid" aria-label="学习统计">
         <div className="stat-card"><Flame aria-hidden="true" /><strong>{progress.streak}</strong><small>连续学习天数</small></div>
         <div className="stat-card"><Star aria-hidden="true" /><strong>{progress.stars}</strong><small>掌握星</small></div>
-        <div className="stat-card"><BookOpenCheck aria-hidden="true" /><strong>{completed}/{stageLessons.length}</strong><small>{stage === 'entrance' ? '衔接课程完成' : '初一课程完成'}</small></div>
+        <div className="stat-card"><BookOpenCheck aria-hidden="true" /><strong>{completed}/{stageLessons.length}</strong><small>初一课程完成</small></div>
         <div className="stat-card"><Clock3 aria-hidden="true" /><strong>{studiedMinutes}</strong><small>专注分钟</small></div>
       </section>
 

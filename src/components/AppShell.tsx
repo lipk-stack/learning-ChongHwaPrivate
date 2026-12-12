@@ -2,7 +2,6 @@ import {
   BarChart3,
   BookOpen,
   Flame,
-  GraduationCap,
   Home,
   MessageCircleQuestion,
   NotebookPen,
@@ -11,7 +10,6 @@ import {
   ShieldCheck,
 } from 'lucide-react';
 import type { ComponentType, CSSProperties, ReactNode, SVGProps } from 'react';
-import { getSubjectsByStage } from '../data/curriculum';
 import { useApp } from '../state/AppContext';
 import type { AppRoute, Subject } from '../types';
 
@@ -53,27 +51,6 @@ function Brand() {
 
 function isActive(current: AppRoute, item: AppRoute) {
   return current === item || (item === 'courses' && current === 'lesson');
-}
-
-export function StageSwitch() {
-  const { stage, setStage, setSelectedSubjectId } = useApp();
-  const set = (value: 'entrance' | 'junior-one') => {
-    setStage(value);
-    const first = getSubjectsByStage(value)[0];
-    if (first) setSelectedSubjectId(first.id);
-  };
-  return (
-    <div className="segmented" role="group" aria-label="学习阶段">
-      <button type="button" aria-pressed={stage === 'junior-one'} className={stage === 'junior-one' ? 'active' : ''} onClick={() => set('junior-one')}>
-        <GraduationCap aria-hidden="true" />
-        初一课程
-      </button>
-      <button type="button" aria-pressed={stage === 'entrance'} className={stage === 'entrance' ? 'active' : ''} onClick={() => set('entrance')}>
-        <ShieldCheck aria-hidden="true" />
-        小六衔接
-      </button>
-    </div>
-  );
 }
 
 export function AppShell({ children }: { children: ReactNode }) {
