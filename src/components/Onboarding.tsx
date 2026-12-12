@@ -37,7 +37,7 @@ export function Onboarding() {
       <section className="onboarding-panel">
         <div className="onboarding-visual" aria-hidden="true">
           <div className="onboarding-symbol"><Sparkles /></div>
-          <p>从入学评估，到初一每一课。</p>
+          <p>初一每一课，每天都有新题。</p>
           <div className="notebook-lines" />
         </div>
         <div className="onboarding-content">
@@ -48,7 +48,7 @@ export function Onboarding() {
             <>
               <p className="section-label">你的学习空间</p>
               <h1 id="onboarding-title">欢迎来到知行伴学</h1>
-              <p>这是为隆中华入学评估和初一课程准备的私人学习空间。先告诉我该怎么称呼你。</p>
+              <p>这是为隆中华初一课程准备的私人学习空间，也保留小六衔接复习。先告诉我该怎么称呼你。</p>
               <label className="field-label" htmlFor="student-name">你的名字或昵称</label>
               <input
                 id="student-name"
@@ -61,7 +61,7 @@ export function Onboarding() {
               />
               <div className="setup-facts">
                 <span><Check /> 吉隆坡校本部</span>
-                <span><Check /> 2026 年 10 月 3 日评估</span>
+                <span><Check /> 统考与 KSSM 双轨对照</span>
                 <span><Check /> 华文、BM、English、数学、科学</span>
               </div>
             </>

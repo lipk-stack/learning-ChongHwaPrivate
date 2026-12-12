@@ -49,7 +49,7 @@ export function TutorDock({ fullPage = false }: { fullPage?: boolean }) {
       <label className="tutor-subject-select">
         <BookOpenCheck aria-hidden="true" />
         <select value={selected?.id} onChange={(event) => setSelectedSubjectId(event.target.value)} aria-label="选择提问科目">
-          {subjects.map((subject) => <option key={subject.id} value={subject.id}>{subject.stage === 'entrance' ? '入学 · ' : '初一 · '}{subject.name}</option>)}
+          {subjects.map((subject) => <option key={subject.id} value={subject.id}>{subject.stage === 'entrance' ? '小六衔接 · ' : '初一 · '}{subject.name}</option>)}
         </select>
         <ChevronDown aria-hidden="true" />
       </label>

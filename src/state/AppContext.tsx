@@ -63,9 +63,9 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const [profile, setProfile] = useState<StudentProfile>(() => loadProfile());
   const [progress, setProgress] = useState<AppProgress>(() => loadProgress());
   const [route, setRoute] = useState<AppRoute>('today');
-  const [stage, setStage] = useState<CurriculumStage>('entrance');
-  const [selectedSubjectId, setSelectedSubjectId] = useState('entrance-math');
-  const [selectedLessonId, setSelectedLessonId] = useState('entrance-math-word-problem');
+  const [stage, setStage] = useState<CurriculumStage>('junior-one');
+  const [selectedSubjectId, setSelectedSubjectId] = useState('j1-math-zh');
+  const [selectedLessonId, setSelectedLessonId] = useState('j1-math-natural');
   const [tutorOpen, setTutorOpen] = useState(false);
 
   useEffect(() => saveProfile(profile), [profile]);

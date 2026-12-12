@@ -79,19 +79,37 @@ export function dueReviews(progress: AppProgress, now = new Date()): LessonRef[]
   return lessonRefs.filter((entry) => dueIds.has(entry.lesson.id));
 }
 
-export function buildDailyPlan(progress: AppProgress, count = 4): LessonRef[] {
-  const reviews = dueReviews(progress);
-  const unfinishedEntrance = lessonRefs.filter(
-    (entry) =>
-      entry.subject.stage === 'entrance' && !progress.completedLessonIds.includes(entry.lesson.id),
+/** Core subjects rotate first in the daily plan; humanities and creative subjects follow. */
+const coreJuniorSubjects = [
+  'j1-math-zh',
+  'j1-chinese',
+  'j1-english',
+  'j1-bm',
+  'j1-science-zh',
+  'j1-mathematics-en',
+  'j1-science-en',
+];
+
+function hasQuestions(entry: LessonRef): boolean {
+  return entry.lesson.checks.some((check) => check.addedOn);
+}
+
+export function buildDailyPlan(progress: AppProgress, count = 4, now = new Date()): LessonRef[] {
+  const reviews = dueReviews(progress, now);
+  const today = dateKey(now);
+  const unfinished = lessonRefs.filter(
+    (entry) => entry.subject.stage === 'junior-one' && !progress.completedLessonIds.includes(entry.lesson.id),
   );
-  const juniorBridge = lessonRefs.filter(
-    (entry) =>
-      entry.subject.stage === 'junior-one' &&
-      ['j1-math-linear-equation', 'j1-science-cell', 'j1-bm-petikan', 'j1-en-reading'].includes(entry.lesson.id) &&
-      !progress.completedLessonIds.includes(entry.lesson.id),
-  );
-  return [...reviews, ...unfinishedEntrance, ...juniorBridge]
+  // Newly added lessons, and lessons that got new questions today, come first.
+  const freshToday = unfinished
+    .filter((entry) => entry.lesson.addedOn === today || entry.lesson.checks.some((check) => check.addedOn === today))
+    .filter((entry, index, array) => array.findIndex((item) => item.subject.id === entry.subject.id) === index);
+  // Then one unfinished lesson per core subject, so a day mixes subjects instead of finishing one.
+  const perSubject = coreJuniorSubjects
+    .map((subjectId) => unfinished.find((entry) => entry.subject.id === subjectId && hasQuestions(entry)))
+    .filter((entry): entry is LessonRef => Boolean(entry));
+  const rest = unfinished.filter(hasQuestions);
+  return [...reviews, ...freshToday, ...perSubject, ...rest]
     .filter((entry, index, array) => array.findIndex((item) => item.lesson.id === entry.lesson.id) === index)
     .slice(0, count);
 }

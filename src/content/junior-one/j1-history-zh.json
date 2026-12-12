@@ -1,0 +1,331 @@
+{
+  "subjectId": "j1-history-zh",
+  "modules": [],
+  "lessons": [],
+  "questions": [
+    {
+      "id": "j1-history-method-q1",
+      "lessonId": "j1-history-method",
+      "prompt": "下列哪一项属于一手史料？",
+      "choices": [
+        "事件发生当时一位商人写的家书",
+        "今天历史学者编写的教科书",
+        "网络百科对该事件的介绍",
+        "根据旧报纸改编的电影"
+      ],
+      "answer": 0,
+      "explanation": "一手史料是研究时期直接产生的材料，当时商人写的家书正是如此；教科书、网络百科和改编电影都是后人根据史料写成的，属于二手史料。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-method-q2",
+      "lessonId": "j1-history-method",
+      "prompt": "历史学家为什么要比较多项不同来源的史料？",
+      "choices": [
+        "因为史料越旧就越可信",
+        "为了交叉验证，减少单一史料的偏差",
+        "因为一手史料一定是错误的",
+        "为了找出最有趣的故事"
+      ],
+      "answer": 1,
+      "explanation": "每份史料都有作者、目的和限制，比较多项史料可以互相印证，减少只看一份材料造成的偏差。史料旧不等于可信，一手史料也不一定错误。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-method-q3",
+      "lessonId": "j1-history-method",
+      "prompt": "秦始皇于公元前221年统一中国。公元前221年属于哪一个世纪？",
+      "choices": [
+        "公元前2世纪",
+        "公元前3世纪",
+        "公元3世纪",
+        "公元前22世纪"
+      ],
+      "answer": 1,
+      "explanation": "公元前3世纪包括公元前300年至公元前201年，所以公元前221年属于公元前3世纪。常见错误是看到“2”就选公元前2世纪，或误以为“22”就是公元前22世纪。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-civilisations-q1",
+      "lessonId": "j1-history-civilisations",
+      "prompt": "古埃及文明发源于哪一条河流的流域？",
+      "choices": [
+        "尼罗河",
+        "黄河",
+        "印度河",
+        "幼发拉底河"
+      ],
+      "answer": 0,
+      "explanation": "古埃及文明在尼罗河流域发展，尼罗河定期泛滥带来肥沃的淤泥，有利农业。黄河孕育古中国文明，印度河孕育古印度文明，幼发拉底河属于两河流域。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-civilisations-q2",
+      "lessonId": "j1-history-civilisations",
+      "prompt": "“两河流域”（美索不达米亚）指的是哪两条河之间的地区？",
+      "choices": [
+        "底格里斯河与幼发拉底河",
+        "尼罗河与印度河",
+        "黄河与长江",
+        "恒河与印度河"
+      ],
+      "answer": 0,
+      "explanation": "美索不达米亚意思是“两河之间的土地”，指底格里斯河与幼发拉底河之间的地区，古巴比伦文明就在这里发展。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-civilisations-q3",
+      "lessonId": "j1-history-civilisations",
+      "prompt": "下列哪一组古文明与河流的配对是正确的？",
+      "choices": [
+        "古印度——印度河",
+        "古埃及——幼发拉底河",
+        "古巴比伦——尼罗河",
+        "古中国——恒河"
+      ],
+      "answer": 0,
+      "explanation": "古印度文明发源于印度河流域。正确的配对还有：古埃及——尼罗河，古巴比伦——两河流域，古中国——黄河。其他选项都把河流和文明配错了。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-religions-q1",
+      "lessonId": "j1-history-religions",
+      "prompt": "佛教的创始人是谁？",
+      "choices": [
+        "释迦牟尼（乔达摩·悉达多）",
+        "孔子",
+        "老子",
+        "孟子"
+      ],
+      "answer": 0,
+      "explanation": "佛教由古印度的乔达摩·悉达多创立，后人尊称他为释迦牟尼。孔子和孟子是儒家代表人物，老子是道家代表人物。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-religions-q2",
+      "lessonId": "j1-history-religions",
+      "prompt": "伊斯兰教的主要经典是什么？",
+      "choices": [
+        "《古兰经》",
+        "《论语》",
+        "《道德经》",
+        "《史记》"
+      ],
+      "answer": 0,
+      "explanation": "《古兰经》是伊斯兰教的经典。《论语》记录孔子和弟子的言行，《道德经》相传为老子所著，《史记》是司马迁写的史书。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-religions-q3",
+      "lessonId": "j1-history-religions",
+      "prompt": "基督教最初产生于哪一个地区？",
+      "choices": [
+        "西亚的巴勒斯坦地区",
+        "南亚的恒河流域",
+        "东亚的黄河流域",
+        "欧洲的意大利半岛"
+      ],
+      "answer": 0,
+      "explanation": "基督教在公元1世纪产生于西亚的巴勒斯坦地区，后来才传播到罗马帝国和欧洲各地。恒河流域所在的古印度是佛教的发源地，所以不要把传播地区和发源地区混淆。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-malay-kingdoms-q1",
+      "lessonId": "j1-history-malay-kingdoms",
+      "prompt": "马六甲王朝约在1400年由谁建立？",
+      "choices": [
+        "拜里米苏拉",
+        "汉都亚",
+        "敦霹雳",
+        "苏丹曼苏沙"
+      ],
+      "answer": 0,
+      "explanation": "马六甲王朝约于1400年由拜里米苏拉（Parameswara）建立。汉都亚是传说中的著名武将，敦霹雳是著名的首相（Bendahara），苏丹曼苏沙是后来的统治者。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-4"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-malay-kingdoms-q2",
+      "lessonId": "j1-history-malay-kingdoms",
+      "prompt": "葡萄牙人在哪一年攻占马六甲？",
+      "choices": [
+        "1400年",
+        "1511年",
+        "1641年",
+        "1824年"
+      ],
+      "answer": 1,
+      "explanation": "葡萄牙人于1511年攻占马六甲，马六甲王朝因此结束在马六甲的统治。1400年左右是王朝建立的时间，1641年荷兰人从葡萄牙人手中夺取马六甲。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-4"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-malay-kingdoms-q3",
+      "lessonId": "j1-history-malay-kingdoms",
+      "prompt": "马六甲能发展成重要的国际港口，最主要的地理原因是什么？",
+      "choices": [
+        "位于马六甲海峡，是连接印度洋与南中国海的航道",
+        "拥有全国最高的山脉，可以防御敌人",
+        "远离海洋，不受风暴影响",
+        "附近有大片沙漠，方便商队通行"
+      ],
+      "answer": 0,
+      "explanation": "马六甲位于马六甲海峡，是东西方海上贸易的必经之路，商船也会在这里等候季风转向。它是靠海的港口，并非远离海洋，附近也没有沙漠。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-4"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-china-q1",
+      "lessonId": "j1-history-china",
+      "prompt": "中国历史上第一个统一的中央集权王朝是哪一个？",
+      "choices": [
+        "秦朝",
+        "汉朝",
+        "唐朝",
+        "宋朝"
+      ],
+      "answer": 0,
+      "explanation": "公元前221年秦始皇统一六国，建立秦朝，是中国第一个统一的中央集权王朝。汉、唐、宋都在秦朝之后。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-5"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-china-q2",
+      "lessonId": "j1-history-china",
+      "prompt": "科举制度最主要的特点是什么？",
+      "choices": [
+        "通过考试选拔官员",
+        "官职由父亲传给儿子",
+        "只凭军功授予官职",
+        "由外国使者推荐官员"
+      ],
+      "answer": 0,
+      "explanation": "科举是通过分科考试选拔官员的制度，让读书人有机会凭成绩进入官僚体系。官职世袭和只凭军功授官都不是科举的特点。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-5"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-china-q3",
+      "lessonId": "j1-history-china",
+      "prompt": "下列哪一项不属于中国古代的四大发明？",
+      "choices": [
+        "造纸术",
+        "火药",
+        "指南针",
+        "蒸汽机"
+      ],
+      "answer": 3,
+      "explanation": "中国古代四大发明是造纸术、印刷术、火药和指南针。蒸汽机是18世纪在英国得到改良并推动工业革命的机器，不属于四大发明。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-5"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-europe-q1",
+      "lessonId": "j1-history-europe",
+      "prompt": "文艺复兴最早在哪一个地区兴起？",
+      "choices": [
+        "意大利",
+        "英国",
+        "俄国",
+        "瑞典"
+      ],
+      "answer": 0,
+      "explanation": "文艺复兴约在14世纪首先在意大利的城市（如佛罗伦萨）兴起，因为当地商业繁荣，又保存了不少古希腊、古罗马的文化遗产，后来才传到欧洲其他地区。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-6"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-europe-q2",
+      "lessonId": "j1-history-europe",
+      "prompt": "在欧洲封建制度中，领主把土地分给封臣，封臣主要要回报什么？",
+      "choices": [
+        "向领主效忠并服兵役",
+        "把土地卖给外国商人",
+        "选举新的国王",
+        "免交一切义务"
+      ],
+      "answer": 0,
+      "explanation": "封建制度以土地、效忠和义务连接上下关系：封臣得到土地，就要向领主效忠，并在需要时提供兵役等义务。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-6"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-europe-q3",
+      "lessonId": "j1-history-europe",
+      "prompt": "古希腊的雅典以哪一种政治制度著称？",
+      "choices": [
+        "公民参与的民主政治",
+        "郡县制",
+        "科举制度",
+        "封建庄园制度"
+      ],
+      "answer": 0,
+      "explanation": "古代雅典由公民参加公民大会讨论和决定公共事务，以民主政治著称（不过当时妇女、奴隶和外邦人不能参与）。郡县制和科举是中国的制度，封建庄园制度属于中古欧洲。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-6"
+      ],
+      "addedOn": "2026-12-12"
+    }
+  ]
+}

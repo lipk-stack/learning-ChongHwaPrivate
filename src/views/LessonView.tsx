@@ -3,6 +3,9 @@ import { ArrowLeft, ArrowRight, BookOpenCheck, Check, CheckCircle2, CircleHelp, 
 import { getLesson } from '../data/curriculum';
 import { useApp } from '../state/AppContext';
 import { TutorDock } from '../components/TutorDock';
+import { QuizRunner, shuffled, type QuizItem, type QuizResult } from '../components/QuizRunner';
+
+const QUESTIONS_PER_CHECK = 5;
 
 const steps = ['认识课题', '理解重点', '动手探索', '掌握检查', '总结'];
 
@@ -10,16 +13,22 @@ export function LessonView() {
   const { selectedLessonId, progress, completeLesson, setRoute, openLesson, tutorOpen, setTutorOpen } = useApp();
   const match = getLesson(selectedLessonId);
   const [step, setStep] = useState(0);
-  const [selectedAnswer, setSelectedAnswer] = useState('');
-  const [showFeedback, setShowFeedback] = useState(false);
+  const [quizResult, setQuizResult] = useState<QuizResult | null>(null);
+  const [quizRound, setQuizRound] = useState(0);
   const [balanceStep, setBalanceStep] = useState(0);
 
   useEffect(() => {
     setStep(0);
-    setSelectedAnswer('');
-    setShowFeedback(false);
+    setQuizResult(null);
+    setQuizRound(0);
     setBalanceStep(0);
   }, [selectedLessonId]);
+
+  // A fresh sample of up to five questions each time the check is (re)started.
+  const quizItems = useMemo<QuizItem[]>(() => {
+    if (!match) return [];
+    return shuffled(match.lesson.checks).slice(0, QUESTIONS_PER_CHECK).map((check) => ({ ...check, choices: shuffled(check.choices) }));
+  }, [match?.lesson.id, quizRound]);
 
   const nextLessonId = useMemo(() => {
     if (!match) return undefined;
@@ -31,8 +40,7 @@ export function LessonView() {
   if (!match) return <div className="page empty-state"><CircleHelp /><h1>找不到这节课</h1><button className="button primary" type="button" onClick={() => setRoute('courses')}>回到课程</button></div>;
 
   const { subject, module, lesson } = match;
-  const check = lesson.checks[0];
-  const correct = selectedAnswer === check.answerId;
+  const passed = quizResult ? quizResult.score / Math.max(1, quizResult.total) >= 0.7 : false;
   const alreadyComplete = progress.completedLessonIds.includes(lesson.id);
 
   const goNext = () => {
@@ -41,9 +49,9 @@ export function LessonView() {
     else setRoute('courses');
   };
 
-  const finishCheck = () => {
-    setShowFeedback(true);
-    if (correct) completeLesson(lesson.id, check.points, check.points, lesson.minutes);
+  const finishCheck = (result: QuizResult) => {
+    setQuizResult(result);
+    completeLesson(lesson.id, result.score, result.total, lesson.minutes);
   };
 
   return (
@@ -68,32 +76,14 @@ export function LessonView() {
           {step === 1 ? <LessonConcept lesson={lesson} /> : null}
           {step === 2 ? lesson.activity === 'balance' ? <BalanceLab value={balanceStep} setValue={setBalanceStep} /> : <Discovery lesson={lesson} /> : null}
           {step === 3 ? (
-            <section className="knowledge-check">
-              <p className="section-label">掌握检查</p>
-              <h2>{check.prompt}</h2>
-              <div className="choice-list">
-                {check.choices.map((choice) => (
-                  <button
-                    type="button"
-                    key={choice.id}
-                    className={`${selectedAnswer === choice.id ? 'selected' : ''} ${showFeedback && choice.id === check.answerId ? 'correct' : ''} ${showFeedback && selectedAnswer === choice.id && !correct ? 'incorrect' : ''}`}
-                    onClick={() => { if (!showFeedback) setSelectedAnswer(choice.id); }}
-                  >
-                    <span>{choice.id.toUpperCase()}</span>{choice.text}
-                    {showFeedback && choice.id === check.answerId ? <Check /> : null}
-                  </button>
-                ))}
-              </div>
-              {!showFeedback ? <button className="button primary" type="button" disabled={!selectedAnswer} onClick={finishCheck}>检查答案</button> : (
-                <div className={correct ? 'feedback success' : 'feedback retry'}>
-                  {correct ? <CheckCircle2 /> : <RotateCcw />}
-                  <div><strong>{correct ? '答对了。你抓到核心关系。' : '再想一步：先回到课程证据。'}</strong><p>{check.explanation}</p></div>
-                  {!correct ? <button className="button secondary" type="button" onClick={() => { setSelectedAnswer(''); setShowFeedback(false); }}>再试一次</button> : null}
-                </div>
-              )}
-            </section>
+            <QuizRunner
+              items={quizItems}
+              label={`掌握检查 · 本课共 ${lesson.checks.length} 题`}
+              onFinish={finishCheck}
+              onRestart={() => { setQuizResult(null); setQuizRound((round) => round + 1); }}
+            />
           ) : null}
-          {step === 4 ? <LessonSummary lesson={lesson} alreadyComplete={alreadyComplete || correct} /> : null}
+          {step === 4 ? <LessonSummary lesson={lesson} alreadyComplete={alreadyComplete || passed} /> : null}
         </div>
 
         <footer className="lesson-footer">
@@ -101,7 +91,7 @@ export function LessonView() {
           <div className="lesson-stepper" aria-label={`课程步骤 ${step + 1}/${steps.length}`}>
             {steps.map((label, index) => <button key={label} type="button" className={index === step ? 'active' : index < step ? 'done' : ''} onClick={() => setStep(index)}><span>{index < step ? <Check /> : index + 1}</span><small>{label}</small></button>)}
           </div>
-          <button className="button primary" type="button" disabled={step === 3 && !showFeedback} onClick={goNext}>
+          <button className="button primary" type="button" disabled={step === 3 && !quizResult} onClick={goNext}>
             {step === 4 ? (nextLessonId ? '下一课' : '完成') : '下一步'} <ArrowRight />
           </button>
         </footer>

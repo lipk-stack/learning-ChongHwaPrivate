@@ -1,0 +1,276 @@
+{
+  "subjectId": "j1-geografi",
+  "modules": [],
+  "lessons": [],
+  "questions": [
+    {
+      "id": "j1-geografi-peta-q1",
+      "lessonId": "j1-geografi-peta",
+      "prompt": "Bearing 270° merujuk kepada arah mana?",
+      "choices": [
+        "Utara",
+        "Timur",
+        "Selatan",
+        "Barat"
+      ],
+      "answer": 3,
+      "explanation": "Bearing diukur mengikut arah jam dari utara: utara 000°, timur 090°, selatan 180° dan barat 270°.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-geo-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geografi-peta-q2",
+      "lessonId": "j1-geografi-peta",
+      "prompt": "Apakah fungsi petunjuk pada sesebuah peta?",
+      "choices": [
+        "Menerangkan maksud simbol yang digunakan pada peta",
+        "Menunjukkan nama pelukis peta",
+        "Menggantikan arah utara",
+        "Menghias peta supaya lebih cantik"
+      ],
+      "answer": 0,
+      "explanation": "Petunjuk menerangkan maksud setiap simbol, warna atau garisan pada peta supaya pembaca dapat memahaminya. Arah utara tetap perlu ditunjukkan secara berasingan.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-geo-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geografi-peta-q3",
+      "lessonId": "j1-geografi-peta",
+      "prompt": "Bearing 135° berada di antara arah timur dan selatan. Apakah arah mata angin bagi bearing ini?",
+      "choices": [
+        "Timur laut",
+        "Tenggara",
+        "Barat daya",
+        "Barat laut"
+      ],
+      "answer": 1,
+      "explanation": "Timur ialah 090° dan selatan ialah 180°, jadi 135° berada tepat di tengah-tengahnya, iaitu tenggara. Timur laut pula ialah 045°.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-geo-1"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geografi-bumi-q1",
+      "lessonId": "j1-geografi-bumi",
+      "prompt": "Apakah gunung tertinggi di Malaysia?",
+      "choices": [
+        "Gunung Kinabalu",
+        "Gunung Tahan",
+        "Gunung Ledang",
+        "Gunung Jerai"
+      ],
+      "answer": 0,
+      "explanation": "Gunung Kinabalu di Sabah ialah gunung tertinggi di Malaysia. Gunung Tahan ialah gunung tertinggi di Semenanjung Malaysia, tetapi lebih rendah daripada Gunung Kinabalu.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-geo-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geografi-bumi-q2",
+      "lessonId": "j1-geografi-bumi",
+      "prompt": "Apakah sungai terpanjang di Semenanjung Malaysia?",
+      "choices": [
+        "Sungai Pahang",
+        "Sungai Klang",
+        "Sungai Muar",
+        "Sungai Melaka"
+      ],
+      "answer": 0,
+      "explanation": "Sungai Pahang ialah sungai terpanjang di Semenanjung Malaysia. Sungai Klang, Sungai Muar dan Sungai Melaka jauh lebih pendek.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-geo-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geografi-bumi-q3",
+      "lessonId": "j1-geografi-bumi",
+      "prompt": "Di bahagian manakah sungai paling banyak memendapkan kelodak sehingga boleh membentuk delta?",
+      "choices": [
+        "Hulu",
+        "Tengah",
+        "Hilir"
+      ],
+      "answer": 2,
+      "explanation": "Di hilir, kawasan lebih rata dan aliran air menjadi perlahan, jadi kelodak dimendapkan dan boleh membentuk delta. Di hulu, aliran deras lebih banyak menghakis.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-geo-2"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geografi-penduduk-q1",
+      "lessonId": "j1-geografi-penduduk",
+      "prompt": "Mengapakah kawasan bandar utama di Malaysia biasanya berpenduduk padat?",
+      "choices": [
+        "Terdapat banyak peluang pekerjaan dan kemudahan",
+        "Kawasannya bergunung-ganang dan berhutan tebal",
+        "Tiada jalan raya untuk keluar masuk",
+        "Tanahnya selalu dilanda banjir besar"
+      ],
+      "answer": 0,
+      "explanation": "Bandar menjadi tumpuan kerana banyak peluang pekerjaan, sekolah, hospital dan pengangkutan. Kawasan bergunung, berhutan tebal atau sukar dihubungi biasanya berpenduduk jarang.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-geo-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geografi-penduduk-q2",
+      "lessonId": "j1-geografi-penduduk",
+      "prompt": "Sebuah daerah mempunyai 120 000 penduduk dan keluasan 400 km persegi. Berapakah kepadatan penduduknya?",
+      "choices": [
+        "300 orang sekilometer persegi",
+        "30 orang sekilometer persegi",
+        "3 orang sekilometer persegi",
+        "48 000 000 orang sekilometer persegi"
+      ],
+      "answer": 0,
+      "explanation": "Kepadatan penduduk = bilangan penduduk dibahagi keluasan = 120 000 / 400 = 300 orang sekilometer persegi. Jangan darabkan kedua-dua nombor itu.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-geo-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geografi-penduduk-q3",
+      "lessonId": "j1-geografi-penduduk",
+      "prompt": "Kawasan manakah berkemungkinan besar mempunyai taburan penduduk jarang?",
+      "choices": [
+        "Kawasan pedalaman Sarawak yang bergunung dan berhutan",
+        "Lembah Klang",
+        "Pulau Pinang",
+        "Bandar Johor Bahru"
+      ],
+      "answer": 0,
+      "explanation": "Kawasan pedalaman yang bergunung dan berhutan sukar dihubungi dan kurang kemudahan, jadi penduduknya jarang. Lembah Klang, Pulau Pinang dan Johor Bahru ialah kawasan bandar yang padat.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-geo-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geografi-asean-q1",
+      "lessonId": "j1-geografi-asean",
+      "prompt": "Antara negara berikut, yang manakah terletak di tanah besar Asia Tenggara?",
+      "choices": [
+        "Thailand",
+        "Filipina",
+        "Indonesia",
+        "Singapura"
+      ],
+      "answer": 0,
+      "explanation": "Thailand terletak di tanah besar Asia Tenggara bersama Myanmar, Laos, Kemboja dan Vietnam. Filipina dan Indonesia ialah negara kepulauan, manakala Singapura ialah negara pulau.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-geo-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geografi-asean-q2",
+      "lessonId": "j1-geografi-asean",
+      "prompt": "Secara umumnya, apakah jenis iklim di Asia Tenggara?",
+      "choices": [
+        "Tropika yang panas dan lembap",
+        "Kutub yang sejuk beku",
+        "Gurun yang sangat kering",
+        "Sederhana dengan empat musim yang jelas"
+      ],
+      "answer": 0,
+      "explanation": "Asia Tenggara terletak berhampiran garisan khatulistiwa, jadi kebanyakan kawasannya panas dan lembap dengan hujan yang banyak. Iklim kutub, gurun dan empat musim tidak menggambarkan rantau ini secara umum.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-geo-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geografi-asean-q3",
+      "lessonId": "j1-geografi-asean",
+      "prompt": "Delta sungai yang subur di selatan Vietnam menyokong penanaman padi dan petempatan yang padat. Apakah sungai itu?",
+      "choices": [
+        "Sungai Mekong",
+        "Sungai Rajang",
+        "Sungai Nil",
+        "Sungai Amazon"
+      ],
+      "answer": 0,
+      "explanation": "Delta Mekong di selatan Vietnam sangat subur dan terkenal dengan penanaman padi, sehingga menarik petempatan yang padat. Sungai Rajang di Sarawak, Sungai Nil di Afrika dan Sungai Amazon di Amerika Selatan.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-geo-3"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geografi-water-waste-q1",
+      "lessonId": "j1-geografi-water-waste",
+      "prompt": "Mengapakah kawasan tadahan air perlu dipelihara?",
+      "choices": [
+        "Untuk memastikan bekalan air bersih yang mencukupi",
+        "Supaya kawasan itu boleh dijadikan tapak pelupusan sampah",
+        "Kerana kawasan itu tidak mempunyai air",
+        "Supaya hutan di situ boleh ditebang dengan cepat"
+      ],
+      "answer": 0,
+      "explanation": "Kawasan tadahan mengumpul air hujan ke sungai dan empangan. Jika hutannya ditebang atau dicemari, bekalan air bersih akan berkurang dan kualitinya menurun.",
+      "difficulty": 1,
+      "syllabus": [
+        "kssm-f1-geo-4"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geografi-water-waste-q2",
+      "lessonId": "j1-geografi-water-waste",
+      "prompt": "Selepas air diambil dari sungai atau empangan, ke manakah air itu dihantar dahulu sebelum disalurkan ke rumah?",
+      "choices": [
+        "Loji rawatan air",
+        "Tapak pelupusan sampah",
+        "Laut",
+        "Kilang kitar semula"
+      ],
+      "answer": 0,
+      "explanation": "Air mentah perlu dibersihkan di loji rawatan air terlebih dahulu. Selepas itu, air bersih disalurkan melalui paip dan tangki simpanan ke rumah.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-geo-4"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-geografi-water-waste-q3",
+      "lessonId": "j1-geografi-water-waste",
+      "prompt": "Tindakan manakah paling berkesan untuk mencegah sisa sejak awal?",
+      "choices": [
+        "Membawa beg sendiri supaya tidak perlu beg plastik baharu",
+        "Mengitar semula botol plastik selepas digunakan",
+        "Membakar sampah di belakang rumah",
+        "Membuang sisa ke dalam sungai"
+      ],
+      "answer": 0,
+      "explanation": "Mengurangkan penggunaan berada di peringkat pertama hierarki kurangkan, guna semula dan kitar semula, kerana sisa tidak terhasil langsung. Kitar semula baik tetapi datang kemudian, manakala membakar atau membuang sampah ke sungai mencemarkan alam sekitar.",
+      "difficulty": 2,
+      "syllabus": [
+        "kssm-f1-geo-4"
+      ],
+      "addedOn": "2026-12-12"
+    }
+  ]
+}

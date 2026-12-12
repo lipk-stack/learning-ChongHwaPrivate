@@ -1,5 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { getCurriculumStats, lessonRefs, sources, subjects } from '../data/curriculum';
+import { contentFiles } from '../data/content';
+
+// Lessons written in TypeScript; daily top-ups in src/content add to these.
+const contentLessons = contentFiles.reduce((sum, file) => sum + file.lessons.length, 0);
 
 describe('curriculum integrity', () => {
   it('covers entrance preparation and the mapped Junior One subject set', () => {
@@ -7,8 +11,8 @@ describe('curriculum integrity', () => {
     expect(stats.entranceSubjects).toBe(5);
     expect(stats.juniorOneSubjects).toBe(17);
     expect(stats.entranceLessons).toBe(27);
-    expect(stats.juniorOneLessons).toBe(96);
-    expect(stats.lessons).toBe(123);
+    expect(stats.juniorOneLessons).toBe(96 + contentLessons);
+    expect(stats.lessons).toBe(123 + contentLessons);
     expect(stats.lessons).toBe(stats.entranceLessons + stats.juniorOneLessons);
   });
 

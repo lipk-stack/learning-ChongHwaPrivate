@@ -1,0 +1,119 @@
+{
+  "id": "spelling-bee",
+  "title": "Spelling Bee",
+  "icon": "🐝",
+  "subjectId": "j1-english",
+  "howto": "A definition is shown. Pick the word that is spelled correctly; the other three are common misspellings.",
+  "rounds": [
+    {
+      "prompt": "Definition: for the reason that",
+      "answer": "because",
+      "wrongs": [
+        "becuase",
+        "becose",
+        "becuse"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "prompt": "Definition: a person you like and trust",
+      "answer": "friend",
+      "wrongs": [
+        "freind",
+        "frend",
+        "freand"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "prompt": "Definition: very pretty; lovely to look at",
+      "answer": "beautiful",
+      "wrongs": [
+        "beutiful",
+        "beautifull",
+        "beatiful"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "prompt": "Definition: the day after today",
+      "answer": "tomorrow",
+      "wrongs": [
+        "tommorow",
+        "tomorow",
+        "tommorrow"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "prompt": "Definition: the feeling of being happy",
+      "answer": "happiness",
+      "wrongs": [
+        "happyness",
+        "hapiness",
+        "happines"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "prompt": "Definition: needed; something you must have",
+      "answer": "necessary",
+      "wrongs": [
+        "neccessary",
+        "necesary",
+        "neccesary"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "prompt": "Definition: to set apart; not joined together",
+      "answer": "separate",
+      "wrongs": [
+        "seperate",
+        "separete",
+        "seperete"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "prompt": "Definition: certainly; without any doubt",
+      "answer": "definitely",
+      "wrongs": [
+        "definately",
+        "definitly",
+        "defenitely"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "prompt": "Definition: to make someone feel shy or ashamed",
+      "answer": "embarrass",
+      "wrongs": [
+        "embarass",
+        "embarras",
+        "embaras"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "prompt": "Definition: to succeed in doing something",
+      "answer": "achieve",
+      "wrongs": [
+        "acheive",
+        "achive",
+        "acheeve"
+      ],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "prompt": "Definition: a regular repeated pattern of sound",
+      "answer": "rhythm",
+      "wrongs": [
+        "rythm",
+        "rhythem",
+        "rythym"
+      ],
+      "addedOn": "2026-12-12"
+    }
+  ]
+}

@@ -29,10 +29,23 @@ export default defineConfig({
       workbox: {
         globPatterns: ['**/*.{js,css,html,png,svg,json,woff2}'],
         cleanupOutdatedCaches: true,
-        navigateFallback: '/index.html'
+        navigateFallback: '/index.html',
+        // Daily content top-ups make the content chunk grow; keep it precached for offline use.
+        maximumFileSizeToCacheInBytes: 6 * 1024 * 1024
       }
     })
   ],
+  build: {
+    rollupOptions: {
+      output: {
+        // Lesson and question data in its own file, so a daily top-up does not change the app code chunk.
+        manualChunks(id) {
+          if (id.includes('/src/content/')) return 'content';
+          return undefined;
+        }
+      }
+    }
+  },
   server: {
     port: 4173,
     strictPort: true

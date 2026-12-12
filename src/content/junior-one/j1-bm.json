@@ -1,0 +1,305 @@
+{
+  "subjectId": "j1-bm",
+  "modules": [],
+  "lessons": [
+    {
+      "id": "j1-bm-peribahasa",
+      "moduleId": "j1-bm-comprehension",
+      "title": "Peribahasa dan simpulan bahasa",
+      "summary": "Peribahasa ialah susunan kata yang indah dan membawa maksud tersirat, manakala simpulan bahasa ialah ungkapan pendek yang membawa maksud khas.",
+      "points": [
+        "Hafal peribahasa bersama maksudnya dan satu contoh situasi penggunaannya.",
+        "Simpulan bahasa biasanya terdiri daripada dua atau tiga perkataan, seperti 'ringan tulang' dan 'kaki bangku'.",
+        "Perumpamaan membandingkan sesuatu menggunakan kata seperti 'bagai', 'seperti' atau 'umpama'.",
+        "Pilih peribahasa yang sesuai dengan situasi; jangan tafsirkan perkataannya secara harfiah."
+      ],
+      "terms": [
+        ["simpulan bahasa", "ungkapan pendek yang membawa maksud tertentu"],
+        ["perumpamaan", "peribahasa yang membuat perbandingan dengan kata seperti, bagai atau umpama"],
+        ["maksud tersirat", "makna sebenar yang tidak dinyatakan secara langsung oleh perkataan"]
+      ],
+      "example": "Simpulan bahasa 'kaki bangku' bermaksud tidak pandai bermain bola sepak.",
+      "activity": "match",
+      "minutes": 15,
+      "syllabus": ["kssm-f1-bm-peribahasa", "uec-j1-bm-sistem-bahasa"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-bm-imbuhan-penjodoh",
+      "moduleId": "j1-bm-comprehension",
+      "title": "Imbuhan dan penjodoh bilangan",
+      "summary": "Imbuhan ditambah pada kata dasar untuk membentuk kata terbitan, manakala penjodoh bilangan digunakan bersama kata bilangan mengikut bentuk atau jenis kata nama.",
+      "points": [
+        "Awalan meN- berubah bentuk mengikut huruf awal kata dasar: mem-, men-, meng-, meny- atau me-.",
+        "Huruf awal p, t, k dan s pada kata dasar biasanya digugurkan: pukul menjadi memukul, tulis menjadi menulis, kira menjadi mengira, sapu menjadi menyapu.",
+        "Apitan hadir serentak di depan dan di belakang kata dasar, contohnya ke-...-an dalam kebersihan.",
+        "Penjodoh bilangan dipilih mengikut kata nama: seorang murid, seekor kucing, sebuah buku, sehelai kain, sebatang pen."
+      ],
+      "terms": [
+        ["kata dasar", "kata yang belum menerima sebarang imbuhan"],
+        ["apitan", "imbuhan yang hadir di depan dan di belakang kata dasar serentak"],
+        ["penjodoh bilangan", "kata yang digunakan bersama kata bilangan, seperti ekor, buah dan helai"]
+      ],
+      "example": "meN- + tulis menjadi menulis; dua + ekor + kucing menjadi dua ekor kucing.",
+      "activity": "sort",
+      "minutes": 15,
+      "syllabus": ["kssm-f1-bm-tatabahasa", "uec-j1-bm-sistem-bahasa"],
+      "addedOn": "2026-12-12"
+    }
+  ],
+  "questions": [
+    {
+      "id": "j1-bm-petikan-q1",
+      "lessonId": "j1-bm-petikan",
+      "prompt": "Baca petikan: 'Setiap pagi, Aiman tiba di sekolah sebelum pukul tujuh. Dia menyapu bilik darjah dan menyusun kerusi walaupun hari itu bukan gilirannya bertugas.' Sifat Aiman yang tersirat ialah",
+      "choices": ["rajin dan bertanggungjawab", "malas dan lalai", "sombong dan bongkak", "suka menunjuk-nunjuk"],
+      "answer": 0,
+      "explanation": "Aiman membersihkan kelas walaupun bukan gilirannya. Tindakan ini menunjukkan dia rajin dan bertanggungjawab, walaupun sifat itu tidak dinyatakan secara langsung.",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-bm-petikan"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-bm-petikan-q2",
+      "lessonId": "j1-bm-petikan",
+      "prompt": "Berdasarkan petikan yang sama tentang Aiman, yang manakah maklumat tersurat?",
+      "choices": ["Aiman tiba di sekolah sebelum pukul tujuh.", "Aiman ingin menjadi ketua kelas.", "Guru Aiman sangat menyayanginya.", "Aiman tinggal berhampiran sekolah."],
+      "answer": 0,
+      "explanation": "Maklumat tersurat dinyatakan secara langsung dalam petikan. Hanya waktu Aiman tiba di sekolah ada dalam teks; pilihan lain ialah tekaan yang tidak disokong oleh petikan.",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-bm-petikan"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-bm-petikan-q3",
+      "lessonId": "j1-bm-petikan",
+      "prompt": "Baca perenggan: 'Membaca memberi banyak faedah. Kita dapat menambah ilmu, memperluas kosa kata dan melatih daya fikir.' Apakah idea utama perenggan ini?",
+      "choices": ["Membaca memberi banyak faedah.", "Kosa kata boleh diperluas.", "Daya fikir perlu dilatih.", "Ilmu boleh ditambah."],
+      "answer": 0,
+      "explanation": "Ayat pertama ialah ayat topik yang merangkumi semua maklumat lain. Menambah ilmu, memperluas kosa kata dan melatih daya fikir hanyalah contoh faedah membaca.",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-bm-petikan"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-bm-sistem-q1",
+      "lessonId": "j1-bm-sistem",
+      "prompt": "Pilih kata sendi nama yang betul: Adik menerima hadiah ___ ibunya.",
+      "choices": ["daripada", "dari", "kepada", "pada"],
+      "answer": 0,
+      "explanation": "'Daripada' digunakan di depan orang atau sumber. 'Dari' hanya digunakan untuk tempat, arah atau waktu, misalnya 'dari Ipoh' atau 'dari pagi'.",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-bm-sistem-bahasa", "kssm-f1-bm-tatabahasa"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-bm-sistem-q2",
+      "lessonId": "j1-bm-sistem",
+      "prompt": "Dalam ayat 'Bunga itu sangat cantik', perkataan 'cantik' tergolong dalam",
+      "choices": ["kata adjektif", "kata nama", "kata kerja", "kata tugas"],
+      "answer": 0,
+      "explanation": "'Cantik' menerangkan sifat bunga dan boleh didahului kata penguat 'sangat', jadi ia kata adjektif. 'Bunga' ialah kata nama, manakala 'sangat' ialah kata tugas.",
+      "difficulty": 1,
+      "syllabus": ["kssm-f1-bm-tatabahasa"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-bm-sistem-q3",
+      "lessonId": "j1-bm-sistem",
+      "prompt": "Lengkapkan ayat pasif ini: Surat itu ___ oleh Puan Lim semalam.",
+      "choices": ["ditulis", "menulis", "tulis", "menuliskan"],
+      "answer": 0,
+      "explanation": "Ayat pasif dengan pelaku orang ketiga ('oleh Puan Lim') menggunakan awalan di-, iaitu 'ditulis'. 'Menulis' dan 'menuliskan' ialah bentuk aktif.",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-bm-sistem-bahasa", "kssm-f1-bm-tatabahasa"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-bm-kefahaman-subjektif-q1",
+      "lessonId": "j1-bm-kefahaman-subjektif",
+      "prompt": "Soalan (2 markah): 'Nyatakan dua kebaikan bersukan.' Jawapan manakah yang paling tepat?",
+      "choices": ["Bersukan dapat menyihatkan badan dan mengeratkan hubungan dengan rakan.", "Bersukan dapat menyihatkan badan dan menguatkan tubuh.", "Sihat dan kawan.", "Bersukan sangat baik untuk kita."],
+      "answer": 0,
+      "explanation": "Jawapan pertama memberikan dua isi yang berbeza dalam ayat lengkap. Pilihan kedua mengulang idea yang sama, pilihan ketiga bukan ayat lengkap, dan pilihan keempat tidak menyatakan isi.",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-bm-petikan"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-bm-kefahaman-subjektif-q2",
+      "lessonId": "j1-bm-kefahaman-subjektif",
+      "prompt": "Antara berikut, yang manakah ciri jawapan subjektif yang baik?",
+      "choices": ["Ditulis dalam ayat lengkap dan menjawab soalan secara langsung.", "Menyalin seluruh perenggan daripada petikan.", "Ditulis dalam bentuk titik sahaja.", "Menambah cerita yang tiada kaitan dengan soalan."],
+      "answer": 0,
+      "explanation": "Jawapan subjektif perlu relevan, lengkap dan gramatis. Menyalin seluruh perenggan atau menambah perkara yang tidak berkaitan tidak menunjukkan kefahaman.",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-bm-petikan"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-bm-kefahaman-subjektif-q3",
+      "lessonId": "j1-bm-kefahaman-subjektif",
+      "prompt": "Soalan: 'Pada pendapat anda, mengapakah kita perlu menghormati orang tua?' Jawapan manakah yang paling sesuai?",
+      "choices": ["Pada pendapat saya, kita perlu menghormati orang tua kerana mereka banyak berjasa dan berpengalaman.", "Kerana orang tua.", "Dalam petikan, Aiman datang awal ke sekolah.", "Orang tua perlu dihormati. Orang tua perlu dihormati."],
+      "answer": 0,
+      "explanation": "Soalan pendapat memerlukan jawapan dalam ayat lengkap yang memberikan sebab yang munasabah. Pilihan lain tidak lengkap, tidak relevan atau hanya mengulang soalan tanpa sebab.",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-bm-petikan"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-bm-rumusan-q1",
+      "lessonId": "j1-bm-rumusan",
+      "prompt": "Fokus rumusan ialah cara-cara menjimatkan air. Isi manakah yang TIDAK sesuai dimasukkan?",
+      "choices": ["Air ialah sumber penting bagi semua hidupan.", "Menutup paip ketika memberus gigi.", "Menggunakan baldi untuk mencuci kereta.", "Membaiki paip yang bocor dengan segera."],
+      "answer": 0,
+      "explanation": "Kepentingan air bukan cara menjimatkan air, jadi isi itu di luar fokus. Tiga pilihan lain ialah tindakan yang menjimatkan air.",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-bm-rumusan"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-bm-rumusan-q2",
+      "lessonId": "j1-bm-rumusan",
+      "prompt": "Ayat asal: 'Ali gemar membaca buku cerita, majalah sains dan surat khabar.' Ayat manakah yang paling padat tanpa mengubah maksud?",
+      "choices": ["Ali gemar membaca pelbagai bahan bacaan.", "Ali gemar membaca buku cerita.", "Ali membaca setiap hari.", "Ali pandai dalam mata pelajaran sains."],
+      "answer": 0,
+      "explanation": "'Pelbagai bahan bacaan' menggabungkan ketiga-tiga contoh menjadi satu isi umum. Pilihan kedua meninggalkan sebahagian isi, manakala pilihan ketiga dan keempat menambah maklumat yang tiada dalam ayat asal.",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-bm-rumusan"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-bm-rumusan-q3",
+      "lessonId": "j1-bm-rumusan",
+      "prompt": "Antara berikut, yang manakah TIDAK boleh dilakukan semasa menulis rumusan?",
+      "choices": ["Memasukkan pendapat sendiri yang tiada dalam petikan.", "Menggunakan kata-kata sendiri.", "Menggabungkan isi yang berkaitan.", "Mematuhi had jumlah perkataan."],
+      "answer": 0,
+      "explanation": "Rumusan hanya meringkaskan isi petikan. Menambah pendapat sendiri mengubah maksud asal, manakala tiga pilihan lain memang dituntut dalam rumusan.",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-bm-rumusan"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-bm-karangan-q1",
+      "lessonId": "j1-bm-karangan",
+      "prompt": "Penanda wacana yang paling sesuai untuk memulakan isi kedua dalam karangan ialah",
+      "choices": ["Selain itu,", "Kesimpulannya,", "Sebagai contohnya,", "Walau bagaimanapun,"],
+      "answer": 0,
+      "explanation": "'Selain itu' menambah isi baharu. 'Kesimpulannya' digunakan dalam penutup, 'sebagai contohnya' memperkenalkan contoh dalam huraian, dan 'walau bagaimanapun' menunjukkan pertentangan.",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-bm-karangan"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-bm-karangan-q2",
+      "lessonId": "j1-bm-karangan",
+      "prompt": "Isi: 'Bersenam dapat menyihatkan badan.' Ayat manakah yang paling sesuai sebagai huraian?",
+      "choices": ["Hal ini demikian kerana senaman dapat menguatkan jantung dan melancarkan peredaran darah.", "Kesimpulannya, kita perlu bersenam.", "Saya suka bermain bola sepak pada waktu petang.", "Bersenam dapat menyihatkan badan kita."],
+      "answer": 0,
+      "explanation": "Huraian menerangkan sebab isi itu benar. Pilihan pertama memberikan sebab yang jelas, manakala pilihan lain sama ada penutup, cerita peribadi atau mengulang isi.",
+      "difficulty": 2,
+      "syllabus": ["uec-j1-bm-karangan"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-bm-karangan-q3",
+      "lessonId": "j1-bm-karangan",
+      "prompt": "Bahagian karangan yang memperkenalkan tajuk dan menarik minat pembaca ialah",
+      "choices": ["pendahuluan", "isi", "huraian", "penutup"],
+      "answer": 0,
+      "explanation": "Pendahuluan membuka karangan dengan memperkenalkan tajuk. Isi dan huraian mengembangkan idea, manakala penutup merumuskan karangan.",
+      "difficulty": 1,
+      "syllabus": ["uec-j1-bm-karangan"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-bm-peribahasa-q1",
+      "lessonId": "j1-bm-peribahasa",
+      "prompt": "Simpulan bahasa 'ringan tulang' bermaksud",
+      "choices": ["rajin bekerja", "malas bekerja", "badan yang kurus", "suka bergaduh"],
+      "answer": 0,
+      "explanation": "'Ringan tulang' bermaksud rajin bekerja atau suka menolong. Lawannya ialah 'berat tulang', iaitu malas. Simpulan bahasa tidak boleh ditafsirkan secara harfiah sebagai badan kurus.",
+      "difficulty": 1,
+      "syllabus": ["kssm-f1-bm-peribahasa"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-bm-peribahasa-q2",
+      "lessonId": "j1-bm-peribahasa",
+      "prompt": "Peribahasa 'bagai aur dengan tebing' bermaksud",
+      "choices": ["hidup saling membantu", "sentiasa bergaduh", "mempunyai rupa yang sangat mirip", "tidak mengenang jasa orang"],
+      "answer": 0,
+      "explanation": "Aur (sejenis buluh) menguatkan tebing, dan tebing menjadi tempat aur tumbuh, jadi kedua-duanya saling membantu. 'Sentiasa bergaduh' ialah maksud 'bagai anjing dengan kucing', dan rupa yang mirip ialah 'bagai pinang dibelah dua'.",
+      "difficulty": 2,
+      "syllabus": ["kssm-f1-bm-peribahasa"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-bm-peribahasa-q3",
+      "lessonId": "j1-bm-peribahasa",
+      "prompt": "Zara menyimpan sedikit wang setiap hari. Selepas setahun, dia dapat membeli sebuah basikal. Peribahasa yang paling sesuai ialah",
+      "choices": ["Sedikit-sedikit, lama-lama jadi bukit.", "Bagai melepaskan anjing tersepit.", "Seperti katak di bawah tempurung.", "Air dicincang tidak akan putus."],
+      "answer": 0,
+      "explanation": "Usaha kecil yang dikumpul lama-kelamaan menjadi banyak. 'Bagai melepaskan anjing tersepit' tentang orang yang tidak mengenang budi, 'katak di bawah tempurung' tentang orang yang berpengetahuan sempit, dan 'air dicincang tidak akan putus' tentang ikatan keluarga.",
+      "difficulty": 2,
+      "syllabus": ["kssm-f1-bm-peribahasa"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-bm-peribahasa-q4",
+      "lessonId": "j1-bm-peribahasa",
+      "prompt": "Simpulan bahasa 'kera sumbang' merujuk kepada",
+      "choices": ["orang yang suka menyendiri dan tidak mahu bergaul", "orang yang nakal dan suka mengusik", "orang yang suka meniru perbuatan orang lain", "orang yang pandai memanjat pokok"],
+      "answer": 0,
+      "explanation": "'Kera sumbang' ialah orang yang tidak mahu bergaul dengan orang lain. Pilihan lain mengaitkan perkataan 'kera' secara harfiah dengan sifat monyet.",
+      "difficulty": 2,
+      "syllabus": ["kssm-f1-bm-peribahasa"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-bm-imbuhan-penjodoh-q1",
+      "lessonId": "j1-bm-imbuhan-penjodoh",
+      "prompt": "Kata dasar 'sapu' apabila menerima awalan meN- menjadi",
+      "choices": ["menyapu", "mensapu", "mengsapu", "memsapu"],
+      "answer": 0,
+      "explanation": "Kata dasar yang bermula dengan huruf s menerima bentuk meny-, dan huruf s itu digugurkan: meN- + sapu menjadi menyapu.",
+      "difficulty": 1,
+      "syllabus": ["kssm-f1-bm-tatabahasa"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-bm-imbuhan-penjodoh-q2",
+      "lessonId": "j1-bm-imbuhan-penjodoh",
+      "prompt": "Ibu membeli dua ___ kain batik di pasar.",
+      "choices": ["helai", "batang", "buah", "ekor"],
+      "answer": 0,
+      "explanation": "'Helai' digunakan untuk benda yang nipis seperti kain, kertas dan daun. 'Batang' untuk benda panjang, 'buah' untuk benda besar seperti rumah dan buku, dan 'ekor' untuk haiwan.",
+      "difficulty": 1,
+      "syllabus": ["kssm-f1-bm-tatabahasa", "uec-j1-bm-sistem-bahasa"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-bm-imbuhan-penjodoh-q3",
+      "lessonId": "j1-bm-imbuhan-penjodoh",
+      "prompt": "Antara ayat berikut, yang manakah menggunakan penjodoh bilangan dengan betul?",
+      "choices": ["Ayah menanam sebatang pokok mangga.", "Seorang kucing tidur di bawah meja.", "Saya membaca sehelai buku cerita.", "Dia membeli seekor kereta baharu."],
+      "answer": 0,
+      "explanation": "Pokok menggunakan penjodoh bilangan 'batang'. Kucing ialah haiwan (seekor), buku menggunakan 'buah' (sebuah buku), dan kereta juga menggunakan 'buah' (sebuah kereta).",
+      "difficulty": 2,
+      "syllabus": ["kssm-f1-bm-tatabahasa", "uec-j1-bm-sistem-bahasa"],
+      "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-bm-imbuhan-penjodoh-q4",
+      "lessonId": "j1-bm-imbuhan-penjodoh",
+      "prompt": "Perkataan 'kebersihan' dibentuk daripada kata dasar 'bersih' dan",
+      "choices": ["apitan ke-...-an", "awalan ber-", "akhiran -han", "sisipan -er-"],
+      "answer": 0,
+      "explanation": "Kata dasarnya 'bersih', dan imbuhan ke- serta -an hadir serentak di depan dan di belakangnya, jadi ia apitan ke-...-an. 'Ber' di sini ialah sebahagian kata dasar, bukan awalan.",
+      "difficulty": 3,
+      "syllabus": ["kssm-f1-bm-tatabahasa", "uec-j1-bm-sistem-bahasa"],
+      "addedOn": "2026-12-12"
+    }
+  ]
+}

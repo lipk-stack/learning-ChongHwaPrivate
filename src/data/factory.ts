@@ -50,7 +50,7 @@ interface SubjectSeed {
   modules: ModuleSeed[];
 }
 
-const defaultPrompt: Record<LanguageCode, string> = {
+export const defaultPrompt: Record<LanguageCode, string> = {
   zh: '哪一项最符合本课重点？',
   ms: 'Pernyataan manakah paling tepat tentang pelajaran ini?',
   en: 'Which statement best matches this lesson?',

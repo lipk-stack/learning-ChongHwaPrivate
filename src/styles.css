@@ -3978,3 +3978,89 @@ input[type="range"] {
     height: 24px;
   }
 }
+
+/* Junior One practice: quiz runner, reading passages and sprint games */
+.practice-bank-grid span.game-icon {
+  margin-top: 0;
+  color: inherit;
+  font-size: 30px;
+  line-height: 1;
+}
+
+.practice-bank-grid small {
+  display: block;
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.quiz-context {
+  max-height: 260px;
+  margin: 12px 0 18px;
+  padding: 16px 18px;
+  overflow-y: auto;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #f7f9fd;
+  font-size: 15px;
+  line-height: 1.8;
+  white-space: pre-line;
+}
+
+.quiz-fill {
+  width: 100%;
+  margin: 14px 0 18px;
+}
+
+.quiz-summary h2 {
+  margin-bottom: 8px;
+}
+
+.practice-set-page .back-link {
+  margin-bottom: 16px;
+}
+
+.quiz-choices button.correct {
+  border-color: #3a9d6a;
+  background: #eaf7f0;
+}
+
+.quiz-choices button.incorrect {
+  border-color: #d2564a;
+  background: #fdeeec;
+}
+
+.quiz-timer.urgent {
+  color: #c2412f;
+}
+
+.sprint-howto,
+.sprint-hint {
+  margin: 10px 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.sprint-chips {
+  display: flex;
+  gap: 10px;
+  margin: 12px 0 18px;
+}
+
+.sprint-chips span {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.sprint-actions {
+  display: flex;
+  gap: 10px;
+}

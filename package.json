@@ -9,7 +9,11 @@
     "preview": "vite preview --host 0.0.0.0",
     "test": "vitest run",
     "test:watch": "vitest",
-    "test:stress": "node tests/stress.mjs"
+    "test:stress": "node tests/stress.mjs",
+    "content:validate": "node scripts/validate-content.mjs",
+    "content:stats": "node scripts/content-stats.mjs",
+    "content:guard": "node scripts/check-topup-files.mjs",
+    "check:content": "npm run content:validate && npm test && npm run build"
   },
   "dependencies": {
     "lucide-react": "^1.25.0",
