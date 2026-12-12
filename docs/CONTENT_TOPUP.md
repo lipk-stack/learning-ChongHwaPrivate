@@ -154,6 +154,10 @@ option must be valid arithmetic that does not equal 24 (the validator computes t
   needs it, written as part of that lesson, never as a separate primary-school set.
 - Age: written for a 12–13-year-old Junior One student. Original wording; never copy a textbook or past paper.
 - Coverage: prefer lessons and syllabus codes with the fewest questions. The check below prints counts.
+- 历史 and 地理 are part of every rotation: include at least one question for `j1-history-zh` or
+  `j1-geography-zh` in each daily run. Their lesson lists, by UEC unit, are in `docs/SYLLABUS_MAP.md`. Good next
+  lessons there: 地理 on Southeast Asia's landforms and on water resources (they line up with KSSM Geografi), and
+  历史 on Johor, Aceh and Portuguese Malacca after 1511.
 
 ## Daily routine (what a scheduled run does)
 

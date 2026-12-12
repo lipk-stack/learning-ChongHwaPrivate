@@ -100,9 +100,38 @@ Form 1 chapters that lead to SPM; they are marked with KSSM codes only.
 
 From the school page: 历史 (UEC) has six units (`uec-j1-hist-1..6`); Sejarah (KSSM) has five
 (`kssm-f1-sej-1..5`: Pengenalan Ilmu Sejarah, Zaman Air Batu, Zaman Prasejarah, Tamadun Dunia dan Sumbangannya,
-Pelaksanaan Kajian Kes). 地理 (UEC) and Geografi (KSSM) have four topic groups each (`uec-j1-geo-1..4`,
-`kssm-f1-geo-1..4`): map skills, physical geography of Malaysia, population and settlement, and economic activity.
-Overlap is strongest in map skills and Malaysia's landforms and climate.
+Pelaksanaan Kajian Kes). 地理 (UEC) has four topic groups (`uec-j1-geo-1..4`): reading maps and finding where we
+live; Malaysia's landforms, climate and ecology; population, settlement and transport; and primary, secondary and
+tertiary industry. Geografi (KSSM) has four (`kssm-f1-geo-1..4`): direction, position and sketch maps of Malaysia;
+the Earth, landforms and drainage (Malaysia and Southeast Asia); population and settlement (Malaysia and Southeast
+Asia); and water resources and domestic waste.
+
+Lessons in 历史 (`j1-history-zh`), by UEC unit (12 December 2026: 17 lessons, each with a detailed lesson and
+3–5 questions):
+
+| Unit | Lessons | Lines up with KSSM Sejarah |
+| --- | --- | --- |
+| 1 历史和历史学习 | `j1-history-method`, `j1-history-time` (公元、世纪、年代) | `kssm-f1-sej-1` Pengenalan Ilmu Sejarah |
+| 2 人类文明的起源与四大古文明 | `j1-history-civilisations`, `j1-history-prehistory`, `j1-history-mesopotamia-egypt`, `j1-history-indus-china` | `kssm-f1-sej-2..4` Zaman Air Batu, Prasejarah, Tamadun Dunia |
+| 3 世界三大宗教 | `j1-history-religions`, `j1-history-buddhism`, `j1-history-christianity`, `j1-history-islam` | — |
+| 4 15至17世纪马来半岛王国 | `j1-history-malay-kingdoms`, `j1-history-malacca-government` | — (Melaka is Form 2 KSSM) |
+| 5 中国近代以前的政治与文化 | `j1-history-china`, `j1-history-qin-han`, `j1-history-china-heritage` | `kssm-f1-sej-4` Tamadun Dunia dan Sumbangannya |
+| 6 欧洲近代以前的政治与文化 | `j1-history-europe`, `j1-history-greece-rome` | `kssm-f1-sej-4` Tamadun Dunia dan Sumbangannya |
+
+Lessons in 地理 (`j1-geography-zh`), by UEC topic group (16 lessons):
+
+| Topic group | Lessons | Lines up with KSSM Geografi |
+| --- | --- | --- |
+| 1 地图 | `j1-geo-map`, `j1-geo-direction` (方位角), `j1-geo-latlong` (经纬度), `j1-geo-scale` (比例尺) | `kssm-f1-geo-1` |
+| 2 地形、气候与生态 | `j1-geo-physical`, `j1-geo-landforms`, `j1-geo-rivers`, `j1-geo-climate`, `j1-geo-ecosystems` | `kssm-f1-geo-2` (landforms, drainage) |
+| 3 人口、聚落与交通 | `j1-geo-population`, `j1-geo-population-malaysia`, `j1-geo-settlements`, `j1-geo-transport` | `kssm-f1-geo-3` |
+| 4 三级产业 | `j1-geo-economy`, `j1-geo-primary`, `j1-geo-secondary-tertiary` | — |
+
+The school page lists units, not lesson-level detail, so the split into lessons is the app's own. Facts in the new
+lessons were checked against museum, statistics-office, MetMalaysia and encyclopaedia sources; figures that sources
+disagree on (for example the lengths of the Rajang and Pahang rivers, or the length of the North–South Expressway)
+are left out rather than guessed. KSSM Sejarah Form 1 covers the Ice Age and prehistory in more detail than UEC
+Junior One; Southeast Asian landforms and water and domestic waste (`kssm-f1-geo-4`) have no 地理 lesson yet.
 
 ### RBT, computing, music, art, PE, guidance
 
