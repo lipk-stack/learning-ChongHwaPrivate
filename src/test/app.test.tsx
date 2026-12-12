@@ -32,7 +32,7 @@ describe('application entry', () => {
 });
 
 describe('Junior One home', () => {
-  it('opens on Junior One and reaches the unit tests, games and Primary 6 bank', () => {
+  it('opens on Junior One and reaches the unit tests and games, with no primary-level bank', () => {
     signIn();
     render(<App />);
     expect(screen.getByText('初一课程完成')).toBeInTheDocument();
@@ -40,7 +40,8 @@ describe('Junior One home', () => {
     fireEvent.click(screen.getByRole('button', { name: /单元测验与游戏/ }));
     expect(screen.getByRole('heading', { name: '初一单元测验' })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: '游戏练习' })).toBeInTheDocument();
-    expect(screen.getByRole('heading', { name: '小学底子复习题库' })).toBeInTheDocument();
+    expect(screen.queryByRole('heading', { name: '小学底子复习题库' })).not.toBeInTheDocument();
+    expect(screen.queryByText(/小六/)).not.toBeInTheDocument();
   });
 
   it('shows that each planned lesson has a lesson and its questions', () => {
@@ -95,11 +96,12 @@ describe('Lesson-first flow', () => {
   });
 
   it('falls back to the lesson summary and key points when a lesson has no guide yet', () => {
-    const lesson = getSubjectsByStage('entrance')[0].modules[0].lessons[0];
+    const subject = getSubjectsByStage('junior-one')[1];
+    const lesson = subject.modules[0].lessons[0];
     signIn();
     render(<App />);
     fireEvent.click(screen.getByRole('button', { name: '课程' }));
-    fireEvent.click(screen.getByRole('button', { name: /小六衔接/ }));
+    fireEvent.click(screen.getByRole('tab', { name: new RegExp(subject.name) }));
     const lessonButton = screen.getAllByRole('button').find((button) => within(button).queryByText(lesson.title));
     fireEvent.click(lessonButton!);
     expect(screen.getByRole('heading', { level: 1, name: lesson.title })).toBeInTheDocument();

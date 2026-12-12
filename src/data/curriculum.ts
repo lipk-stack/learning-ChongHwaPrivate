@@ -1,5 +1,4 @@
 import type { CurriculumStage, LessonRef, Subject } from '../types';
-import { entranceSubjects } from './entrance';
 import { juniorCoreSubjects } from './juniorCore';
 import { juniorCreativeSubjects } from './juniorCreative';
 import { juniorHumanitiesSubjects } from './juniorHumanities';
@@ -8,12 +7,11 @@ import { applyContent } from './content';
 
 export { sources };
 
-// Junior One comes first: it is the app's main course. The entrance subjects stay as the Primary 6 bridge.
+// The app covers high school only, starting with Junior One. Primary-level material was removed on 2026-12-12.
 export const subjects: Subject[] = applyContent([
   ...juniorCoreSubjects,
   ...juniorHumanitiesSubjects,
   ...juniorCreativeSubjects,
-  ...entranceSubjects,
 ]);
 
 export const lessonRefs: LessonRef[] = subjects.flatMap((subject) =>
@@ -37,16 +35,10 @@ export function getLesson(lessonId: string): LessonRef | undefined {
 }
 
 export function getCurriculumStats() {
-  const entrance = getSubjectsByStage('entrance');
   const juniorOne = getSubjectsByStage('junior-one');
   return {
     subjects: subjects.length,
     lessons: lessonRefs.length,
-    entranceSubjects: entrance.length,
-    entranceLessons: entrance.reduce(
-      (sum, subject) => sum + subject.modules.reduce((moduleSum, module) => moduleSum + module.lessons.length, 0),
-      0,
-    ),
     juniorOneSubjects: juniorOne.length,
     juniorOneLessons: juniorOne.reduce(
       (sum, subject) => sum + subject.modules.reduce((moduleSum, module) => moduleSum + module.lessons.length, 0),

@@ -16,7 +16,7 @@ describe('grounded tutor', () => {
   });
 
   it('refuses an unrelated question even when a subject is selected', () => {
-    const answer = answerQuestion('Who won the football World Cup on Mars?', 'entrance-math');
+    const answer = answerQuestion('Who won the football World Cup on Mars?', 'j1-math-zh');
     expect(answer.confidence).toBe('low');
     expect(answer.citations).toEqual([]);
     expect(answer.matches).toEqual([]);

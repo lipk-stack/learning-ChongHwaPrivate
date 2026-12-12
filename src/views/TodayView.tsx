@@ -1,9 +1,9 @@
-import { ArrowRight, BookOpenCheck, CalendarDays, Clock3, Music2, NotebookPen, Sparkles, Star, Flame, Zap } from 'lucide-react';
+import { ArrowRight, BookOpenCheck, CalendarDays, Clock3, Music2, NotebookPen, Star, Flame, Zap } from 'lucide-react';
 import { getCurriculumStats, getSubjectsByStage, lessonRefs } from '../data/curriculum';
 import { contentAddedOn, latestContentDate } from '../data/content';
 import { buildDailyPlan } from '../lib/mastery';
 import { useApp } from '../state/AppContext';
-import { StageSwitch, SubjectMark, accentStyle } from '../components/AppShell';
+import { SubjectMark, accentStyle } from '../components/AppShell';
 
 function formatDay(day: string): string {
   const [, month, date] = day.split('-');
@@ -11,7 +11,7 @@ function formatDay(day: string): string {
 }
 
 export function TodayView() {
-  const { profile, progress, openLesson, setRoute, setStage } = useApp();
+  const { profile, progress, openLesson, setRoute } = useApp();
   const plan = buildDailyPlan(progress, 4);
   const stats = getCurriculumStats();
   const completedJunior = lessonRefs.filter(
@@ -31,7 +31,6 @@ export function TodayView() {
           <h1>{profile.name}，今天把一件事真正弄懂。</h1>
           <p className="lead">先读懂一课，再做几道题检查。今天约 {totalMinutes} 分钟。</p>
         </div>
-        <StageSwitch />
       </header>
 
       <div className="two-col">
@@ -109,18 +108,12 @@ export function TodayView() {
           </section>
 
           <button className="tile-button" type="button" onClick={() => {
-            setStage('junior-one');
             const music = getSubjectsByStage('junior-one').find((subject) => subject.id === 'j1-music');
             const lesson = music?.modules[0]?.lessons[2];
             if (lesson) openLesson(lesson.id);
           }}>
             <span className="tile-icon"><Music2 aria-hidden="true" /></span>
             <span className="row-main"><small>今日音乐休息</small><strong>用节拍拼出 4/4 小节</strong></span>
-            <ArrowRight className="row-arrow" aria-hidden="true" />
-          </button>
-          <button className="tile-button" type="button" onClick={() => { setStage('entrance'); setRoute('courses'); }}>
-            <span className="tile-icon"><Sparkles aria-hidden="true" /></span>
-            <span className="row-main"><strong>小六衔接复习</strong><small>{stats.entranceSubjects} 科 · {stats.entranceLessons} 节基础课，打稳小学底子</small></span>
             <ArrowRight className="row-arrow" aria-hidden="true" />
           </button>
           <div className="note-card">

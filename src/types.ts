@@ -1,5 +1,5 @@
 export type LanguageCode = 'zh' | 'ms' | 'en' | 'zh-en';
-export type CurriculumStage = 'entrance' | 'junior-one';
+export type CurriculumStage = 'junior-one';
 export type ActivityKind =
   | 'story'
   | 'puzzle'

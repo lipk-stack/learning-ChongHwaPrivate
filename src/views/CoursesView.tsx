@@ -3,7 +3,7 @@ import { ArrowRight, BookMarked, CheckCircle2, Circle, Clock3, NotebookPen, Sear
 import { getSubject, getSubjectsByStage } from '../data/curriculum';
 import { subjectMastery } from '../lib/mastery';
 import { useApp } from '../state/AppContext';
-import { StageSwitch, SubjectMark, accentStyle } from '../components/AppShell';
+import { SubjectMark, accentStyle } from '../components/AppShell';
 import type { Lesson } from '../types';
 
 export function CoursesView() {
@@ -40,10 +40,9 @@ export function CoursesView() {
       <header className="page-header">
         <div>
           <p className="eyebrow">完整课程地图</p>
-          <h1>{stage === 'entrance' ? '小六衔接复习' : '初一全科课程'}</h1>
-          <p className="lead">{stage === 'entrance' ? '先打稳五科基础，再用限时任务练速度和准确度。' : '每一课先读课文，再做几道题检查。按隆中华校方课程简介整理。'}</p>
+          <h1>初一全科课程</h1>
+          <p className="lead">每一课先读课文，再做几道题检查。按隆中华校方课程简介整理。</p>
         </div>
-        <StageSwitch />
       </header>
 
       <div className="subject-tabs" role="tablist" aria-label="选择科目">

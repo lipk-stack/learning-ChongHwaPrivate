@@ -1,67 +1,6 @@
 import type { QuizItem } from '../components/QuizRunner';
-import bank from '../content/bridge/primary6-bank.json';
 import { lessonRefs } from './curriculum';
 import { latestContentDate } from './content';
-
-/** Primary 6 bridge bank, carried over from the earlier version of the app. */
-interface BankQuestion {
-  id: string;
-  prompt: string;
-  type: 'mcq' | 'fill';
-  choices?: string[];
-  answer?: number;
-  accept?: string[];
-  explanation: string;
-}
-
-interface BankSubject {
-  id: string;
-  title?: string;
-  icon?: string;
-  questions: BankQuestion[];
-}
-
-interface BankPassage {
-  id: string;
-  subjectId?: string;
-  title: string;
-  icon?: string;
-  intro?: string;
-  body: string;
-  questions: BankQuestion[];
-}
-
-const bridge = bank as unknown as { subjects: BankSubject[]; passages: BankPassage[] };
-
-function toItem(question: BankQuestion, context?: string): QuizItem {
-  if (question.type === 'fill') {
-    return { id: question.id, prompt: question.prompt, accept: question.accept ?? [], explanation: question.explanation, points: 10, context };
-  }
-  const choices = (question.choices ?? []).map((text, index) => ({ id: String.fromCharCode(97 + index), text }));
-  return {
-    id: question.id,
-    prompt: question.prompt,
-    choices,
-    answerId: choices[question.answer ?? 0]?.id,
-    explanation: question.explanation,
-    points: 10,
-    context,
-  };
-}
-
-export const bridgeSubjects = bridge.subjects.map((subject) => ({
-  id: subject.id,
-  title: subject.title ?? subject.id,
-  icon: subject.icon ?? '📘',
-  items: subject.questions.map((question) => toItem(question)),
-}));
-
-export const bridgePassages = bridge.passages.map((passage) => ({
-  id: passage.id,
-  title: passage.title,
-  icon: passage.icon ?? '📖',
-  items: passage.questions.map((question) => toItem(question, passage.body)),
-}));
 
 /** Junior One questions per subject (only the real content questions, not lesson placeholders). */
 export function juniorQuestionPool(subjectId: string): QuizItem[] {

@@ -33,7 +33,7 @@ export function SettingsView() {
           <dl className="facts">
             <div><dt>年龄</dt><dd>{profile.age} 岁</dd></div>
             <div><dt>目前学校</dt><dd>{profile.currentSchool}</dd></div>
-            <div><dt>目标</dt><dd>KL 校本部 · 入学＋初一</dd></div>
+            <div><dt>目标</dt><dd>KL 校本部 · 初中（初一起）</dd></div>
           </dl>
           <label className="field-label">每日专注目标：{minutes} 分钟<input type="range" min="15" max="60" step="5" value={minutes} onChange={(event) => setMinutes(Number(event.target.value))} /></label>
         </section>
