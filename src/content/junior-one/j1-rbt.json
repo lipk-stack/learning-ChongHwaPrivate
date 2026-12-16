@@ -1,0 +1,61 @@
+{
+  "subjectId": "j1-rbt",
+  "modules": [],
+  "lessons": [],
+  "questions": [
+    {
+      "id": "j1-rbt-process-q1",
+      "lessonId": "j1-rbt-process",
+      "prompt": "Apakah maksud iterasi dalam proses reka bentuk?",
+      "choices": [
+        "Membina prototaip sekali sahaja, kemudian terus menghantarnya",
+        "Kitaran menguji dan menambah baik reka bentuk berulang kali",
+        "Melakar satu idea sahaja dengan sangat kemas",
+        "Membeli produk sedia ada sebagai rujukan"
+      ],
+      "answer": 1,
+      "explanation": "Iterasi ialah kitaran menguji dan menambah baik. Keputusan ujian membawa kita kembali ke peringkat awal untuk memperbaiki idea, jadi proses reka bentuk tidak selesai selepas prototaip pertama.",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-rbt"
+      ],
+      "addedOn": "2026-12-17"
+    },
+    {
+      "id": "j1-rbt-process-q2",
+      "lessonId": "j1-rbt-process",
+      "prompt": "Kriteria sebuah pemegang telefon ialah 'tidak tumbang apabila meja diketuk'. Ujian manakah yang paling sesuai?",
+      "choices": [
+        "Bertanya kepada rakan sama ada mereka suka warnanya",
+        "Meletakkan telefon pada pemegang, mengetuk meja perlahan-lahan dan memerhati",
+        "Menimbang kadbod yang digunakan",
+        "Mengecat pemegang supaya kelihatan kemas"
+      ],
+      "answer": 1,
+      "explanation": "Ujian mesti dilakukan terhadap kriteria. Kriterianya tentang kestabilan apabila meja diketuk, jadi ujiannya ialah mengetuk meja dan memerhati sama ada pemegang tumbang.",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-rbt"
+      ],
+      "addedOn": "2026-12-17"
+    },
+    {
+      "id": "j1-rbt-process-q3",
+      "lessonId": "j1-rbt-process",
+      "prompt": "Mengapakah matriks penilaian digunakan semasa memilih idea?",
+      "choices": [
+        "Supaya idea yang paling disukai sentiasa dipilih",
+        "Untuk memberi skor kepada setiap idea bagi setiap kriteria supaya pilihan dibuat dengan adil",
+        "Supaya murid tidak perlu menjana lebih daripada satu idea",
+        "Untuk menggantikan ujian prototaip"
+      ],
+      "answer": 1,
+      "explanation": "Matriks penilaian memberi skor kepada setiap idea bagi setiap kriteria. Jumlah skor membantu memilih dengan adil, bukan sekadar mengikut idea yang paling disukai. Prototaip masih perlu diuji selepas itu.",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-rbt"
+      ],
+      "addedOn": "2026-12-17"
+    }
+  ]
+}

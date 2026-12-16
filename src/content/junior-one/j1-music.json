@@ -1,0 +1,115 @@
+{
+  "subjectId": "j1-music",
+  "modules": [],
+  "lessons": [],
+  "questions": [
+    {
+      "id": "j1-music-staff-q1",
+      "lessonId": "j1-music-staff",
+      "prompt": "高音谱表中，第三间是什么音？",
+      "choices": [
+        "C",
+        "A",
+        "E",
+        "B"
+      ],
+      "answer": 0,
+      "explanation": "高音谱表四个间由下往上是 F、A、C、E，所以第三间是 C，比中央 C 高一个八度。选 B 是把第三线和第三间弄混了。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-music"
+      ],
+      "addedOn": "2026-12-17"
+    },
+    {
+      "id": "j1-music-staff-q2",
+      "lessonId": "j1-music-staff",
+      "prompt": "在高音谱号中，旋律从第一线跳到第二线，再跳到第三线。三个音的音名依次是什么？",
+      "choices": [
+        "E、F、G",
+        "E、G、B",
+        "F、A、C",
+        "C、E、G"
+      ],
+      "answer": 1,
+      "explanation": "高音谱表五条线由下往上是 E、G、B、D、F。线到相邻的线是跳进，中间隔着一个间，所以每次跳过一个音名：E、G、B。E、F、G 是把线和间连着数了。",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-music"
+      ],
+      "addedOn": "2026-12-17"
+    },
+    {
+      "id": "j1-music-staff-q3",
+      "lessonId": "j1-music-staff",
+      "prompt": "中央 C 在低音谱表里写在哪个位置？",
+      "choices": [
+        "下加一线",
+        "第三线",
+        "上加一线",
+        "第一间"
+      ],
+      "answer": 2,
+      "explanation": "中央 C 在高音谱表写在下加一线，在低音谱表写在上加一线，所以它刚好在大谱表的两个谱表之间。",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-music"
+      ],
+      "addedOn": "2026-12-17"
+    },
+    {
+      "id": "j1-music-rhythm-q1",
+      "lessonId": "j1-music-rhythm",
+      "prompt": "以四分音符为一拍，4/4 拍的一个小节里有：一个附点四分音符、一个八分音符、一个二分音符。总共几拍？",
+      "choices": [
+        "3 拍",
+        "3.5 拍",
+        "4 拍",
+        "4.5 拍"
+      ],
+      "answer": 2,
+      "explanation": "附点四分音符 = 1 + 0.5 = 1.5 拍，八分音符 0.5 拍，二分音符 2 拍，合计 1.5 + 0.5 + 2 = 4 拍。若以为附点固定加一拍，就会误算成 4.5 拍。",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-music"
+      ],
+      "addedOn": "2026-12-17"
+    },
+    {
+      "id": "j1-music-rhythm-q2",
+      "lessonId": "j1-music-rhythm",
+      "prompt": "3/4 拍的一个小节里已经有一个二分音符和一个八分音符。还差多少拍，可以怎样补足？",
+      "choices": [
+        "还差半拍，可补一个八分休止符",
+        "还差 1 拍，可补一个四分音符",
+        "还差 1.5 拍，可补一个附点四分音符",
+        "不差，已经满了"
+      ],
+      "answer": 0,
+      "explanation": "二分音符 2 拍加八分音符 0.5 拍是 2.5 拍，3/4 拍每小节 3 拍，所以还差 0.5 拍，可补一个八分音符或八分休止符。",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-music"
+      ],
+      "addedOn": "2026-12-17"
+    },
+    {
+      "id": "j1-music-rhythm-q3",
+      "lessonId": "j1-music-rhythm",
+      "prompt": "简谱写成「5 － －」，这个音一共唱几拍？",
+      "choices": [
+        "1 拍",
+        "2 拍",
+        "3 拍",
+        "4 拍"
+      ],
+      "answer": 2,
+      "explanation": "简谱里数字本身是一拍，每加一条短横线「－」就多一拍。5 后面有两条短横线，所以是 1 + 2 = 3 拍。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-music"
+      ],
+      "addedOn": "2026-12-17"
+    }
+  ]
+}

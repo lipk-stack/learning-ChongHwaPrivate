@@ -1,0 +1,61 @@
+{
+  "subjectId": "j1-computing",
+  "modules": [],
+  "lessons": [],
+  "questions": [
+    {
+      "id": "j1-scratch-loop-q1",
+      "lessonId": "j1-scratch-loop",
+      "prompt": "想让 Scratch 角色走一个正方形（走 4 条边），最适合用哪一种积木？",
+      "choices": [
+        "重复执行（forever）",
+        "重复执行（4）次（repeat 4）",
+        "重复执行直到 < >（repeat until）",
+        "如果 < > 那么（if）"
+      ],
+      "answer": 1,
+      "explanation": "知道要重复几次时，用固定次数的「重复执行（4）次」最合适。用 forever 角色会一直走下去停不了；「如果」不是循环。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-17"
+    },
+    {
+      "id": "j1-scratch-loop-q2",
+      "lessonId": "j1-scratch-loop",
+      "prompt": "小明把「如果 <碰到（舞台边缘）？> 那么 说（哎呀！）」直接接在绿旗积木下面，没有放进任何循环。角色后来走到边缘时会怎样？",
+      "choices": [
+        "每次碰到边缘都会说「哎呀！」",
+        "不会有反应，因为「如果」只在开始时检查了一次",
+        "程序出错，无法运行",
+        "角色会自动反弹"
+      ],
+      "answer": 1,
+      "explanation": "「如果」只检查一次。要在整个游戏中一直检查，就要把它放进「重复执行」里面。自动反弹要用「碰到边缘就反弹」积木。",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-17"
+    },
+    {
+      "id": "j1-scratch-loop-q3",
+      "lessonId": "j1-scratch-loop",
+      "prompt": "在「如果 < > 那么……否则」（if then else）积木中，条件为假时会怎样？",
+      "choices": [
+        "跳过，什么也不做",
+        "执行上半部的积木",
+        "执行「否则」下面的积木",
+        "一直等到条件变成真"
+      ],
+      "answer": 2,
+      "explanation": "if-else 一定会走两条路的其中一条：条件为真执行上半部，为假执行「否则」部分。「跳过，什么也不做」是没有「否则」的「如果 < > 那么」。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-17"
+    }
+  ]
+}

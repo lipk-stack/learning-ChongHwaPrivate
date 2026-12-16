@@ -1,0 +1,43 @@
+{
+  "subjectId": "j1-guidance",
+  "modules": [],
+  "lessons": [],
+  "questions": [
+    {
+      "id": "j1-guidance-time-q1",
+      "lessonId": "j1-guidance-time",
+      "prompt": "下列哪一项属于「重要但不紧急」的事？",
+      "choices": [
+        "明天要交的华文作文",
+        "下个月考试的平时复习",
+        "群组里不停跳出的聊天信息",
+        "无目的地一直刷短视频"
+      ],
+      "answer": 1,
+      "explanation": "平时复习对考试影响很大，但没有马上要完成的时间压力，所以是重要但不紧急，应该提前排进计划。明天要交的作文是又重要又紧急。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-guidance"
+      ],
+      "addedOn": "2026-12-17"
+    },
+    {
+      "id": "j1-guidance-time-q2",
+      "lessonId": "j1-guidance-time",
+      "prompt": "下面哪一条计划最容易让人马上开始执行？",
+      "choices": [
+        "复习科学",
+        "今晚把所有科目都复习完",
+        "用 10 分钟回忆细胞结构，再用 10 分钟做 3 题",
+        "有空的时候读一读书"
+      ],
+      "answer": 2,
+      "explanation": "好的小步写清楚动作，又能在 15 至 25 分钟内完成，所以容易开始。只写科目名太大太模糊，「全部复习完」又排得太满。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-guidance"
+      ],
+      "addedOn": "2026-12-17"
+    }
+  ]
+}

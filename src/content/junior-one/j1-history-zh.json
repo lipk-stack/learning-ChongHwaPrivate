@@ -1692,6 +1692,24 @@
         "uec-j1-hist-5"
       ],
       "addedOn": "2026-12-12"
+    },
+    {
+      "id": "j1-history-qin-han-q6",
+      "lessonId": "j1-history-qin-han",
+      "prompt": "汉武帝在长安设立太学，以什么作为教材？",
+      "choices": [
+        "法家的法令",
+        "儒家的五经",
+        "佛教的经书",
+        "秦朝的小篆字帖"
+      ],
+      "answer": 1,
+      "explanation": "汉武帝采纳「罢黜百家，独尊儒术」的建议，公元前124年设立太学，以儒家的五经为教材，学习五经成为做官的重要途径。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-5"
+      ],
+      "addedOn": "2026-12-17"
     }
   ]
 }
