@@ -1,0 +1,187 @@
+{
+  "subjectId": "j1-art",
+  "modules": [],
+  "lessons": [],
+  "questions": [
+    {
+      "id": "j1-art-form-q1",
+      "lessonId": "j1-art-form",
+      "prompt": "画素描静物时，物体本身最暗的地方是哪里？",
+      "choices": [
+        "亮面",
+        "反光",
+        "明暗交界线",
+        "高光"
+      ],
+      "answer": 2,
+      "explanation": "明暗交界线在亮部和暗部交界处，是物体本身最暗的地方。反光虽然在暗部，但受到桌面反射的光，比暗面稍亮。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-art"
+      ],
+      "addedOn": "2026-12-18"
+    },
+    {
+      "id": "j1-art-form-q2",
+      "lessonId": "j1-art-form",
+      "prompt": "暗面里的反光应该画得多亮？",
+      "choices": [
+        "比亮面更亮",
+        "比暗面稍亮，但不能亮过灰面",
+        "和高光一样亮",
+        "和投影一样深"
+      ],
+      "answer": 1,
+      "explanation": "反光是暗面受到周围反射光的部分，比暗面稍亮，但它仍属于暗部，不能亮过灰面，否则物体会失去立体感。",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-art"
+      ],
+      "addedOn": "2026-12-18"
+    },
+    {
+      "id": "j1-art-form-q3",
+      "lessonId": "j1-art-form",
+      "prompt": "想把画面某一处加深，哪一种做法正确？",
+      "choices": [
+        "用力压笔一次涂黑",
+        "用手指把铅笔灰抹开",
+        "换较软的铅笔（如 4B），用交叉排线一层层加深",
+        "换成 2H 铅笔多涂几遍"
+      ],
+      "answer": 2,
+      "explanation": "B 越大越软越深，需要更深时用交叉排线一层层加深，而不是用力压笔。用手指涂抹会让画面发灰发脏；2H 是硬铅笔，颜色浅。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-art"
+      ],
+      "addedOn": "2026-12-18"
+    },
+    {
+      "id": "j1-art-composition-q1",
+      "lessonId": "j1-art-composition",
+      "prompt": "用三分法构图时，主体通常放在哪里？",
+      "choices": [
+        "画面正中央",
+        "横竖三分线的交叉点附近",
+        "紧贴画面最边缘",
+        "画面外面"
+      ],
+      "answer": 1,
+      "explanation": "三分法把画面横竖各分成三份，得到四个交叉点。主体放在交叉点附近，通常比放在正中间更生动。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-art"
+      ],
+      "addedOn": "2026-12-18"
+    },
+    {
+      "id": "j1-art-composition-q2",
+      "lessonId": "j1-art-composition",
+      "prompt": "想让画面给人动感、紧张的感觉，最适合哪一种构图？",
+      "choices": [
+        "水平式构图",
+        "三角形构图",
+        "斜线（对角线）构图",
+        "对称构图"
+      ],
+      "answer": 2,
+      "explanation": "斜线构图让画面有倾斜和运动的感觉，例如奔跑的运动员。水平式构图平静开阔，三角形和对称构图则稳定庄重。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-art"
+      ],
+      "addedOn": "2026-12-18"
+    },
+    {
+      "id": "j1-art-perspective-q1",
+      "lessonId": "j1-art-perspective",
+      "prompt": "在一点透视中，消失点一定落在哪里？",
+      "choices": [
+        "画面正中央",
+        "地平线上",
+        "物体的正面上",
+        "纸的上边缘"
+      ],
+      "answer": 1,
+      "explanation": "一点透视只有一个消失点，而且一定在地平线上。地平线和观察者眼睛一样高，所以消失点不一定在画面正中央。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-art"
+      ],
+      "addedOn": "2026-12-18"
+    },
+    {
+      "id": "j1-art-perspective-q2",
+      "lessonId": "j1-art-perspective",
+      "prompt": "地平线画在纸的中间，一个盒子画在地平线下方。你能看到盒子的哪一面？",
+      "choices": [
+        "顶面",
+        "底面",
+        "顶面和底面都看得到",
+        "既看不到顶面也看不到底面"
+      ],
+      "answer": 0,
+      "explanation": "物体在地平线下方，就是比眼睛低，所以能看到它的顶面。在地平线上方能看到底面；被地平线穿过的物体两面都看不到。",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-art"
+      ],
+      "addedOn": "2026-12-18"
+    },
+    {
+      "id": "j1-art-perspective-q3",
+      "lessonId": "j1-art-perspective",
+      "prompt": "用一点透视画走廊时，门框的竖边应该怎样画？",
+      "choices": [
+        "连向消失点",
+        "保持垂直",
+        "向消失点倾斜一点",
+        "画成弧线"
+      ],
+      "answer": 1,
+      "explanation": "在一点透视中，往深处延伸的线才连向消失点，横线保持水平，竖线保持垂直。门框的竖边是竖线，所以保持垂直。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-art"
+      ],
+      "addedOn": "2026-12-18"
+    },
+    {
+      "id": "j1-art-watercolour-q1",
+      "lessonId": "j1-art-watercolour",
+      "prompt": "水彩画里最亮的高光通常怎样表现？",
+      "choices": [
+        "最后用白颜料点上去",
+        "保留纸的白色",
+        "用铅笔把那里涂亮",
+        "先涂黑色再涂黄色"
+      ],
+      "answer": 1,
+      "explanation": "水彩颜料是透明的，很难把颜色盖回白色，所以要在下笔前计划好留白，保留纸的白色作为最亮的部分。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-art"
+      ],
+      "addedOn": "2026-12-18"
+    },
+    {
+      "id": "j1-art-watercolour-q2",
+      "lessonId": "j1-art-watercolour",
+      "prompt": "想画柔和、晕开的云和远山，应该用哪一种技法？",
+      "choices": [
+        "干画法",
+        "湿画法",
+        "平涂",
+        "用细笔勾硬边"
+      ],
+      "answer": 1,
+      "explanation": "湿画法是在湿纸上或趁颜色未干时加色，颜色自然晕开，边缘柔和模糊，适合天空、云和远山。干画法的边缘清晰硬朗。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-art"
+      ],
+      "addedOn": "2026-12-18"
+    }
+  ]
+}

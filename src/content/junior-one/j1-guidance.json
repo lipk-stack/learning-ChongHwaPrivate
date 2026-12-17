@@ -38,6 +38,42 @@
         "school-j1-guidance"
       ],
       "addedOn": "2026-12-17"
+    },
+    {
+      "id": "j1-guidance-study-q1",
+      "lessonId": "j1-guidance-study",
+      "prompt": "下面哪一种做法属于「主动回忆」？",
+      "choices": [
+        "用荧光笔把重点画满",
+        "把课本从头到尾再读一遍",
+        "合上课本，在白纸上写下记得的重点",
+        "考试前一天连续读三小时"
+      ],
+      "answer": 2,
+      "explanation": "主动回忆是不看答案，尝试把学过的内容提取出来。合上书写下重点就是这样做；重读和画重点只会让内容看起来眼熟。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-guidance"
+      ],
+      "addedOn": "2026-12-18"
+    },
+    {
+      "id": "j1-guidance-study-q2",
+      "lessonId": "j1-guidance-study",
+      "prompt": "题目问「下列哪一项不正确」，小华却选了一个正确的说法。这属于哪一种错因？",
+      "choices": [
+        "概念不清",
+        "审题错误",
+        "计算粗心",
+        "时间不够"
+      ],
+      "answer": 1,
+      "explanation": "小华没有看清题目要找的是「不正确」的一项，这是审题错误。改正方法是先圈出题目中的关键词再作答。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-guidance"
+      ],
+      "addedOn": "2026-12-18"
     }
   ]
 }

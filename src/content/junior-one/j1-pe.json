@@ -56,6 +56,42 @@
         "school-j1-pe"
       ],
       "addedOn": "2026-12-17"
+    },
+    {
+      "id": "j1-pe-nutrition-core-q1",
+      "lessonId": "j1-pe-nutrition-core",
+      "prompt": "根据马来西亚卫生部的健康餐盘，餐盘的一半应该放什么？",
+      "choices": [
+        "主食",
+        "蛋白质",
+        "蔬菜和水果",
+        "甜点"
+      ],
+      "answer": 2,
+      "explanation": "健康餐盘用「四分之一、四分之一、一半」来搭配：一半放蔬菜和水果，四分之一放主食，四分之一放蛋白质。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-pe"
+      ],
+      "addedOn": "2026-12-18"
+    },
+    {
+      "id": "j1-pe-nutrition-core-q2",
+      "lessonId": "j1-pe-nutrition-core",
+      "prompt": "做平板支撑时，哪一个姿势是正确的？",
+      "choices": [
+        "臀部翘高，减轻腹部压力",
+        "臀部下塌，让腰往下沉",
+        "手肘在肩膀正下方，头、背、臀成一直线",
+        "憋住气，撑得越久越好"
+      ],
+      "answer": 2,
+      "explanation": "平板支撑要手肘在肩膀正下方，头、背、臀成一直线，臀部不翘高也不下塌，并且正常呼吸。核心训练重在姿势和控制，不是比谁撑得久。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-pe"
+      ],
+      "addedOn": "2026-12-18"
     }
   ]
 }

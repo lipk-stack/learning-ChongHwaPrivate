@@ -56,6 +56,78 @@
         "school-j1-computing"
       ],
       "addedOn": "2026-12-17"
+    },
+    {
+      "id": "j1-scratch-variable-q1",
+      "lessonId": "j1-scratch-variable",
+      "prompt": "变量 score 原来是 5，执行「将（score）增加（−2）」后，score 是多少？",
+      "choices": [
+        "−2",
+        "3",
+        "7",
+        "10"
+      ],
+      "answer": 1,
+      "explanation": "「增加」是在原来的值上加，填负数就是减少：5 + (−2) = 3。如果用的是「将（score）设为（−2）」，答案才会是 −2。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-18"
+    },
+    {
+      "id": "j1-scratch-variable-q2",
+      "lessonId": "j1-scratch-variable",
+      "prompt": "下列哪一个运算积木的结果是 true 或 false，可以放进「如果 < > 那么」里？",
+      "choices": [
+        "（ ）+（ ）",
+        "在（1）和（10）之间取随机数",
+        "（score）>（9）",
+        "四舍五入（ ）"
+      ],
+      "answer": 2,
+      "explanation": "比较运算符（>、<、=）的结果是真或假，是六角形积木，可以放进「如果」里。加法、随机数和四舍五入的结果都是数字，是圆角积木。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-18"
+    },
+    {
+      "id": "j1-ai-intro-q1",
+      "lessonId": "j1-ai-intro",
+      "prompt": "邮箱自动把邮件分成「垃圾邮件」或「正常邮件」，这属于哪一类 AI 任务？",
+      "choices": [
+        "识别／分类",
+        "预测",
+        "生成",
+        "排时间表"
+      ],
+      "answer": 0,
+      "explanation": "判断输入属于哪一类，就是识别／分类。预测是估计未来或未知的结果，例如导航估计行程时间；生成是产生新的文字、图片或声音。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-18"
+    },
+    {
+      "id": "j1-ai-intro-q2",
+      "lessonId": "j1-ai-intro",
+      "prompt": "一个垃圾邮件过滤模型测试了 200 封邮件，判断正确 180 封。它的准确率是多少？",
+      "choices": [
+        "18%",
+        "80%",
+        "90%",
+        "180%"
+      ],
+      "answer": 2,
+      "explanation": "准确率 = 判断正确的数量 ÷ 测试的总数量 = 180 ÷ 200 = 0.9，也就是 90%。准确率高也不代表永远不会错。",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-18"
     }
   ]
 }

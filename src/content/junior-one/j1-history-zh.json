@@ -1710,6 +1710,24 @@
         "uec-j1-hist-5"
       ],
       "addedOn": "2026-12-17"
+    },
+    {
+      "id": "j1-history-malay-kingdoms-q4",
+      "lessonId": "j1-history-malay-kingdoms",
+      "prompt": "马六甲王朝设立的四位沙班达尔（港务官）主要负责什么？",
+      "choices": [
+        "带兵抵抗葡萄牙人",
+        "管理不同地区来的商人，安排货仓并征收税务",
+        "主持宫廷的宗教仪式",
+        "出使中国朝见明朝皇帝"
+      ],
+      "answer": 1,
+      "explanation": "四位沙班达尔各自负责不同地区来的商人，安排货仓、管理市场并征收税务。完善的港口制度吸引了各地商人，是马六甲兴盛的原因之一。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-4"
+      ],
+      "addedOn": "2026-12-18"
     }
   ]
 }

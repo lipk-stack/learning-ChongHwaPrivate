@@ -1767,6 +1767,24 @@
         "uec-j1-geo-1"
       ],
       "addedOn": "2026-12-17"
+    },
+    {
+      "id": "j1-geo-population-q4",
+      "lessonId": "j1-geo-population",
+      "prompt": "房屋沿着公路、河流或海岸排成一长条，这是哪一种聚落形态？",
+      "choices": [
+        "集中型",
+        "线型",
+        "分散型",
+        "环型"
+      ],
+      "answer": 1,
+      "explanation": "按照房屋排列的形状，聚落分成集中型、线型和分散型。沿着公路、河流或海岸排成一长条的是线型；房屋零散分布的是分散型。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-geo-3"
+      ],
+      "addedOn": "2026-12-18"
     }
   ]
 }
