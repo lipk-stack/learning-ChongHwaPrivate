@@ -1,4 +1,6 @@
 # Cloudflare Pages headers. Without a 404.html, Pages serves index.html for unknown paths (single-page app).
+/*
+  X-Robots-Tag: noindex, nofollow
 /sw.js
   Cache-Control: no-cache
 /workbox-*.js
