@@ -110,6 +110,78 @@
         "school-j1-music"
       ],
       "addedOn": "2026-12-17"
+    },
+    {
+      "id": "j1-music-sound-q1",
+      "lessonId": "j1-music-sound",
+      "prompt": "用更大的力气敲同一个鼓，鼓声会有什么变化？",
+      "choices": [
+        "音变高",
+        "声音变强（更响），音高不变",
+        "音变低",
+        "音色变成小号的声音"
+      ],
+      "answer": 1,
+      "explanation": "用力敲鼓使振幅变大，所以声音更强。音高由频率决定，用力敲不会让音变高。生活中把大声说成高音，在音乐里是不对的。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-music"
+      ],
+      "addedOn": "2026-12-19"
+    },
+    {
+      "id": "j1-music-sound-q2",
+      "lessonId": "j1-music-sound",
+      "prompt": "标准音 A4 的频率是 440 Hz。比它高一个八度的 A，频率是多少？",
+      "choices": [
+        "220 Hz",
+        "450 Hz",
+        "880 Hz",
+        "1 320 Hz"
+      ],
+      "answer": 2,
+      "explanation": "频率增加一倍就高一个八度，所以 440 Hz 往上一个八度是 880 Hz，往下一个八度是 220 Hz。",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-music"
+      ],
+      "addedOn": "2026-12-19"
+    },
+    {
+      "id": "j1-music-meter-q1",
+      "lessonId": "j1-music-meter",
+      "prompt": "拍号 3/4 上方的数字 3 表示什么？",
+      "choices": [
+        "以三分音符为一拍",
+        "每小节有 3 拍",
+        "乐曲有 3 段",
+        "每分钟 3 拍"
+      ],
+      "answer": 1,
+      "explanation": "拍号上方数字表示每小节几拍，下方数字表示以几分音符为一拍。3/4 就是以四分音符为一拍，每小节 3 拍，读作「四三拍」。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-music"
+      ],
+      "addedOn": "2026-12-19"
+    },
+    {
+      "id": "j1-music-meter-q2",
+      "lessonId": "j1-music-meter",
+      "prompt": "6/8 拍每小节有几拍？以什么音符为一拍？",
+      "choices": [
+        "6 拍，以八分音符为一拍",
+        "8 拍，以六分音符为一拍",
+        "3 拍，以四分音符为一拍",
+        "6 拍，以四分音符为一拍"
+      ],
+      "answer": 0,
+      "explanation": "6/8 读作「八六拍」，上方 6 是每小节 6 拍，下方 8 表示以八分音符为一拍。它的强弱规律是强、弱、弱、次强、弱、弱。",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-music"
+      ],
+      "addedOn": "2026-12-19"
     }
   ]
 }

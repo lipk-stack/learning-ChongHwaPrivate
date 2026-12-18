@@ -1728,6 +1728,24 @@
         "uec-j1-hist-4"
       ],
       "addedOn": "2026-12-18"
+    },
+    {
+      "id": "j1-history-china-q4",
+      "lessonId": "j1-history-china",
+      "prompt": "隋朝开创的科举制度，最后在哪一年废除？",
+      "choices": [
+        "1279年",
+        "1644年",
+        "1905年",
+        "1912年"
+      ],
+      "answer": 2,
+      "explanation": "科举从隋朝开创，唐朝完善，宋朝扩大，一直实行到清朝末年，在1905年废除，前后约1300年。1912年是清朝结束的年份。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-5"
+      ],
+      "addedOn": "2026-12-19"
     }
   ]
 }

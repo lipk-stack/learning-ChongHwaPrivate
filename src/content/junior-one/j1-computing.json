@@ -128,6 +128,78 @@
         "school-j1-computing"
       ],
       "addedOn": "2026-12-18"
+    },
+    {
+      "id": "j1-scratch-interface-q1",
+      "lessonId": "j1-scratch-interface",
+      "prompt": "Scratch 舞台中心的坐标是什么？",
+      "choices": [
+        "(240, 180)",
+        "(0, 0)",
+        "(−240, −180)",
+        "(480, 360)"
+      ],
+      "answer": 1,
+      "explanation": "Scratch 舞台宽 480、高 360，中心是 (0, 0)。x 约从 −240 到 240，y 约从 −180 到 180，所以 (240, 180) 是右上角。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-19"
+    },
+    {
+      "id": "j1-scratch-interface-q2",
+      "lessonId": "j1-scratch-interface",
+      "prompt": "角色的方向设为 0 时，它面向哪里？",
+      "choices": [
+        "向右",
+        "向上",
+        "向下",
+        "向左"
+      ],
+      "answer": 1,
+      "explanation": "Scratch 用度数表示方向：90 是向右（预设方向），0 是向上，180 是向下，−90 是向左。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-19"
+    },
+    {
+      "id": "j1-scratch-sequence-q1",
+      "lessonId": "j1-scratch-sequence",
+      "prompt": "下列哪一块是帽子积木，只能放在脚本最上面？",
+      "choices": [
+        "移动（10）步",
+        "当绿旗被点击",
+        "等待（1）秒",
+        "说（你好！）（2）秒"
+      ],
+      "answer": 1,
+      "explanation": "事件积木顶部是圆弧形，像一顶帽子，只能放在脚本最上面，用来触发脚本开始。没有帽子积木的脚本不会自动执行。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-19"
+    },
+    {
+      "id": "j1-scratch-sequence-q2",
+      "lessonId": "j1-scratch-sequence",
+      "prompt": "「广播（下一幕）」和「广播（下一幕）并等待」有什么不同？",
+      "choices": [
+        "没有不同",
+        "前者发出讯息后马上继续，后者等所有接收脚本做完才继续",
+        "前者只能发给舞台，后者只能发给角色",
+        "后者会把讯息发送两次"
+      ],
+      "answer": 1,
+      "explanation": "普通广播发出讯息后立刻执行下面的积木；「广播并等待」要等所有收到讯息的脚本都做完，才继续往下执行。",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-19"
     }
   ]
 }

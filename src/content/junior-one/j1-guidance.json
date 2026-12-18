@@ -74,6 +74,42 @@
         "school-j1-guidance"
       ],
       "addedOn": "2026-12-18"
+    },
+    {
+      "id": "j1-guidance-emotion-q1",
+      "lessonId": "j1-guidance-emotion",
+      "prompt": "下列哪一句用了「我感到……因为……我需要……」来表达？",
+      "choices": [
+        "你每次都不理我！",
+        "我感到被冷落，因为讨论时我的意见没人回应，我需要大家也听听我的想法。",
+        "算了，我不说了。",
+        "都是你们的错。"
+      ],
+      "answer": 1,
+      "explanation": "这个句式说出情绪、原因和需要，不是在指责别人，所以对方比较容易听进去。「你每次都不理我！」听起来像在骂人，对方很可能马上反驳。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-guidance"
+      ],
+      "addedOn": "2026-12-19"
+    },
+    {
+      "id": "j1-guidance-emotion-q2",
+      "lessonId": "j1-guidance-emotion",
+      "prompt": "考试前，小美手心出汗、胃不舒服、呼吸变快。这最可能是哪一种情绪的身体讯号？",
+      "choices": [
+        "紧张",
+        "难过",
+        "生气",
+        "无聊"
+      ],
+      "answer": 0,
+      "explanation": "手心出汗、胃不舒服、呼吸变快是常见的紧张讯号，往往表示你很在乎接下来的事。先认出情绪，再选择慢慢呼吸等安全的方法让身体安静下来。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-guidance"
+      ],
+      "addedOn": "2026-12-19"
     }
   ]
 }

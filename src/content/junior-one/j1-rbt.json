@@ -56,6 +56,78 @@
         "school-j1-rbt"
       ],
       "addedOn": "2026-12-17"
+    },
+    {
+      "id": "j1-rbt-intro-q1",
+      "lessonId": "j1-rbt-intro",
+      "prompt": "Dalam reka bentuk bekas alat tulis, yang manakah merupakan kehendak, bukan keperluan?",
+      "choices": [
+        "Tapak yang lebar supaya tidak mudah terbalik",
+        "Ruang yang muat pen, pensel dan pembaris",
+        "Tepi yang licin dan tidak tajam",
+        "Warna kegemaran pengguna"
+      ],
+      "answer": 3,
+      "explanation": "Warna kegemaran menambah daya tarikan, tetapi bekas masih berfungsi tanpanya, jadi ia kehendak. Tapak lebar, ruang yang cukup dan tepi yang licin ialah keperluan kerana tanpanya produk tidak berfungsi atau tidak selamat.",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-rbt"
+      ],
+      "addedOn": "2026-12-19"
+    },
+    {
+      "id": "j1-rbt-intro-q2",
+      "lessonId": "j1-rbt-intro",
+      "prompt": "Apakah yang perlu dipenuhi oleh pereka bentuk terlebih dahulu?",
+      "choices": [
+        "Kehendak pengguna",
+        "Keperluan",
+        "Hiasan tambahan",
+        "Warna yang paling terang"
+      ],
+      "answer": 1,
+      "explanation": "Pereka bentuk mesti memenuhi keperluan dahulu. Kehendak boleh ditambah kemudian jika masa, bahan dan kos mengizinkan.",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-rbt"
+      ],
+      "addedOn": "2026-12-19"
+    },
+    {
+      "id": "j1-rbt-sketch-q1",
+      "lessonId": "j1-rbt-sketch",
+      "prompt": "Dalam lakaran isometrik, garisan panjang dan lebar dicondongkan berapa darjah dari garisan mendatar?",
+      "choices": [
+        "15°",
+        "30°",
+        "45°",
+        "90°"
+      ],
+      "answer": 1,
+      "explanation": "Dalam lakaran isometrik, garisan tegak kekal tegak manakala garisan panjang dan lebar dicondongkan 30° dari garisan mendatar. Sudut 45° ialah sudut biasa untuk garisan kedalaman dalam lakaran oblik.",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-rbt"
+      ],
+      "addedOn": "2026-12-19"
+    },
+    {
+      "id": "j1-rbt-sketch-q2",
+      "lessonId": "j1-rbt-sketch",
+      "prompt": "Pernyataan manakah yang benar tentang lakaran oblik?",
+      "choices": [
+        "Objek dilukis dari satu bucu",
+        "Permukaan hadapan dilukis rata dengan bentuk sebenar, dan garisan kedalaman dilukis condong, biasanya 45°",
+        "Ketiga-tiga paksi bersudut 120° antara satu sama lain",
+        "Garisan tegak dicondongkan 30°"
+      ],
+      "answer": 1,
+      "explanation": "Lakaran oblik mengekalkan bentuk sebenar permukaan hadapan, dan garisan kedalaman dilukis condong, biasanya pada 45°. Melukis dari satu bucu dengan paksi bersudut 120° ialah ciri lakaran isometrik.",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-rbt"
+      ],
+      "addedOn": "2026-12-19"
     }
   ]
 }
