@@ -110,6 +110,78 @@
         "school-j1-guidance"
       ],
       "addedOn": "2026-12-19"
+    },
+    {
+      "id": "j1-guidance-self-q1",
+      "lessonId": "j1-guidance-self",
+      "prompt": "下面哪一句是「用事实描述优势」？",
+      "choices": [
+        "我很聪明。",
+        "我数学好。",
+        "当题目很长的时候，我能够把它画成图，例如上星期的科学实验题。",
+        "我就是不行。"
+      ],
+      "answer": 2,
+      "explanation": "用事实描述优势要说出在什么情况下、你做到了什么，还举出例子。「我很聪明」「我数学好」只是标签，说不清楚哪一种方法可以在别的科目再用。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-guidance"
+      ],
+      "addedOn": "2026-12-20"
+    },
+    {
+      "id": "j1-guidance-self-q2",
+      "lessonId": "j1-guidance-self",
+      "prompt": "把「我英文很差」拆开来看时，「我只是反复读，而不测试自己」属于哪一部分？",
+      "choices": [
+        "技能",
+        "策略",
+        "支持",
+        "性格"
+      ],
+      "answer": 1,
+      "explanation": "这是在说自己用的方法，所以属于策略，可以换成测试自己等更有效的方法。单词量不够属于技能；请老师推荐读物属于支持。",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-guidance"
+      ],
+      "addedOn": "2026-12-20"
+    },
+    {
+      "id": "j1-guidance-relationships-q1",
+      "lessonId": "j1-guidance-relationships",
+      "prompt": "你拒绝了朋友的一个请求。下列哪一种反应表现出尊重？",
+      "choices": [
+        "生气并冷落你，直到你答应",
+        "接受你的决定",
+        "说「如果你是朋友就必须答应」",
+        "在群组里嘲笑你"
+      ],
+      "answer": 1,
+      "explanation": "尊重是接受对方的决定。生气冷落、用友情施压或嘲笑，都是想逼人让步的控制行为，即使说成是关心或友情也一样。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-guidance"
+      ],
+      "addedOn": "2026-12-20"
+    },
+    {
+      "id": "j1-guidance-relationships-q2",
+      "lessonId": "j1-guidance-relationships",
+      "prompt": "下列哪一项最符合「同意」的意思？",
+      "choices": [
+        "因为害怕对方生气才点头",
+        "被一直追问后终于说好",
+        "在没有压力下清楚、主动地答应，而且可以随时撤回",
+        "一旦答应了就不能改变主意"
+      ],
+      "answer": 2,
+      "explanation": "同意是在没有压力的情况下，清楚、主动，而且可以随时撤回的答应。被逼或因为害怕才点头都不算同意；今天答应了，明天改变主意也可以。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-guidance"
+      ],
+      "addedOn": "2026-12-20"
     }
   ]
 }

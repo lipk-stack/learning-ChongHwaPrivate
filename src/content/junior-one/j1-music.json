@@ -182,6 +182,42 @@
         "school-j1-music"
       ],
       "addedOn": "2026-12-19"
+    },
+    {
+      "id": "j1-music-performance-q1",
+      "lessonId": "j1-music-performance",
+      "prompt": "共有两个或以上声部、每个声部只由一个人演唱的形式叫什么？",
+      "choices": [
+        "齐唱",
+        "重唱",
+        "合唱",
+        "独唱"
+      ],
+      "answer": 1,
+      "explanation": "重唱是每个声部一人，例如二重唱、三重唱。合唱也有两个或以上声部，但每个声部有多人；齐唱是多人唱同一个旋律。",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-music"
+      ],
+      "addedOn": "2026-12-20"
+    },
+    {
+      "id": "j1-music-performance-q2",
+      "lessonId": "j1-music-performance",
+      "prompt": "乐谱开头标着 Allegro，表示什么速度？",
+      "choices": [
+        "很慢而宽广",
+        "稍慢，像走路的速度",
+        "快而活泼",
+        "速度逐渐放慢"
+      ],
+      "answer": 2,
+      "explanation": "Allegro 是快板，快而活泼。Largo 是很慢而宽广，Andante 是稍慢像走路，ritardando（rit.）是渐慢。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-music"
+      ],
+      "addedOn": "2026-12-20"
     }
   ]
 }

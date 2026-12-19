@@ -200,6 +200,78 @@
         "school-j1-computing"
       ],
       "addedOn": "2026-12-19"
+    },
+    {
+      "id": "j1-ai-image-q1",
+      "lessonId": "j1-ai-image",
+      "prompt": "在灰阶照片中，一个像素的值是 0。它是什么颜色？",
+      "choices": [
+        "全白",
+        "全黑",
+        "中等灰色",
+        "红色"
+      ],
+      "answer": 1,
+      "explanation": "灰阶照片常用 0 到 255 表示亮度：0 是全黑，255 是全白。彩色照片的每个像素则有红、绿、蓝三个数值。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-20"
+    },
+    {
+      "id": "j1-ai-image-q2",
+      "lessonId": "j1-ai-image",
+      "prompt": "一个影像识别模型只用白天拍的照片训练，到了晚上就常常认错。这主要是哪一种问题？",
+      "choices": [
+        "像素太多",
+        "资料偏差",
+        "标签太准确",
+        "照片是彩色的"
+      ],
+      "answer": 1,
+      "explanation": "训练资料只有某一类情况，就是资料偏差，模型遇到其他情况时表现会变差。解决方法是收集更多样的训练资料，例如加入不同光线下拍的照片。",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-20"
+    },
+    {
+      "id": "j1-ai-speech-q1",
+      "lessonId": "j1-ai-speech",
+      "prompt": "语音识别（speech recognition）的输出是什么？",
+      "choices": [
+        "声音波形",
+        "文字",
+        "说话人的意图",
+        "要执行的动作"
+      ],
+      "answer": 1,
+      "explanation": "语音识别只负责把口语讯号转成文字。分析文字的意思和意图，是下一步的语言理解（language understanding）。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-20"
+    },
+    {
+      "id": "j1-scratch-animation-q1",
+      "lessonId": "j1-scratch-animation",
+      "prompt": "把「下一个造型」放进循环里，却没有加「等待」，角色看起来会怎样？",
+      "choices": [
+        "动作流畅自然",
+        "造型换得太快，看起来像在闪",
+        "完全不会动",
+        "变成慢动作"
+      ],
+      "answer": 1,
+      "explanation": "没有等待时，造型每秒约换 30 次，跟画面更新一样快，看起来在闪。通常配合「等待（0.15）秒」之类的积木来控制节奏。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-20"
     }
   ]
 }

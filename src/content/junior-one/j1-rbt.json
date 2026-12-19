@@ -128,6 +128,78 @@
         "school-j1-rbt"
       ],
       "addedOn": "2026-12-19"
+    },
+    {
+      "id": "j1-rbt-project-q1",
+      "lessonId": "j1-rbt-project",
+      "prompt": "Antara berikut, yang manakah BUKAN salah satu daripada lima perkara yang dirancang dalam pengurusan projek?",
+      "choices": [
+        "Tugas",
+        "Risiko",
+        "Kos",
+        "Warna logo projek"
+      ],
+      "answer": 3,
+      "explanation": "Projek dipecahkan kepada lima perkara: tugas, masa, sumber, risiko dan kos. Warna logo bukan perkara yang perlu dirancang untuk memastikan projek siap dalam masa dan kos.",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-rbt"
+      ],
+      "addedOn": "2026-12-20"
+    },
+    {
+      "id": "j1-rbt-project-q2",
+      "lessonId": "j1-rbt-project",
+      "prompt": "Mengapakah tugas mengecat tidak boleh dijadualkan sebelum memotong dan memasang bahan?",
+      "choices": [
+        "Kerana cat terlalu mahal",
+        "Kerana sesetengah tugas mesti menunggu tugas lain siap",
+        "Kerana carta Gantt tidak membenarkan tugas mengecat",
+        "Kerana mengecat tidak perlu diuji"
+      ],
+      "answer": 1,
+      "explanation": "Dalam jadual kerja, sesetengah tugas bergantung pada tugas lain. Anda tidak boleh mengecat sesuatu yang belum dipotong dan dipasang, jadi tugas itu mesti disusun selepasnya.",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-rbt"
+      ],
+      "addedOn": "2026-12-20"
+    },
+    {
+      "id": "j1-rbt-fertigation-q1",
+      "lessonId": "j1-rbt-fertigation",
+      "prompt": "Apakah maksud fertigasi?",
+      "choices": [
+        "Menyiram tanaman dengan air hujan sahaja",
+        "Memberi baja yang dilarutkan dalam air melalui sistem pengairan terkawal terus kepada akar tanaman",
+        "Menabur baja kering di sekeliling pokok",
+        "Menanam pokok tanpa sebarang medium"
+      ],
+      "answer": 1,
+      "explanation": "Fertigasi menggabungkan baja (fertilizer) dan pengairan (irrigation). Baja dilarutkan dalam air dan dititiskan terus kepada akar, jadi baja dan air digunakan dengan jimat.",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-rbt"
+      ],
+      "addedOn": "2026-12-20"
+    },
+    {
+      "id": "j1-rbt-fertigation-q2",
+      "lessonId": "j1-rbt-fertigation",
+      "prompt": "Dalam sistem fertigasi, komponen manakah yang menapis kotoran supaya penitis tidak tersumbat?",
+      "choices": [
+        "Tangki",
+        "Pam",
+        "Penapis",
+        "Medium tanaman"
+      ],
+      "answer": 2,
+      "explanation": "Penapis membuang kotoran daripada larutan baja sebelum ia sampai ke paip dan penitis. Tangki menyimpan larutan, pam menolaknya, dan medium tanaman ialah tempat akar tumbuh.",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-rbt"
+      ],
+      "addedOn": "2026-12-20"
     }
   ]
 }
