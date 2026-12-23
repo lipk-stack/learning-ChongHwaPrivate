@@ -1764,6 +1764,24 @@
         "uec-j1-hist-2"
       ],
       "addedOn": "2026-12-20"
+    },
+    {
+      "id": "j1-history-religions-q4",
+      "lessonId": "j1-history-religions",
+      "prompt": "伊斯兰历以哪一年作为纪元的开始？",
+      "choices": [
+        "570年",
+        "610年",
+        "622年",
+        "313年"
+      ],
+      "answer": 2,
+      "explanation": "622年先知穆罕默德从麦加迁往麦地那，伊斯兰历就以这一年为纪元的开始。570年是他出生的年份，610年他开始宣讲信仰。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-3"
+      ],
+      "addedOn": "2026-12-24"
     }
   ]
 }

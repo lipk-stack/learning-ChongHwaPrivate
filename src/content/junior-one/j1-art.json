@@ -182,6 +182,42 @@
         "school-j1-art"
       ],
       "addedOn": "2026-12-18"
+    },
+    {
+      "id": "j1-art-composition-q3",
+      "lessonId": "j1-art-composition",
+      "prompt": "一幅画的一边塞满了东西，另一边空空的，看起来向一边倾斜。下列哪一种做法可以帮助画面平衡？",
+      "choices": [
+        "在满的那一边再加更多东西",
+        "在空的那一边加一个小而深或颜色鲜明的元素",
+        "把整幅画都涂成灰色",
+        "把主体移出画面"
+      ],
+      "answer": 1,
+      "explanation": "越深、越鲜艳的元素视觉重量越重。在空的一边加一个小而深或颜色鲜明的元素，就能平衡另一边，这是均衡（非对称平衡）。",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-art"
+      ],
+      "addedOn": "2026-12-24"
+    },
+    {
+      "id": "j1-art-watercolour-q3",
+      "lessonId": "j1-art-watercolour",
+      "prompt": "黄色那一层干透后，再罩一层透明的蓝色，看起来会变成什么颜色？",
+      "choices": [
+        "绿色",
+        "紫色",
+        "橙色",
+        "红色"
+      ],
+      "answer": 0,
+      "explanation": "水彩颜料是透明的，罩染时两层颜色会透叠混合，黄加蓝就变成绿色。罩染一定要等前一层干透，叠两三层就够，否则颜色会浑浊。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-art"
+      ],
+      "addedOn": "2026-12-24"
     }
   ]
 }

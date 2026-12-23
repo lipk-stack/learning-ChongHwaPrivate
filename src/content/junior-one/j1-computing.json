@@ -272,6 +272,42 @@
         "school-j1-computing"
       ],
       "addedOn": "2026-12-20"
+    },
+    {
+      "id": "j1-ai-work-q1",
+      "lessonId": "j1-ai-work",
+      "prompt": "在老师的工作里，下列哪一项任务最适合交给 AI 自动化？",
+      "choices": [
+        "关心情绪低落的学生",
+        "决定学生要不要补课",
+        "批改选择题",
+        "和家长沟通学生的问题"
+      ],
+      "answer": 2,
+      "explanation": "批改选择题答案固定、规则清楚，可以大部分自动化。关心学生、和家长沟通、作出影响学生的决定，都需要同理心、判断和负责任，主要靠人。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-24"
+    },
+    {
+      "id": "j1-ai-work-q2",
+      "lessonId": "j1-ai-work",
+      "prompt": "生成式 AI 有时会编出看似正确、其实错误的内容，这叫什么？",
+      "choices": [
+        "偏差（bias）",
+        "幻觉（hallucination）",
+        "隐私（privacy）",
+        "自动化（automation）"
+      ],
+      "answer": 1,
+      "explanation": "这叫幻觉。所以重要的事实要用课本、官方网站或可靠书籍核对。偏差是指结果对某些群体持续不公平。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-24"
     }
   ]
 }

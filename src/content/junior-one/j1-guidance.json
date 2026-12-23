@@ -182,6 +182,24 @@
         "school-j1-guidance"
       ],
       "addedOn": "2026-12-20"
+    },
+    {
+      "id": "j1-guidance-time-q3",
+      "lessonId": "j1-guidance-time",
+      "prompt": "如果你发现自己每天都完成不了计划，通常最可能的原因是什么？",
+      "choices": [
+        "自己不够努力",
+        "计划排得太满，缺少缓冲时间",
+        "根本不应该做计划",
+        "休息时间太多"
+      ],
+      "answer": 1,
+      "explanation": "每天都完成不了，通常不是不够努力，而是计划太满。减少任务、多留一点缓冲时间，计划才会变得可行。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-guidance"
+      ],
+      "addedOn": "2026-12-24"
     }
   ]
 }

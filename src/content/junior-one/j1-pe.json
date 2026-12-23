@@ -128,6 +128,78 @@
         "school-j1-pe"
       ],
       "addedOn": "2026-12-19"
+    },
+    {
+      "id": "j1-pe-athletics-q2",
+      "lessonId": "j1-pe-athletics",
+      "prompt": "跳跃练习落地时，哪一种做法最安全？",
+      "choices": [
+        "双腿伸直落地",
+        "膝盖和髋部适度弯曲缓冲，膝盖朝着脚尖方向",
+        "落地时膝盖向内夹",
+        "身体后仰，脚跟重重着地"
+      ],
+      "answer": 1,
+      "explanation": "膝盖和髋部弯曲像弹簧一样吸收冲击，叫做缓冲，膝盖要朝脚尖方向，不要内夹。直腿落地会把冲击直接传到膝盖、脚踝和腰部，容易受伤。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-pe"
+      ],
+      "addedOn": "2026-12-24"
+    },
+    {
+      "id": "j1-pe-athletics-q3",
+      "lessonId": "j1-pe-athletics",
+      "prompt": "中长跑比较好的配速方法是什么？",
+      "choices": [
+        "一开始就全力冲刺",
+        "用自己能保持的速度均匀地跑，最后一段再加速",
+        "跑一段停一段",
+        "前半程走路，后半程冲刺"
+      ],
+      "answer": 1,
+      "explanation": "一开始全力冲刺，后半程往往没力气，只能慢下来甚至走路。用能保持的速度均匀地跑，最后一段再加速，比较有效。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-pe"
+      ],
+      "addedOn": "2026-12-24"
+    },
+    {
+      "id": "j1-pe-ball-q2",
+      "lessonId": "j1-pe-ball",
+      "prompt": "羽球双打时，两人都想接同一个球。怎样做最能避免碰撞？",
+      "choices": [
+        "两人一起冲上去接",
+        "准备接球的人大声喊「我的！」，另一人让开",
+        "两人都不接，让球落地",
+        "接不到后互相责怪"
+      ],
+      "answer": 1,
+      "explanation": "简短清楚的喊话能避免碰撞和失误。准备接球的人喊「我的！」，队友就知道要让开。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-pe"
+      ],
+      "addedOn": "2026-12-24"
+    },
+    {
+      "id": "j1-pe-traditional-q2",
+      "lessonId": "j1-pe-traditional",
+      "prompt": "怎样检查跳绳的长度是否合适？",
+      "choices": [
+        "双脚踩住绳子中间，把绳柄拉起，大约到腋下附近",
+        "绳子越长越好",
+        "绳柄要拉到头顶以上",
+        "绳柄只到膝盖就好"
+      ],
+      "answer": 0,
+      "explanation": "双脚踩住绳子中间，把绳柄拉起，大约到腋下附近就比较合适。太长或太短都会影响摇绳和跳跃的节奏。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-pe"
+      ],
+      "addedOn": "2026-12-24"
     }
   ]
 }

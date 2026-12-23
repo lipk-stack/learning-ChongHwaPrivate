@@ -1821,6 +1821,24 @@
         "uec-j1-geo-2"
       ],
       "addedOn": "2026-12-20"
+    },
+    {
+      "id": "j1-geo-economy-q4",
+      "lessonId": "j1-geo-economy",
+      "prompt": "按照三大产业分类，学校老师教书属于哪一级产业？",
+      "choices": [
+        "第一产业",
+        "第二产业",
+        "第三产业",
+        "不属于任何产业"
+      ],
+      "answer": 2,
+      "explanation": "老师不生产实物，而是为别人提供教育服务，所以属于第三产业。第一产业直接取得自然资源，第二产业把原料加工成产品。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-geo-4"
+      ],
+      "addedOn": "2026-12-24"
     }
   ]
 }

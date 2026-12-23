@@ -200,6 +200,42 @@
         "school-j1-rbt"
       ],
       "addedOn": "2026-12-20"
+    },
+    {
+      "id": "j1-rbt-object-fashion-q1",
+      "lessonId": "j1-rbt-object-fashion",
+      "prompt": "Bahan manakah paling sesuai untuk membuat beg yang tahan lasak?",
+      "choices": [
+        "Fabrik kapas",
+        "Fabrik kanvas",
+        "Kadbod",
+        "Akrilik"
+      ],
+      "answer": 1,
+      "explanation": "Fabrik kanvas tebal, kuat dan tahan lasak, jadi sesuai untuk beg dan sarung. Fabrik kapas lembut dan selesa, lebih sesuai untuk pakaian.",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-rbt"
+      ],
+      "addedOn": "2026-12-24"
+    },
+    {
+      "id": "j1-rbt-object-fashion-q2",
+      "lessonId": "j1-rbt-object-fashion",
+      "prompt": "Mengapakah kita perlu mengukur dua kali sebelum memotong bahan?",
+      "choices": [
+        "Supaya bahan cepat habis",
+        "Kerana bahan yang sudah dipotong tidak boleh dicantumkan semula dengan sempurna",
+        "Supaya produk menjadi lebih berat",
+        "Kerana pembaris selalu tidak tepat"
+      ],
+      "answer": 1,
+      "explanation": "Bahan yang sudah dipotong tidak boleh dicantumkan semula dengan sempurna. Mengukur dua kali mengelakkan pembaziran bahan dan kerja yang perlu diulang.",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-rbt"
+      ],
+      "addedOn": "2026-12-24"
     }
   ]
 }
