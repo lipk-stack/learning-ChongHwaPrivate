@@ -1839,6 +1839,24 @@
         "uec-j1-geo-4"
       ],
       "addedOn": "2026-12-24"
+    },
+    {
+      "id": "j1-geo-population-q5",
+      "lessonId": "j1-geo-population",
+      "prompt": "2020年，马来西亚大约有多少比例的人口居住在城市地区？",
+      "choices": [
+        "约 25%",
+        "约 50%",
+        "约 75%",
+        "约 95%"
+      ],
+      "answer": 2,
+      "explanation": "2020年，马来西亚约有 75% 的人口居住在城市地区。城市工作机会多、交通和设施齐全，吸引人口从乡村迁入。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-geo-3"
+      ],
+      "addedOn": "2026-12-25"
     }
   ]
 }

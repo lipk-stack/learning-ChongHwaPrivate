@@ -236,6 +236,60 @@
         "school-j1-rbt"
       ],
       "addedOn": "2026-12-24"
+    },
+    {
+      "id": "j1-rbt-fertigation-q3",
+      "lessonId": "j1-rbt-fertigation",
+      "prompt": "Apakah fungsi pam dalam sistem fertigasi?",
+      "choices": [
+        "Menyimpan larutan baja yang telah dibancuh",
+        "Menolak larutan dari tangki ke seluruh sistem",
+        "Menapis kotoran supaya penitis tidak tersumbat",
+        "Menjadi tempat akar tumbuh"
+      ],
+      "answer": 1,
+      "explanation": "Pam menolak larutan baja dari tangki ke seluruh sistem. Tangki menyimpan larutan, penapis membuang kotoran, dan medium tanaman seperti sabut kelapa ialah tempat akar tumbuh.",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-rbt"
+      ],
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "j1-rbt-project-q3",
+      "lessonId": "j1-rbt-project",
+      "prompt": "Apakah carta Gantt?",
+      "choices": [
+        "Senarai bahan dan harganya",
+        "Carta yang menunjukkan tugas dalam bentuk palang mengikut minggu",
+        "Lakaran isometrik sesuatu produk",
+        "Matriks penilaian idea"
+      ],
+      "answer": 1,
+      "explanation": "Carta Gantt menunjukkan setiap tugas sebagai palang mengikut minggu, jadi kita dapat melihat urutan tugas dan memantau kemajuan projek.",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-rbt"
+      ],
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "j1-rbt-sketch-q3",
+      "lessonId": "j1-rbt-sketch",
+      "prompt": "Dalam lakaran isometrik, berapakah sudut antara ketiga-tiga paksi?",
+      "choices": [
+        "90°",
+        "120°",
+        "45°",
+        "30°"
+      ],
+      "answer": 1,
+      "explanation": "Ketiga-tiga paksi lakaran isometrik bersudut sama, iaitu 120° antara satu sama lain. Sudut 30° pula ialah kecondongan garisan panjang dan lebar dari garisan mendatar.",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-rbt"
+      ],
+      "addedOn": "2026-12-25"
     }
   ]
 }

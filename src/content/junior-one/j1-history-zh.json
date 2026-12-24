@@ -1782,6 +1782,24 @@
         "uec-j1-hist-3"
       ],
       "addedOn": "2026-12-24"
+    },
+    {
+      "id": "j1-history-malay-kingdoms-q5",
+      "lessonId": "j1-history-malay-kingdoms",
+      "prompt": "1641年，哪两方联手打败葡萄牙人，使荷兰取得马六甲？",
+      "choices": [
+        "暹罗与亚齐",
+        "荷兰与柔佛",
+        "英国与霹雳",
+        "明朝与马六甲苏丹"
+      ],
+      "answer": 1,
+      "explanation": "1641年，荷兰与柔佛联手打败葡萄牙人，荷兰东印度公司取得马六甲。此前葡萄牙、柔佛和亚齐长期争夺海峡的控制权。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-4"
+      ],
+      "addedOn": "2026-12-25"
     }
   ]
 }

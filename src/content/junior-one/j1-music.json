@@ -218,6 +218,60 @@
         "school-j1-music"
       ],
       "addedOn": "2026-12-20"
+    },
+    {
+      "id": "j1-music-sound-q3",
+      "lessonId": "j1-music-sound",
+      "prompt": "长笛和小提琴演奏同样高、同样响、同样长的音，我们仍能分辨出来。这靠的是哪一种性质？",
+      "choices": [
+        "音高",
+        "强弱",
+        "音色",
+        "长短"
+      ],
+      "answer": 2,
+      "explanation": "音色是声音的「颜色」，由发声体的材料、结构和发声方式决定。不同乐器的泛音组合不同，所以即使音高、强弱、长短一样，听起来也不同。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-music"
+      ],
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "j1-music-meter-q3",
+      "lessonId": "j1-music-meter",
+      "prompt": "以右手指挥三拍子时，手势依次是什么？",
+      "choices": [
+        "下、上",
+        "下、右、上",
+        "下、左、右、上",
+        "上、下、上"
+      ],
+      "answer": 1,
+      "explanation": "三拍子是「下、右、上」。二拍子是「下、上」，四拍子是「下、左、右、上」。每小节第一拍都往下，就是强拍。",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-music"
+      ],
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "j1-music-meter-q4",
+      "lessonId": "j1-music-meter",
+      "prompt": "整首乐曲结束时，乐谱上用哪一种线？",
+      "choices": [
+        "小节线",
+        "双小节线",
+        "终止线（细线加粗线）",
+        "没有任何线"
+      ],
+      "answer": 2,
+      "explanation": "终止线是一条细线加一条粗线，细在左、粗在右，表示乐曲结束。双小节线通常表示一个段落结束，或拍号、调号改变。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-music"
+      ],
+      "addedOn": "2026-12-25"
     }
   ]
 }

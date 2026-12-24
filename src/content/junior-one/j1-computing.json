@@ -308,6 +308,96 @@
         "school-j1-computing"
       ],
       "addedOn": "2026-12-24"
+    },
+    {
+      "id": "j1-ai-speech-q2",
+      "lessonId": "j1-ai-speech",
+      "prompt": "语音识别常用 16 kHz 的取样率。这表示什么？",
+      "choices": [
+        "每秒量度声音波形 16 次",
+        "每秒量度声音波形 16,000 次",
+        "每段声音最多 16 秒",
+        "最多只能识别 16 个字"
+      ],
+      "answer": 1,
+      "explanation": "取样就是在很短的时间间隔内不断量度波形的高度。16 kHz 表示每秒量 16,000 次，每量一次得到一个数字，声音就变成一长串数字讯号。",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "j1-ai-speech-q3",
+      "lessonId": "j1-ai-speech",
+      "prompt": "在嘈杂的食堂里，「四十」和「事实」读音很接近。系统主要靠什么来选出正确的词？",
+      "choices": [
+        "声学模型单独判断",
+        "语言模型根据上下文判断哪一串字词最合理",
+        "把麦克风音量调到最大",
+        "增加照片的像素"
+      ],
+      "answer": 1,
+      "explanation": "声学模型推测每段声音最像哪个语音，近音词在噪音中容易混淆，这时要靠语言模型看上下文，选出最合理的字词。系统给出的仍然只是最可能的答案。",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "j1-scratch-animation-q2",
+      "lessonId": "j1-scratch-animation",
+      "prompt": "想让角色一边走一边换造型，同时检查有没有碰到敌人，哪一种移动方法比较合适？",
+      "choices": [
+        "用「在（1）秒内滑行到 x: y:」",
+        "在「重复执行」里放「移动（5）步」，同时换造型和检查条件",
+        "只用「下一个造型」",
+        "只用「换成（造型1）造型」"
+      ],
+      "answer": 1,
+      "explanation": "小步移动每一轮走一小步，可以同时换造型和检查碰撞，适合游戏。滑行期间这段脚本不能做其他事；只换造型则角色只是原地踏步。",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "j1-scratch-animation-q3",
+      "lessonId": "j1-scratch-animation",
+      "prompt": "角色碰到边缘反弹后变成上下颠倒。可以用哪一块积木解决？",
+      "choices": [
+        "将旋转方式设为（左右翻转）",
+        "隐藏",
+        "将 x 坐标设为（0）",
+        "等待（1）秒"
+      ],
+      "answer": 0,
+      "explanation": "「将旋转方式设为（左右翻转）」让角色只左右转身，反弹时就不会上下颠倒。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-25"
+    },
+    {
+      "id": "j1-scratch-variable-q3",
+      "lessonId": "j1-scratch-variable",
+      "prompt": "「如果 <（score）>（9）与（time）>（0）> 那么」在什么情况下条件成立？",
+      "choices": [
+        "score 大于 9，或者 time 大于 0",
+        "score 大于 9，而且 time 大于 0",
+        "只要 time 大于 0",
+        "只要 score 等于 9"
+      ],
+      "answer": 1,
+      "explanation": "「与」（and）要两边都真才是 true，所以分数超过 9 而且时间还没用完，条件才成立。如果用「或」（or），任何一边真就成立。",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-25"
     }
   ]
 }
