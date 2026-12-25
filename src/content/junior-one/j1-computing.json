@@ -398,6 +398,96 @@
         "school-j1-computing"
       ],
       "addedOn": "2026-12-25"
+    },
+    {
+      "id": "j1-ai-intro-q3",
+      "lessonId": "j1-ai-intro",
+      "prompt": "机器学习和传统程序最主要的分别是什么？",
+      "choices": [
+        "机器学习不需要任何资料",
+        "传统程序的规则由程序员亲手写，机器学习模型的规则从训练资料中学到",
+        "传统程序遇到新情况一定处理得更好",
+        "机器学习的结果永远不会错"
+      ],
+      "answer": 1,
+      "explanation": "传统程序是「规则 + 资料 → 答案」；机器学习是「资料 + 答案 → 规则（模型）」。机器学习需要大量训练资料，结果也可能误判。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-26"
+    },
+    {
+      "id": "j1-ai-image-q3",
+      "lessonId": "j1-ai-image",
+      "prompt": "停车场读车牌时，要先找出车牌在照片里的位置，再识别上面的字。「找出位置并用方框圈出来」属于哪一种任务？",
+      "choices": [
+        "分类",
+        "物体侦测",
+        "生成",
+        "预测"
+      ],
+      "answer": 1,
+      "explanation": "物体侦测除了判断是什么，还要找出物体在哪里，通常用方框圈出。分类只回答「这张图是什么」。",
+      "difficulty": 2,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-26"
+    },
+    {
+      "id": "j1-ai-work-q3",
+      "lessonId": "j1-ai-work",
+      "prompt": "做功课时，下列哪一种使用 AI 的做法比较负责任？",
+      "choices": [
+        "把 AI 写的答案直接当成自己的作品交上去",
+        "先自己想，再用 AI 帮忙，并核对事实、说明哪些部分用了 AI",
+        "把同学的照片和住址输入 AI 工具",
+        "AI 给的事实一律照抄，不必核对"
+      ],
+      "answer": 1,
+      "explanation": "功课的目的是让你学会，所以思考要自己来。用 AI 草拟后要核对事实、确定自己理解，并说明用了 AI；不要输入别人的个人资料。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-26"
+    },
+    {
+      "id": "j1-scratch-interface-q3",
+      "lessonId": "j1-scratch-interface",
+      "prompt": "坐标 (100, −50) 表示角色在舞台中心的什么位置？",
+      "choices": [
+        "向右 100、向下 50",
+        "向左 100、向上 50",
+        "向上 100、向右 50",
+        "向下 100、向左 50"
+      ],
+      "answer": 0,
+      "explanation": "写坐标时 x 在前、y 在后。x = 100 表示向右 100；y = −50 表示向下 50。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-26"
+    },
+    {
+      "id": "j1-scratch-sequence-q3",
+      "lessonId": "j1-scratch-sequence",
+      "prompt": "一段脚本最上面没有帽子积木（事件积木），会怎样？",
+      "choices": [
+        "按绿旗时会自动执行",
+        "不会自动执行，只能用鼠标点击它来执行",
+        "程序出错，无法保存",
+        "会一直重复执行"
+      ],
+      "answer": 1,
+      "explanation": "事件积木（帽子积木）负责触发脚本开始。没有帽子积木在顶端，脚本不会自动执行，只能直接点击它。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-computing"
+      ],
+      "addedOn": "2026-12-26"
     }
   ]
 }

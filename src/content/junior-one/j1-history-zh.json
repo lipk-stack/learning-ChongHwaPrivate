@@ -1800,6 +1800,24 @@
         "uec-j1-hist-4"
       ],
       "addedOn": "2026-12-25"
+    },
+    {
+      "id": "j1-history-china-q5",
+      "lessonId": "j1-history-china",
+      "prompt": "北宋时期发明活字印刷，使字可以重复使用的是谁？",
+      "choices": [
+        "蔡伦",
+        "毕昇",
+        "郑和",
+        "孔子"
+      ],
+      "answer": 1,
+      "explanation": "北宋的毕昇发明了活字印刷。蔡伦约在105年改进造纸方法；郑和在明朝下西洋；孔子是春秋时期儒家思想的创始人。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-hist-5"
+      ],
+      "addedOn": "2026-12-26"
     }
   ]
 }

@@ -290,6 +290,42 @@
         "school-j1-rbt"
       ],
       "addedOn": "2026-12-25"
+    },
+    {
+      "id": "j1-rbt-intro-q3",
+      "lessonId": "j1-rbt-intro",
+      "prompt": "Selain rupa yang cantik, apakah perkara yang perlu diimbangkan oleh seorang pereka bentuk?",
+      "choices": [
+        "Harga jualan sahaja",
+        "Fungsi, pengguna, bahan, keselamatan, kos dan kesan kepada alam sekitar",
+        "Warna dan corak sahaja",
+        "Pendapat rakan sahaja"
+      ],
+      "answer": 1,
+      "explanation": "Pereka bentuk perlu mengimbangkan fungsi, pengguna, bahan, keselamatan, kos dan kesan alam sekitar serentak. Produk yang cantik tetapi tidak berfungsi tidak menyelesaikan masalah pengguna.",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-rbt"
+      ],
+      "addedOn": "2026-12-26"
+    },
+    {
+      "id": "j1-rbt-object-fashion-q3",
+      "lessonId": "j1-rbt-object-fashion",
+      "prompt": "Bahan manakah paling sesuai untuk membuat bekas air?",
+      "choices": [
+        "Kadbod",
+        "Plastik atau akrilik",
+        "Fabrik kapas",
+        "Kertas lukisan"
+      ],
+      "answer": 1,
+      "explanation": "Plastik atau akrilik kalis air dan tahan lama, jadi sesuai untuk bekas air. Kadbod dan kertas menyerap air, manakala fabrik kapas menyerap peluh dan sesuai untuk pakaian.",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-rbt"
+      ],
+      "addedOn": "2026-12-26"
     }
   ]
 }

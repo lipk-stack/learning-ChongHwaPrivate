@@ -200,6 +200,42 @@
         "school-j1-pe"
       ],
       "addedOn": "2026-12-24"
+    },
+    {
+      "id": "j1-pe-nutrition-core-q3",
+      "lessonId": "j1-pe-nutrition-core",
+      "prompt": "为什么说运动后的休息也是训练的一部分？",
+      "choices": [
+        "休息可以少做功课",
+        "肌肉在运动后休息时才会修复，并变得更强壮",
+        "休息时身体会消耗更多能量",
+        "休息可以代替喝水"
+      ],
+      "answer": 1,
+      "explanation": "恢复是身体在活动后修复和适应的过程，肌肉在休息时才会变得更强壮。睡眠是最重要的恢复方式，所以休息不是偷懒。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-pe"
+      ],
+      "addedOn": "2026-12-26"
+    },
+    {
+      "id": "j1-pe-ball-q3",
+      "lessonId": "j1-pe-ball",
+      "prompt": "在球类比赛中，把球传给队友后，最好怎样做？",
+      "choices": [
+        "站在原地看队友表现",
+        "继续移动，寻找新的空位让队友再传给你",
+        "马上走到场边休息",
+        "跟着球跑到队友身边"
+      ],
+      "answer": 1,
+      "explanation": "传完球要继续移动，跑到空位才能真正帮助团队进攻。站着不动的球员很容易被对手盯住。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-pe"
+      ],
+      "addedOn": "2026-12-26"
     }
   ]
 }

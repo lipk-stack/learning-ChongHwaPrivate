@@ -200,6 +200,42 @@
         "school-j1-guidance"
       ],
       "addedOn": "2026-12-24"
+    },
+    {
+      "id": "j1-guidance-study-q3",
+      "lessonId": "j1-guidance-study",
+      "prompt": "下列哪一种复习安排最符合「间隔复习」？",
+      "choices": [
+        "考试前一天连续读三小时",
+        "学完当天、隔一天、三天后、一星期后，各做一次短复习",
+        "一星期只复习一次，每次五小时",
+        "把课本从头到尾读两遍"
+      ],
+      "answer": 1,
+      "explanation": "间隔复习是在逐渐拉长的间隔里重复学习，在快要忘记时再复习一次，记忆就更牢固。每次十几分钟的主动回忆就够了。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-guidance"
+      ],
+      "addedOn": "2026-12-26"
+    },
+    {
+      "id": "j1-guidance-self-q3",
+      "lessonId": "j1-guidance-self",
+      "prompt": "下列哪一项是好的成长目标？",
+      "choices": [
+        "我要变得更好",
+        "我的英文要变好",
+        "这两个星期，我每天学 5 个英文单词，周末让家人考我",
+        "我以后要很厉害"
+      ],
+      "answer": 2,
+      "explanation": "好的成长目标要具体、能做到、有时间。「我要变得更好」太模糊；写清楚做什么、多久、怎样检查，才容易执行。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-guidance"
+      ],
+      "addedOn": "2026-12-26"
     }
   ]
 }
