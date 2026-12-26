@@ -272,6 +272,42 @@
         "school-j1-music"
       ],
       "addedOn": "2026-12-25"
+    },
+    {
+      "id": "j1-music-performance-q3",
+      "lessonId": "j1-music-performance",
+      "prompt": "力度记号 mf 表示什么？",
+      "choices": [
+        "很弱",
+        "中弱",
+        "中强",
+        "很强"
+      ],
+      "answer": 2,
+      "explanation": "mf 是 mezzo forte，中强。pp 很弱，mp 中弱，ff 很强。力度和速度是两回事。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-music"
+      ],
+      "addedOn": "2026-12-27"
+    },
+    {
+      "id": "j1-music-performance-q4",
+      "lessonId": "j1-music-performance",
+      "prompt": "唱歌时，比较好的呼吸方法是什么？",
+      "choices": [
+        "每唱一个字就换一次气",
+        "用腰腹吸气，在乐句之间换气",
+        "耸起肩膀用力吸气",
+        "整首歌憋着一口气唱完"
+      ],
+      "answer": 1,
+      "explanation": "吸气时让腰腹向四周扩张，不要耸肩，并在乐句之间换气。这种胸腹式呼吸让气息更稳、更持久。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-music"
+      ],
+      "addedOn": "2026-12-27"
     }
   ]
 }

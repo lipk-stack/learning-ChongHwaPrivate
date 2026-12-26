@@ -236,6 +236,42 @@
         "school-j1-guidance"
       ],
       "addedOn": "2026-12-26"
+    },
+    {
+      "id": "j1-guidance-emotion-q3",
+      "lessonId": "j1-guidance-emotion",
+      "prompt": "情绪很强烈的时候，下列哪一种是安全的做法？",
+      "choices": [
+        "马上大声骂对方",
+        "慢慢呼吸，或说「我需要冷静一下」，再到安全的地方",
+        "把手上的东西摔在地上",
+        "一直憋着，不跟任何人说"
+      ],
+      "answer": 1,
+      "explanation": "情绪强烈时先暂停，让身体安静下来，再决定怎么做。慢慢呼吸、暂时离开冲突、写下想法或找可信成人谈一谈，都是安全的方法。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-guidance"
+      ],
+      "addedOn": "2026-12-27"
+    },
+    {
+      "id": "j1-guidance-relationships-q3",
+      "lessonId": "j1-guidance-relationships",
+      "prompt": "有人要你保守一个让你不安的秘密，还说「你告诉别人就有麻烦」。你应该怎样做？",
+      "choices": [
+        "保守秘密，免得惹麻烦",
+        "立即告诉可信成人，例如家长、老师或学校辅导员",
+        "只告诉同班同学",
+        "在网上发帖问陌生人"
+      ],
+      "answer": 1,
+      "explanation": "让你不安、还带着威胁的秘密是危险的讯号，要立即告诉可信成人。告诉成人不是告状，而是保护自己和别人。惊喜和这种秘密不一样。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-guidance"
+      ],
+      "addedOn": "2026-12-27"
     }
   ]
 }

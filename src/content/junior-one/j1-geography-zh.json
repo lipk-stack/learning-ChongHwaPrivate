@@ -1875,6 +1875,24 @@
         "uec-j1-geo-4"
       ],
       "addedOn": "2026-12-26"
+    },
+    {
+      "id": "j1-geo-physical-q5",
+      "lessonId": "j1-geo-physical",
+      "prompt": "大约每升高 100 米，气温下降约 0.6°C。平原气温是 30°C，同一时间海拔 1 000 米的高原气温约是多少？",
+      "choices": [
+        "24°C",
+        "29.4°C",
+        "36°C",
+        "20°C"
+      ],
+      "answer": 0,
+      "explanation": "1 000 米是 10 个 100 米，气温下降约 10 × 0.6 = 6°C，所以约 30 − 6 = 24°C。这就是高原比平原凉快的原因。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-geo-2"
+      ],
+      "addedOn": "2026-12-27"
     }
   ]
 }

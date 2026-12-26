@@ -1818,6 +1818,24 @@
         "uec-j1-hist-5"
       ],
       "addedOn": "2026-12-26"
+    },
+    {
+      "id": "j1-history-method-q4",
+      "lessonId": "j1-history-method",
+      "prompt": "一位商人写给家人的信，最适合用来了解什么？",
+      "choices": [
+        "整个社会的情况",
+        "他自己的生意和心情",
+        "全国的人口数字",
+        "后人对这件事的研究"
+      ],
+      "answer": 1,
+      "explanation": "私人书信能真实反映作者自己的生意和心情，却不能单独代表整个社会，因为他只看到身边的事。所以要和其他史料交叉验证。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-1"
+      ],
+      "addedOn": "2026-12-27"
     }
   ]
 }
