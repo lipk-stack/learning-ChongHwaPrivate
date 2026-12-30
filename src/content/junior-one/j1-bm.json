@@ -508,6 +508,24 @@
         "kssm-f1-bm-tatabahasa"
       ],
       "addedOn": "2026-12-27"
+    },
+    {
+      "id": "j1-bm-rumusan-q4",
+      "lessonId": "j1-bm-rumusan",
+      "prompt": "Apakah langkah pertama semasa menulis rumusan?",
+      "choices": [
+        "Menulis dengan ayat sendiri",
+        "Mengenal pasti fokus soalan",
+        "Menambah pendapat sendiri",
+        "Menyalin seluruh petikan"
+      ],
+      "answer": 1,
+      "explanation": "Langkah pertama ialah mengenal pasti fokus dengan menggaris kata kunci dalam soalan, contohnya 'cara-cara' atau 'kesan'. Hanya isi yang menjawab fokus boleh dimasukkan.",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-bm-rumusan"
+      ],
+      "addedOn": "2026-12-31"
     }
   ]
 }

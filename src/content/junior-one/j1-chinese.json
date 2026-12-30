@@ -581,6 +581,78 @@
         "uec-j1-zh-accumulation"
       ],
       "addedOn": "2026-12-27"
+    },
+    {
+      "id": "j1-zh-word-colour-q4",
+      "lessonId": "j1-zh-word-colour",
+      "prompt": "「果断」和「武断」有什么区别？",
+      "choices": [
+        "两个都是褒义词",
+        "果断是有把握地很快作决定；武断是不了解情况就主观下结论",
+        "两个词意思完全一样",
+        "果断是贬义，武断是褒义"
+      ],
+      "answer": 1,
+      "explanation": "这是一对近义词，感情色彩相反：果断是褒义，有把握地很快作决定；武断是贬义，不了解情况就主观下结论。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-zh-grammar"
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "j1-zh-word-colour-q5",
+      "lessonId": "j1-zh-word-colour",
+      "prompt": "下列句子中，「骄傲」带褒义的一项是：",
+      "choices": [
+        "他考了第一名就骄傲起来，看不起别人。",
+        "我们为学校篮球队夺冠感到骄傲。",
+        "骄傲使人落后。",
+        "他太骄傲了，不肯听别人的意见。"
+      ],
+      "answer": 1,
+      "explanation": "「骄傲」的色彩随语境改变。为篮球队夺冠感到骄傲，意思是自豪，是褒义；其他三句的「骄傲」指自满，是贬义。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-zh-grammar"
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "j1-zh-sentence-types-q4",
+      "lessonId": "j1-zh-sentence-types",
+      "prompt": "「你喜欢看书还是看电影？」属于哪一种疑问句？",
+      "choices": [
+        "是非问",
+        "特指问",
+        "选择问",
+        "正反问"
+      ],
+      "answer": 2,
+      "explanation": "用「还是」提出两个或以上的选项，是选择问。是非问用「吗」，特指问用谁、什么、为什么等疑问词，正反问把肯定和否定放在一起问。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-zh-grammar"
+      ],
+      "addedOn": "2026-12-31"
+    },
+    {
+      "id": "j1-zh-sentence-types-q5",
+      "lessonId": "j1-zh-sentence-types",
+      "prompt": "「什么是真正的朋友？真正的朋友是在你困难时伸出手的人。」第一句是什么句？",
+      "choices": [
+        "反问句",
+        "设问句",
+        "祈使句",
+        "感叹句"
+      ],
+      "answer": 1,
+      "explanation": "设问句是自问自答，先提出问题引起注意，紧接着自己回答。反问句则是无疑而问，答案藏在问句里，不需要回答。",
+      "difficulty": 1,
+      "syllabus": [
+        "uec-j1-zh-grammar"
+      ],
+      "addedOn": "2026-12-31"
     }
   ]
 }

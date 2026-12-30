@@ -272,6 +272,24 @@
         "school-j1-guidance"
       ],
       "addedOn": "2026-12-27"
+    },
+    {
+      "id": "j1-guidance-relationships-q4",
+      "lessonId": "j1-guidance-relationships",
+      "prompt": "朋友对你说「不，我不想这样做」。你应该怎样回应？",
+      "choices": [
+        "一直追问，直到对方答应",
+        "接受对方的决定，不追问、不嘲笑、不施压",
+        "在背后说对方的坏话",
+        "假装没听见，再问一次"
+      ],
+      "answer": 1,
+      "explanation": "尊重别人的界限，就是接受对方说的「不」，不追问、不嘲笑、不施压。每个人的界限都值得尊重。",
+      "difficulty": 1,
+      "syllabus": [
+        "school-j1-guidance"
+      ],
+      "addedOn": "2026-12-31"
     }
   ]
 }

@@ -1836,6 +1836,24 @@
         "uec-j1-hist-1"
       ],
       "addedOn": "2026-12-27"
+    },
+    {
+      "id": "j1-history-method-q5",
+      "lessonId": "j1-history-method",
+      "prompt": "公元前221年比公元前100年早多少年？",
+      "choices": [
+        "121年",
+        "321年",
+        "79年",
+        "221年"
+      ],
+      "answer": 0,
+      "explanation": "公元前的数字越大，年代越早。两者都在公元前，所以直接相减：221 − 100 = 121年。",
+      "difficulty": 2,
+      "syllabus": [
+        "uec-j1-hist-1"
+      ],
+      "addedOn": "2026-12-31"
     }
   ]
 }
